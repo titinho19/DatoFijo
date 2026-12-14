@@ -35,8 +35,8 @@ Páginas:
 
 ## Qué incluye
 
-- **Las 10 del día** con perfil Conservador, Equilibrado o Valor.
-- **Comparativa real de casas**: 12 bookmakers en la muestra (Bet365, 1xBet, 888sport, Codere, Luckia, Paf, Retabet, SpeedyBet, Sportium, Versus, William Hill y Winamax). El motor quita el margen de cada casa y calcula un consenso.
+- **Las 10 del día** con perfil Conservador, Equilibrado o Valor. La app busca 10, pero si solo 7 pasan el filtro muestra 7 y lo dice. No rellena con picks de humo.
+- **Comparativa real de casas**: 31 bookmakers en la muestra de The Odds API (Bet365, Pinnacle, 1xBet, Winamax, Unibet, William Hill, FanDuel, DraftKings y muchos más). El modo local sin clave usa 12 casas de BetExplorer. El motor quita el margen de cada casa y calcula un consenso.
 - **Modelo propio**: Poisson con corrección Dixon-Coles para fútbol; margen y total para baloncesto.
 - **Perfiles** que cambian los mínimos y el orden, no los datos.
 - **Edge y cuota justa**: `edge = p_final × mejor cuota − 1`.
@@ -54,13 +54,15 @@ Páginas:
 
 El archivo que pinta la web es **`data/apuestas-actual.json`**.
 
-La muestra incluida es una **foto real del 14/12/2026**:
+La muestra incluida es una **foto real del 14/12/2026** generada con The Odds API:
 
-- 21 eventos (10 de fútbol y 11 de NBA).
-- 72 mercados.
-- 12 casas.
+- 19 eventos (8 de fútbol y 11 de NBA).
+- 53 mercados.
+- 31 casas.
 - Calendario y clasificaciones: ESPN.
-- Cuotas: BetExplorer.
+- Cuotas: The Odds API.
+
+Ese día el filtro de calidad dejó **7 picks** (54,9 % de probabilidad media y +4 % de ROI esperado). La web lo dice y no rellena los tres huecos. En local, sin `ODDS_API_KEY`, el generador usa BetExplorer y la jornada de prueba tenía 21 eventos, 72 mercados y 12 casas.
 
 Cuando la fecha del archivo no coincide con hoy, la web enseña un aviso para que no uses datos viejos como si fueran del día.
 
@@ -70,9 +72,9 @@ Cuando la fecha del archivo no coincide con hoy, la web enseña un aviso para qu
 {
   "meta": {
     "fecha": "2026-12-14",
-    "actualizado_texto": "14/12/26, 15:47",
+    "actualizado_texto": "14/12/26, 16:10",
     "origen": "real",
-    "casas": 12,
+    "casas": 31,
     "banca_sugerida": 1000
   },
   "ajustes": {
@@ -128,6 +130,7 @@ Para un mercado de córners o tarjetas, añade las opciones `over`/`under`, una 
 ### Opción A · Generador automático
 
 ```powershell
+$env:ODDS_API_KEY="tu_clave_de_the_odds_api"
 node scripts/generar-datos.js
 node scripts/validar.js
 ```
@@ -135,8 +138,8 @@ node scripts/validar.js
 El generador:
 
 1. Lee el calendario de ESPN para las ligas configuradas.
-2. Empareja cada partido con su página de BetExplorer.
-3. Descarga cuotas de 1X2, total, ambos marcan, doble oportunidad (fútbol) o ganador, total y handicap (NBA).
+2. Si hay `ODDS_API_KEY`, pide las cuotas a **The Odds API** (h2h, totales y hándicaps de NBA). Si no, empareja cada partido con BetExplorer.
+3. Descarga cuotas de resultado, total de goles/puntos y hándicaps disponibles.
 4. Lee clasificaciones y averages de ESPN.
 5. Calcula lambdas/márgenes, probabilidades y escribe `data/apuestas-actual.json` y `data/apuestas-YYYY-MM-DD.json`.
 
@@ -148,9 +151,20 @@ node scripts/generar-datos.js --limite-eventos=24
 node scripts/generar-datos.js --dry
 ```
 
-Ligas configuradas en `scripts/generar-datos.js`: Premier League, LaLiga, Serie A, Süper Lig, Super League de Grecia, Ligue 2, LaLiga 2, Eerste Divisie y NBA. Puedes añadir más en el array `LIGAS`.
+Ligas configuradas en `scripts/generar-datos.js`: Premier League, LaLiga, Serie A, Süper Lig, Super League de Grecia, Ligue 2, LaLiga 2, Eerste Divisie y NBA. The Odds API no cubre la Eerste Divisie; en modo API esos dos partidos se omiten. Puedes añadir más ligas en el array `LIGAS`.
 
-> BetExplorer puede geobloquear o cambiar. Ejecuta el generador **en España/local**. Si falla, la web mantiene el último JSON bueno y no se sobrescribe.
+**Control de calidad:** si la fuente devuelve menos de 10 eventos o menos de 6 casas, el generador **no sobrescribe** el JSON bueno. En el workflow se puede ajustar con `DIEZ_MIN_EVENTOS` y `DIEZ_MIN_CASAS`.
+
+> BetExplorer puede geobloquear o cambiar. El modo API es el recomendado para GitHub; el modo BetExplorer está pensado para ejecutarlo en España/local.
+
+### Clave de The Odds API
+
+La cuenta gratuita incluye **500 créditos al mes** y todas las cuotas de resultado/totales/hándicaps. El workflow usa el secreto `ODDS_API_KEY`; la clave **no está en el repositorio**.
+
+- Coste orientativo del generador: **~15 créditos/día** (9 ligas; 5 con totales y NBA con hándicaps). Con 500 créditos da para casi un mes.
+- Si se acaban los créditos, el workflow falla y **no publica** datos malos.
+- Para probar en local: `$env:ODDS_API_KEY="..."` antes de ejecutar el generador.
+- Alta y panel: <https://the-odds-api.com/>.
 
 ### Opción B · Panel
 
@@ -176,15 +190,16 @@ node --test pruebas/engine.test.js
 
 ## Publicar en GitHub y Vercel
 
-### Vercel (recomendado)
+### Vercel (ya desplegado)
 
-1. Crea un repositorio en GitHub y sube **el contenido de esta carpeta** a la raíz (no la carpeta `Apuestas` dentro de otra carpeta).
-2. Entra en Vercel → **Add New Project** → importa el repositorio.
-3. Framework Preset: **Other**. Build Command: vacío. Output Directory: vacío (raíz).
-4. Deploy. Cada `push` a la rama principal vuelve a desplegar.
-5. Para actualizar datos: edita el JSON (script o panel), commit y push.
+El repositorio **`titinho19/DatoFijo`** ya está conectado al proyecto **`titinho-datofijo`** de Vercel:
 
-No hace falta backend. La web lee `data/apuestas-actual.json` de forma estática.
+- Web: <https://titinho-datofijo.vercel.app>
+- Cada `push` a `main` vuelve a desplegar.
+- No hay build: Vercel sirve la raíz y lee `data/apuestas-actual.json` de forma estática.
+- El workflow `Actualizar jornada` hace commit de los datos y ese commit dispara el despliegue.
+
+Si alguna vez hay que recrearlo: **Add New Project → Import Git Repository → DatoFijo → Framework Other → Build Command vacío → Deploy**.
 
 ### GitHub Pages
 
@@ -196,20 +211,25 @@ También funciona como web estática:
 
 ### Variables y rutas
 
-- La app no requiere claves de API.
-- El generador usa endpoints públicos de ESPN y BetExplorer. No hay secretos en el repositorio.
+- La web estática no requiere claves.
+- El generador del workflow usa el secreto **`ODDS_API_KEY`** de GitHub. La clave no está en el repositorio.
+- Sin `ODDS_API_KEY`, el generador local usa endpoints públicos de ESPN y BetExplorer.
 - Si publicas el panel, cualquiera puede editarlo en su navegador; no escribe en tu servidor. No pongas datos privados en el JSON.
 
 ---
 
-## Automatización (opcional)
+## Automatización
 
 Hay dos workflows en `.github/workflows/`:
 
 - **Validar datos**: en cada `push`/PR ejecuta los tests del motor y `scripts/validar.js`. No necesita red.
-- **Actualizar jornada (manual)**: `workflow_dispatch` para lanzar el generador desde GitHub y commitear el resultado. Requiere **Settings → Actions → General → Workflow permissions → Read and write permissions**.
+- **Actualizar jornada**: se ejecuta **cada día a las 09:00 UTC** (10:00 en Madrid en invierno, 11:00 en verano) y también a mano con `workflow_dispatch`.
+  - Usa el secreto **`ODDS_API_KEY`**.
+  - Genera la jornada, valida y hace commit de `data/apuestas-actual.json` y del archivo del día.
+  - El commit dispara el despliegue de Vercel.
+  - Si la fuente devuelve menos de 10 eventos o menos de 6 casas, falla sin tocar el JSON bueno.
 
-> Los runners de GitHub están en EE. UU. y BetExplorer puede bloquearlos o devolver otra geolocalización. Si el workflow falla, ejecuta el generador en local y haz commit. La validación y el despliegue de Vercel no dependen del scraper.
+Para lanzarlo ya: **Actions → Actualizar jornada → Run workflow**. No hace falta BetExplorer en el runner: el workflow usa The Odds API.
 
 ---
 
@@ -340,10 +360,11 @@ Apuestas/
 │  ├─ apuestas-2026-12-14.json Archivo de la jornada
 │  └─ historial.json           Días cerrados (empieza vacío)
 ├─ scripts/
-│  ├─ generar-datos.js         ESPN + BetExplorer → JSON
+│  ├─ generar-datos.js         ESPN + The Odds API / BetExplorer → JSON
+│  ├─ odds-api.js              Adaptador de The Odds API
 │  └─ validar.js               Validador del JSON y del historial
 ├─ pruebas/engine.test.js      10 pruebas del motor
-├─ .github/workflows/          Validación y actualización manual
+├─ .github/workflows/          Validación y actualización diaria manual/programada
 ├─ servidor.js                 Servidor estático local
 ├─ servir.bat                  Lanzador Windows
 ├─ vercel.json                 Cabeceras de Vercel

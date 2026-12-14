@@ -11,6 +11,9 @@ on:
         description: 'Máximo de eventos'
         required: false
         default: '24'
+  schedule:
+    # 09:00 UTC = 10:00 en Madrid en invierno, 11:00 en verano
+    - cron: '0 9 * * *'
 
 permissions:
   contents: write
@@ -22,6 +25,7 @@ jobs:
     env:
       FECHA: ${{ inputs.fecha }}
       LIMITE: ${{ inputs.limite }}
+      ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
       DIEZ_MIN_EVENTOS: '10'
       DIEZ_MIN_CASAS: '6'
     steps:

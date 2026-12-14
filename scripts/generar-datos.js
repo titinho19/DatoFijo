@@ -14,39 +14,46 @@
 const fs = require('fs');
 const path = require('path');
 const Engine = require('../assets/js/engine.js');
+const oddsApi = require('./odds-api.js');
 
 const RAIZ = path.resolve(__dirname, '..');
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
-const PROXY = process.env.BETEXPLORER_PROXY || '';
 
 const LIGAS = [
   {
     deporte: 'futbol', espn: 'eng.1', nombre: 'Premier League', pais: 'Inglaterra',
-    be: 'https://www.betexplorer.com/football/england/premier-league/'
+    be: 'https://www.betexplorer.com/football/england/premier-league/',
+    odds: 'soccer_epl', totales: true
   },
   {
     deporte: 'futbol', espn: 'esp.1', nombre: 'LaLiga', pais: 'España',
-    be: 'https://www.betexplorer.com/football/spain/laliga/'
+    be: 'https://www.betexplorer.com/football/spain/laliga/',
+    odds: 'soccer_spain_la_liga', totales: true
   },
   {
     deporte: 'futbol', espn: 'ita.1', nombre: 'Serie A', pais: 'Italia',
-    be: 'https://www.betexplorer.com/football/italy/serie-a/'
+    be: 'https://www.betexplorer.com/football/italy/serie-a/',
+    odds: 'soccer_italy_serie_a', totales: true
   },
   {
     deporte: 'futbol', espn: 'tur.1', nombre: 'Süper Lig', pais: 'Turquía',
-    be: 'https://www.betexplorer.com/football/turkey/super-lig/'
+    be: 'https://www.betexplorer.com/football/turkey/super-lig/',
+    odds: 'soccer_turkey_super_league', totales: true
   },
   {
     deporte: 'futbol', espn: 'gre.1', nombre: 'Super League', pais: 'Grecia',
-    be: 'https://www.betexplorer.com/football/greece/super-league/'
+    be: 'https://www.betexplorer.com/football/greece/super-league/',
+    odds: 'soccer_greece_super_league', totales: true
   },
   {
     deporte: 'futbol', espn: 'fra.2', nombre: 'Ligue 2', pais: 'Francia',
-    be: 'https://www.betexplorer.com/football/france/ligue-2/'
+    be: 'https://www.betexplorer.com/football/france/ligue-2/',
+    odds: 'soccer_france_ligue_two'
   },
   {
     deporte: 'futbol', espn: 'esp.2', nombre: 'LaLiga 2', pais: 'España',
-    be: 'https://www.betexplorer.com/football/spain/laliga2/'
+    be: 'https://www.betexplorer.com/football/spain/laliga2/',
+    odds: 'soccer_spain_segunda_division'
   },
   {
     deporte: 'futbol', espn: 'ned.2', nombre: 'Eerste Divisie', pais: 'Países Bajos',
@@ -54,7 +61,8 @@ const LIGAS = [
   },
   {
     deporte: 'baloncesto', espn: 'nba', nombre: 'NBA', pais: 'EE. UU.',
-    be: 'https://www.betexplorer.com/basketball/usa/nba/'
+    be: 'https://www.betexplorer.com/basketball/usa/nba/',
+    odds: 'basketball_nba', totales: true, region: 'us'
   }
 ];
 
@@ -202,13 +210,9 @@ function normalizarCasa(nombre) {
 
 async function bajar(url, tipo = 'texto', intentos = 3) {
   let ultimoError;
-  let destino = url;
-  if (PROXY && /^https:\/\/www\.betexplorer\.com\//.test(url)) {
-    destino = `${PROXY}${PROXY.includes('?') ? '&' : '?'}url=${encodeURIComponent(url)}`;
-  }
   for (let i = 0; i < intentos; i++) {
     try {
-      const r = await fetch(destino, {
+      const r = await fetch(url, {
         headers: {
           'user-agent': UA,
           'accept': tipo === 'json' ? 'application/json, text/plain, */*' : 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
@@ -257,6 +261,22 @@ function emparejar(espn, beEventos) {
     const puntuacion = media * 100 - Math.min(dt / 3600000, 48) * 0.05;
     if (!mejor || puntuacion > mejor.puntuacion) {
       mejor = { ...be, puntuacion, similitud: media, dt };
+    }
+  }
+  return mejor;
+}
+
+function emparejarApi(espn, apiEventos) {
+  let mejor = null;
+  for (const api of apiEventos) {
+    const sl = similitud(espn.local, api.home);
+    const sv = similitud(espn.visitante, api.away);
+    if (sl < 0.55 || sv < 0.55) continue;
+    const media = (sl + sv) / 2;
+    const dt = Math.abs(new Date(api.commence).getTime() - new Date(espn.inicio).getTime());
+    const puntuacion = media * 100 - Math.min(dt / 3600000, 48) * 0.05;
+    if (!mejor || puntuacion > mejor.puntuacion) {
+      mejor = { ...api, puntuacion, similitud: media, dt };
     }
   }
   return mejor;
@@ -416,13 +436,14 @@ function construirFutbol(liga, espn, be, odds, tabla) {
   const local = espn.local;
   const visitante = espn.visitante;
   const g1 = grupoPrincipal(odds.g1, '0');
-  const gOU = grupoPrincipal(odds.gou, 'ou', 2.5);
   const gB = grupoPrincipal(odds.gb, '0');
   const gD = grupoPrincipal(odds.gd, '0');
   const cuotas1 = g1 ? fusionarCuotas(g1, ['1', 'X', '2']) : [];
-  const cuotasOU = gOU ? fusionarCuotas(gOU, ['over', 'under']) : [];
   const cuotasB = gB ? fusionarCuotas(gB, ['btts_si', 'btts_no']) : [];
   const cuotasD = gD ? fusionarCuotas(gD, ['dc_1x', 'dc_12', 'dc_x2']) : [];
+  const gruposOU = Array.isArray(odds.gous) && odds.gous.length
+    ? odds.gous
+    : (grupoPrincipal(odds.gou, 'ou', 2.5) ? [grupoPrincipal(odds.gou, 'ou', 2.5)] : []);
 
   const th = buscarEquipo(tabla.equipos, local);
   const ta = buscarEquipo(tabla.equipos, visitante);
@@ -489,16 +510,21 @@ function construirFutbol(liga, espn, be, odds, tabla) {
       cuotas: cuotas1
     });
   }
-  if (cuotasOU.length >= 2 && gOU?.linea != null) {
+  const lineasOU = new Set();
+  for (const grupo of gruposOU) {
+    if (!grupo || grupo.linea == null || lineasOU.has(grupo.linea)) continue;
+    const cuotasOU = fusionarCuotas(grupo, ['over', 'under']);
+    if (cuotasOU.length < 2) continue;
+    lineasOU.add(grupo.linea);
     evento.mercados.push({
-      id: `ou-${gOU.linea}`,
+      id: `ou-${grupo.linea}`,
       familia: 'goles',
       nombre: 'Total de goles',
-      linea: gOU.linea,
+      linea: grupo.linea,
       factor: 1,
       opciones: [
-        { codigo: 'over', seleccion: `Más de ${gOU.linea}`, prob_modelo: null },
-        { codigo: 'under', seleccion: `Menos de ${gOU.linea}`, prob_modelo: null }
+        { codigo: 'over', seleccion: `Más de ${grupo.linea}`, prob_modelo: null },
+        { codigo: 'under', seleccion: `Menos de ${grupo.linea}`, prob_modelo: null }
       ],
       cuotas: cuotasOU
     });
@@ -561,6 +587,8 @@ function construirBaloncesto(liga, espn, be, odds, tabla) {
   const cuotasML = gML ? fusionarCuotas(gML, ['local', 'visitante']) : [];
   const cuotasOU = gOU ? fusionarCuotas(gOU, ['over', 'under']) : [];
   const cuotasAH = gAH ? fusionarCuotas(gAH, ['handicap_local', 'handicap_visitante']) : [];
+  const gruposOU = Array.isArray(odds.gous) && odds.gous.length ? odds.gous : (gOU ? [gOU] : []);
+  const gruposAH = Array.isArray(odds.gahs) && odds.gahs.length ? odds.gahs : (gAH ? [gAH] : []);
 
   const th = buscarEquipo(Object.values(tabla.equipos), local);
   const ta = buscarEquipo(Object.values(tabla.equipos), visitante);
@@ -633,8 +661,13 @@ function construirBaloncesto(liga, espn, be, odds, tabla) {
       cuotas: cuotasML
     });
   }
-  if (cuotasAH.length >= 2 && gAH?.linea != null) {
-    const linea = gAH.linea;
+  const lineasAH = new Set();
+  for (const grupo of gruposAH) {
+    if (!grupo || grupo.linea == null || lineasAH.has(grupo.linea)) continue;
+    const cuotas = fusionarCuotas(grupo, ['handicap_local', 'handicap_visitante']);
+    if (cuotas.length < 2) continue;
+    lineasAH.add(grupo.linea);
+    const linea = grupo.linea;
     evento.mercados.push({
       id: `ah-${linea}`,
       familia: 'handicap',
@@ -645,21 +678,26 @@ function construirBaloncesto(liga, espn, be, odds, tabla) {
         { codigo: 'handicap_local', seleccion: `${local} ${linea > 0 ? '+' : ''}${linea}`, prob_modelo: null },
         { codigo: 'handicap_visitante', seleccion: `${visitante} ${-linea > 0 ? '+' : ''}${-linea}`, prob_modelo: null }
       ],
-      cuotas: cuotasAH
+      cuotas
     });
   }
-  if (cuotasOU.length >= 2 && gOU?.linea != null) {
+  const lineasOU = new Set();
+  for (const grupo of gruposOU) {
+    if (!grupo || grupo.linea == null || lineasOU.has(grupo.linea)) continue;
+    const cuotas = fusionarCuotas(grupo, ['over', 'under']);
+    if (cuotas.length < 2) continue;
+    lineasOU.add(grupo.linea);
     evento.mercados.push({
-      id: `ou-${gOU.linea}`,
+      id: `ou-${grupo.linea}`,
       familia: 'goles',
       nombre: 'Total de puntos',
-      linea: gOU.linea,
+      linea: grupo.linea,
       factor: 1,
       opciones: [
-        { codigo: 'over', seleccion: `Más de ${gOU.linea}`, prob_modelo: null },
-        { codigo: 'under', seleccion: `Menos de ${gOU.linea}`, prob_modelo: null }
+        { codigo: 'over', seleccion: `Más de ${grupo.linea}`, prob_modelo: null },
+        { codigo: 'under', seleccion: `Menos de ${grupo.linea}`, prob_modelo: null }
       ],
-      cuotas: cuotasOU
+      cuotas
     });
   }
 
@@ -683,8 +721,9 @@ function construirBaloncesto(liga, espn, be, odds, tabla) {
 
 async function main() {
   const fecha = opciones.fecha || fechaMadridHoy();
+  const apiKey = process.env.ODDS_API_KEY || '';
   console.log(`\nDIEZ · generador de datos · ${fecha}`);
-  if (PROXY) console.log(`Proxy de cuotas: ${PROXY}`);
+  console.log(`Fuente de cuotas: ${apiKey ? 'The Odds API' : 'BetExplorer (sin API key)'}`);
   const beCache = new Map();
   const tablaCache = new Map();
   const eventos = [];
@@ -703,15 +742,25 @@ async function main() {
       continue;
     }
 
+    let apiEventos = [];
     let beEventos = [];
-    try {
-      if (!beCache.has(liga.be)) {
-        const html = await bajar(liga.be, 'texto', 2);
-        beCache.set(liga.be, eventosBetExplorer(html));
+    if (apiKey) {
+      try {
+        apiEventos = await oddsApi.eventosLiga(liga, apiKey);
+      } catch (e) {
+        console.warn(`  · sin cuotas de The Odds API: ${e.message}`);
       }
-      beEventos = beCache.get(liga.be);
-    } catch (e) {
-      console.warn(`  · sin página de cuotas: ${e.message}`);
+      if (!apiEventos.length) console.log('  · sin eventos en The Odds API');
+    } else {
+      try {
+        if (!beCache.has(liga.be)) {
+          const html = await bajar(liga.be, 'texto', 2);
+          beCache.set(liga.be, eventosBetExplorer(html));
+        }
+        beEventos = beCache.get(liga.be);
+      } catch (e) {
+        console.warn(`  · sin página de cuotas: ${e.message}`);
+      }
     }
 
     let tabla = null;
@@ -726,30 +775,42 @@ async function main() {
 
     for (const espn of espnEventos) {
       if (eventos.length >= opciones.limiteEventos) break;
-      const be = emparejar(espn, beEventos);
-      if (!be) {
-        console.log(`  · ${espn.local} - ${espn.visitante}: sin emparejar en BetExplorer`);
-        continue;
-      }
+      let referencia = null;
       let odds = {};
-      try {
-        if (liga.deporte === 'futbol') {
-          odds = {
-            g1: await cuotasBetExplorer(be.id, '1x2'),
-            gou: await cuotasBetExplorer(be.id, 'ou'),
-            gb: await cuotasBetExplorer(be.id, 'bts'),
-            gd: await cuotasBetExplorer(be.id, 'dc')
-          };
-        } else {
-          odds = {
-            gml: await cuotasBetExplorer(be.id, 'ml'),
-            gou: await cuotasBetExplorer(be.id, 'ou'),
-            gah: await cuotasBetExplorer(be.id, 'ah')
-          };
+      if (apiKey) {
+        referencia = emparejarApi(espn, apiEventos);
+        if (!referencia) {
+          console.log(`  · ${espn.local} - ${espn.visitante}: sin emparejar en The Odds API`);
+          continue;
         }
-      } catch (e) {
-        console.warn(`  · ${espn.local} - ${espn.visitante}: error de cuotas (${e.message})`);
-        continue;
+        odds = liga.deporte === 'futbol'
+          ? oddsApi.gruposFutbol(referencia)
+          : oddsApi.gruposBaloncesto(referencia);
+      } else {
+        referencia = emparejar(espn, beEventos);
+        if (!referencia) {
+          console.log(`  · ${espn.local} - ${espn.visitante}: sin emparejar en BetExplorer`);
+          continue;
+        }
+        try {
+          if (liga.deporte === 'futbol') {
+            odds = {
+              g1: await cuotasBetExplorer(referencia.id, '1x2'),
+              gou: await cuotasBetExplorer(referencia.id, 'ou'),
+              gb: await cuotasBetExplorer(referencia.id, 'bts'),
+              gd: await cuotasBetExplorer(referencia.id, 'dc')
+            };
+          } else {
+            odds = {
+              gml: await cuotasBetExplorer(referencia.id, 'ml'),
+              gou: await cuotasBetExplorer(referencia.id, 'ou'),
+              gah: await cuotasBetExplorer(referencia.id, 'ah')
+            };
+          }
+        } catch (e) {
+          console.warn(`  · ${espn.local} - ${espn.visitante}: error de cuotas (${e.message})`);
+          continue;
+        }
       }
 
       const mercadoCount = Object.values(odds).reduce((a, g) => a + (g?.length || 0), 0);
@@ -759,8 +820,8 @@ async function main() {
       }
 
       const evento = liga.deporte === 'futbol'
-        ? construirFutbol(liga, espn, be, odds, tabla || { tipo: 'futbol', equipos: [], media: 1.35 })
-        : construirBaloncesto(liga, espn, be, odds, tabla || { tipo: 'nba', equipos: {} });
+        ? construirFutbol(liga, espn, referencia, odds, tabla || { tipo: 'futbol', equipos: [], media: 1.35 })
+        : construirBaloncesto(liga, espn, referencia, odds, tabla || { tipo: 'nba', equipos: {} });
 
       if (!evento.mercados.length) {
         console.log(`  · ${espn.local} - ${espn.visitante}: mercados vacíos`);
@@ -808,7 +869,7 @@ async function main() {
       origen: 'real',
       fuentes: [
         'ESPN (calendario, clasificaciones y estadísticas)',
-        'BetExplorer (comparativa de cuotas de casas)'
+        apiKey ? 'The Odds API (cuotas multi-casa)' : 'BetExplorer (comparativa de cuotas de casas)'
       ],
       casas: casas.size,
       eventos: eventos.length,
