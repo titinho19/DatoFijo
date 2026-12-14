@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b08">
+  <meta name="author" content="Titinho">
+  <meta name="description" content="Las 10 apuestas del día: cuotas de varias casas, modelo estadístico y un filtro de sentido común. Sin humo y sin promesas.">
+  <title>DIEZ · Las 10 apuestas del día</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/img/titinho-256.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/app.css?v=20261214a">
+</head>
+<body>
+  <div class="textura" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="marca" href="./">
+      <span class="marca-icono">10</span>
+      <span class="marca-texto"><b>DIEZ</b><small>apuestas del día</small></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="./" aria-current="page">Las 10</a>
+      <a href="metodologia.html">Método</a>
+      <a href="historial.html">Historial</a>
+      <a href="panel.html">Panel</a>
+    </nav>
+    <div class="topbar-derecha">
+      <span class="fecha-top" id="fecha-top"></span>
+      <button class="banca-boton" id="banca-boton" type="button">
+        Banca <b id="banca-top">1.000 €</b>
+        <span class="sr-only">Editar banca</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="aviso-demo" id="aviso-demo" hidden></div>
+
+  <main id="app">
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="hero-texto">
+        <p class="kicker"><span class="punto" id="hero-punto"></span> <span id="hero-fecha">Cargando…</span></p>
+        <h1 id="hero-titulo">Las <span class="verde">diez</span><br>del día<span class="punto-final">.</span></h1>
+        <p class="lede">Diez lecturas, no diez certezas. Cruzamos las cuotas de <b id="hero-casas">—</b> casas con un modelo estadístico y nos quedamos con lo que tiene sentido. Elige perfil: más probabilidad, más equilibrio o más valor. El precio manda.</p>
+        <div class="hero-acciones">
+          <a class="boton boton-primario" href="#lista">Ver las 10 <span aria-hidden="true">↓</span></a>
+          <a class="boton boton-fantasma" href="metodologia.html">Cómo se calcula</a>
+        </div>
+        <p class="hero-nota" id="hero-nota"></p>
+      </div>
+
+      <aside class="panel-hero" aria-label="Resumen del día">
+        <div class="panel-hero-top">
+          <span class="panel-etiqueta">HOY · <span id="panel-fecha">—</span></span>
+          <span class="panel-estado" id="panel-estado"><i></i> MERCADO ABIERTO</span>
+        </div>
+        <div class="panel-numero"><span id="hero-picks">—</span><small>picks</small></div>
+        <div class="panel-metricas" id="hero-metricas"></div>
+        <div class="panel-pie" id="hero-pie"></div>
+      </aside>
+    </section>
+
+    <div class="ticker" id="ticker" aria-hidden="true">
+      <div class="ticker-track" id="ticker-track"></div>
+    </div>
+
+    <section class="workspace" id="lista">
+      <div class="columna-principal">
+        <div class="barra-filtros">
+          <div class="filtros-deporte" id="filtros-deporte" role="group" aria-label="Filtrar por deporte"></div>
+          <div class="filtros-derecha">
+            <div class="perfiles" id="perfiles" role="group" aria-label="Perfil de riesgo"></div>
+            <label class="buscador">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4.2-4.2"></path></svg>
+              <input id="buscador" type="search" placeholder="Equipo, liga o mercado…" autocomplete="off" aria-label="Buscar equipo, liga o mercado">
+            </label>
+          </div>
+        </div>
+        <div class="perfil-activo" id="perfil-activo"></div>
+        <div class="barra-resumen" id="barra-resumen"></div>
+        <div class="rejilla-picks" id="rejilla-picks"></div>
+        <div class="vacio" id="vacio" hidden></div>
+
+        <div class="radar" id="radar" hidden>
+          <div class="radar-cabecera">
+            <div>
+              <p class="kicker">El banquillo</p>
+              <h2>Los que se quedaron fuera</h2>
+              <p>Candidatos que pasan el filtro de cuota y casas, pero no entran en las 10 por probabilidad, valor o diversidad. Puedes añadirlos al cupón si te encajan.</p>
+            </div>
+            <button class="boton boton-fantasma boton-pequeno" type="button" data-radar>Cerrar banquillo</button>
+          </div>
+          <div class="rejilla-radar" id="rejilla-radar"></div>
+        </div>
+      </div>
+
+      <aside class="columna-lateral" aria-label="Cupón">
+        <div class="cupon" id="cupon"></div>
+        <div class="nota-lateral">
+          <p><span class="nota-icono">!</span> Nada de esto es una garantía. Son estimaciones con cuotas que se mueven. Si una apuesta deja de tener sentido, no la juegues.</p>
+          <p class="nota-mini">18+ · Juega con responsabilidad · <a href="metodologia.html#responsable">Juego responsable</a></p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="manifiesto" aria-labelledby="manifiesto-titulo">
+      <div class="manifiesto-intro">
+        <p class="kicker">El método, en corto</p>
+        <h2 id="manifiesto-titulo">Ni bolas de cristal<br>ni picks regalados.</h2>
+        <p>No vendemos una fórmula secreta. Comparamos lo que pagan las casas, calculamos una probabilidad con datos y te enseñamos el precio. Cuando no hay valor, lo decimos.</p>
+        <a class="enlace-flecha" href="metodologia.html">Leer el método completo <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="pasos">
+        <article>
+          <span class="paso-num">01</span>
+          <h3>Cuotas de 12 casas</h3>
+          <p>Cada pick se compara en todas las casas disponibles. No nos quedamos con la primera cuota que vemos: buscamos la mejor.</p>
+        </article>
+        <article>
+          <span class="paso-num">02</span>
+          <h3>Un modelo con números</h3>
+          <p>Poisson y Dixon-Coles para fútbol; ritmo, puntos y márgenes para baloncesto. El modelo es una segunda opinión, no la verdad.</p>
+        </article>
+        <article>
+          <span class="paso-num">03</span>
+          <h3>Filtro de sentido común</h3>
+          <p>Probabilidad mínima, cuota máxima, casas suficientes y coherencia entre modelo y mercado. Si no pasa, no entra.</p>
+        </article>
+        <article>
+          <span class="paso-num">04</span>
+          <h3>Diez, no cien</h3>
+          <p>Más picks no es más dinero: es más ruido. Nos quedamos con diez y te enseñamos cuánto arriesgar con Kelly fraccionado.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="pie-marca">
+      <span class="marca-icono marca-icono-pequeno">10</span>
+      <div><b>DIEZ</b><span>Apuestas del día</span></div>
+    </div>
+    <p class="pie-aviso">Contenido informativo. No es asesoramiento financiero ni una invitación a apostar. Las cuotas cambian y pueden no estar disponibles. Comprueba siempre las condiciones de la casa. Prohibido para menores de 18 años.</p>
+    <div class="pie-derecha">
+      <span class="credito">
+        <img src="assets/img/titinho-256.png" alt="" width="24" height="24" loading="lazy">
+        Hecho con amor <span class="corazon">♥</span> por <strong>Titinho</strong>
+      </span>
+      <span class="pie-enlaces"><a href="metodologia.html">Método</a><a href="historial.html">Historial</a><a href="panel.html">Panel</a></span>
+    </div>
+  </footer>
+
+  <div class="drawer" id="drawer" hidden>
+    <div class="drawer-fondo" data-cerrar></div>
+    <aside class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawer-titulo">
+      <button class="drawer-cerrar" type="button" data-cerrar aria-label="Cerrar detalle">×</button>
+      <div id="drawer-contenido"></div>
+    </aside>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <p class="aviso-demo" style="display:block">DIEZ calcula las probabilidades en tu navegador. Activa JavaScript para ver la jornada.</p>
+  </noscript>
+
+  <script src="assets/js/engine.js?v=20261214a"></script>
+  <script src="assets/js/app.js?v=20261214a"></script>
+</body>
+</html>

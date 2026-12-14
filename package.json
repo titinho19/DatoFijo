@@ -1,0 +1,15 @@
+{
+  "name": "diez-apuestas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DIEZ · Las 10 apuestas del día con cuotas comparadas y modelo estadístico",
+  "scripts": {
+    "start": "node servidor.js",
+    "datos": "node scripts/generar-datos.js",
+    "validar": "node scripts/validar.js",
+    "test": "node --test pruebas/engine.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

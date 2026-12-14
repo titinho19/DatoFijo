@@ -1,0 +1,20 @@
+name: Validar datos
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Tests del motor
+        run: node --test pruebas/engine.test.js
+      - name: Validar JSON
+        run: node scripts/validar.js

@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b08">
+  <meta name="description" content="Cómo se calculan las 10 apuestas del día de DIEZ: cuotas, modelo, consenso, edge, Kelly y límites.">
+  <title>Método · DIEZ</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/img/titinho-256.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/app.css?v=20261214a">
+  <link rel="stylesheet" href="assets/css/pagina.css?v=20261214a">
+</head>
+<body>
+  <div class="textura" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="marca" href="./"><span class="marca-icono">10</span><span class="marca-texto"><b>DIEZ</b><small>apuestas del día</small></span></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="./">Las 10</a>
+      <a href="metodologia.html" aria-current="page">Método</a>
+      <a href="historial.html">Historial</a>
+      <a href="panel.html">Panel</a>
+    </nav>
+    <div class="topbar-derecha"><span class="fecha-top">Sin humo</span><a class="banca-boton" href="./">Volver a las 10</a></div>
+  </header>
+
+  <main class="pagina">
+    <header class="pagina-hero">
+      <div>
+        <p class="kicker"><span class="punto"></span> Método</p>
+        <h1>Sin cajas<br><span class="verde">negras</span>.</h1>
+        <p class="lede">No hay una fórmula que garantice premios. Hay un proceso reproducible: comparar lo que pagan las casas, estimar una probabilidad con datos y decidir cuánto arriesgar. Esto es todo lo que hay detrás de las 10.</p>
+      </div>
+      <div class="pagina-meta">
+        <span>Cuotas <b>BetExplorer</b></span>
+        <span>Datos <b>ESPN</b></span>
+        <span>Modelo <b>Poisson + normal</b></span>
+        <span>Stake <b>Kelly fraccionado</b></span>
+      </div>
+    </header>
+
+    <div class="prosa">
+      <section id="idea">
+        <h2>La idea en tres frases</h2>
+        <p><b>El mercado es la primera opinión, no el enemigo.</b> Las cuotas de 12 casas contienen mucha información. Las limpiamos del margen de la casa para estimar una probabilidad de consenso.</p>
+        <p><b>El modelo es una segunda opinión.</b> Poisson y Dixon-Coles para fútbol; ritmo y averages para baloncesto. Solo mueve la probabilidad final unos pocos puntos, porque un modelo simple no debería corregir al mercado por 20 puntos.</p>
+        <p><b>La decisión es de precio y disciplina.</b> Si la mejor cuota paga más que la probabilidad final, hay edge. Si no, no entra. Y si el día no da para diez, no inventamos dos.</p>
+        <blockquote>Una apuesta con un 60 % de probabilidad falla 4 de cada 10 veces. La gestión de la banca importa tanto como el pick.</blockquote>
+      </section>
+
+      <section id="proceso">
+        <h2>El proceso, paso a paso</h2>
+        <ol>
+          <li><b>Datos del día.</b> Calendario y clasificaciones de ESPN; cuotas de las casas que publica BetExplorer. Se guarda la hora de la foto de mercado.</li>
+          <li><b>Consenso sin margen.</b> Para cada mercado, se convierte cada cuota a probabilidad implícita, se elimina el margen y se promedian las casas. La dispersión entre casas mide el acuerdo.</li>
+          <li><b>Modelo estadístico.</b> Se estiman goles esperados (fútbol) o margen y total (baloncesto) y se calculan las probabilidades de cada mercado.</li>
+          <li><b>Probabilidad final.</b> Se mezcla el consenso del mercado con el modelo, con un peso pequeño para el modelo y un límite de desvío. Si el modelo se va mucho, se corrige.</li>
+          <li><b>Filtro y ranking.</b> Se exige probabilidad mínima, edge mínimo, cuota máxima, mínimo de casas y coherencia. Se ordena según el perfil y se limita a un pick por partido.</li>
+          <li><b>Stake.</b> Kelly fraccionado al 25 %, con un stake base pequeño en el perfil Conservador y un tope de 1,5 unidades por pick. Una unidad es el 1 % de la banca.</li>
+        </ol>
+      </section>
+
+      <section id="formulas">
+        <h2>Las fórmulas</h2>
+        <p>Nada de magia. Estas son las cuentas que puedes reproducir.</p>
+
+        <div class="formula">
+          <div class="formula-titulo">1 · Quitar el margen de una casa</div>
+          <pre><b>p_i</b> = (1 / cuota_i) / Σ (1 / cuota_j)
+
+Ejemplo: cuotas 2,10 / 3,40 / 3,80
+Σ = 0,476 + 0,294 + 0,263 = 1,033  → margen 3,3 %
+p(1) = 0,476 / 1,033 = <b>46,1 %</b></pre>
+        </div>
+        <p>En doble oportunidad los resultados se solapan (1X, 12, X2). Allí se divide por la suma dividida entre 2, no por la suma completa.</p>
+
+        <div class="formula">
+          <div class="formula-titulo">2 · Edge y cuota justa</div>
+          <pre><b>edge</b> = p_final × cuota_mejor − 1
+<b>cuota justa</b> = 1 / p_final
+
+Si p_final = 55 % y la mejor cuota es 1,95:
+edge = 0,55 × 1,95 − 1 = <b>+7,25 %</b></pre>
+        </div>
+
+        <div class="formula">
+          <div class="formula-titulo">3 · Mezcla mercado + modelo</div>
+          <pre><b>p_final</b> = p_mercado + clamp(
+  peso_modelo × (p_modelo − p_mercado),
+  −desvío_máx,
+  +desvío_máx
+)
+
+Peso por defecto: 20 % del modelo.
+Desvío máximo: 5 puntos porcentuales.</pre>
+        </div>
+        <p>Si el modelo y el mercado se separan más de 15 puntos, el peso del modelo se reduce a la mitad. La probabilidad final se queda cerca del mercado. No queremos que un Poisson con datos de clasificación nos convenza de que el mercado está equivocado por 30 puntos.</p>
+
+        <div class="formula">
+          <div class="formula-titulo">4 · Kelly fraccionado</div>
+          <pre><b>f*</b> = (p × (cuota − 1) − (1 − p)) / (cuota − 1)
+<b>stake</b> = clamp(stake_base + f* × 0,25 × 100, base, 1,5 u)
+
+Una unidad = 1 % de la banca.
+Si f* es negativo, no se apuesta por Kelly; el perfil
+Conservador puede usar un stake base de 0,40 u.</pre>
+        </div>
+
+        <div class="formula">
+          <div class="formula-titulo">5 · Fútbol: goles esperados</div>
+          <pre>ataque(equipo)  = 1 + 0,65 × ((GF / PJ) / media − 1)
+defensa(equipo) = 1 + 0,65 × ((GC / PJ) / media − 1)
+
+<b>λ_local</b>     = media × ataque_local × defensa_visitante × 1,10
+<b>λ_visitante</b> = media × ataque_visitante × defensa_local × 0,90
+
+Después: matriz Poisson con corrección Dixon-Coles (ρ = −0,08).</pre>
+        </div>
+
+        <div class="formula">
+          <div class="formula-titulo">6 · Baloncesto: margen y total</div>
+          <pre>margen = ((PF − PA)_local − (PF − PA)_visitante) / 2 + 2,8
+total  = (PF_local + PA_visitante + PF_visitante + PA_local) / 2
+
+Ajuste al mercado:
+total_ajustado  = 0,35 × total_modelo  + 0,65 × línea_total
+margen_ajustado = 0,45 × margen_modelo + 0,55 × (−handicap_local)</pre>
+        </div>
+        <p>El modelo de totales de NBA es el más ruidoso: no sabe de bajas, ritmo de posesiones o gestión de minutos. Por eso se acerca mucho a la línea del mercado. La probabilidad final no pretende ser una verdad: pretende no ser una barbaridad.</p>
+      </section>
+
+      <section id="perfiles">
+        <h2>Los tres perfiles</h2>
+        <p>El mismo motor, tres formas de ordenar la misma lista. El perfil no cambia las cuotas ni los datos: cambia qué se prioriza.</p>
+        <table class="tabla-metodo">
+          <thead><tr><th>Perfil</th><th>Prob. mín.</th><th>Edge mín.</th><th>Cuota máx.</th><th>Prioridad</th></tr></thead>
+          <tbody>
+            <tr><td>Conservador</td><td class="lima">53 %</td><td class="lima">−1,5 %</td><td class="lima">2,20</td><td>Acertar. Acepta cuotas justas; stake base 0,40 u.</td></tr>
+            <tr><td>Equilibrado</td><td class="lima">50 %</td><td class="lima">0 %</td><td class="lima">3,50</td><td>Probabilidad y precio. El punto medio.</td></tr>
+            <tr><td>Valor</td><td class="lima">46 %</td><td class="lima">+2 %</td><td class="lima">4,50</td><td>Edge. Más riesgo, menos probabilidad.</td></tr>
+          </tbody>
+        </table>
+        <p>Un edge negativo pequeño no es una tragedia: puede ser el precio de una apuesta de alta probabilidad. Pero no es una apuesta de valor. La web lo etiqueta como <b>“cuota justa”</b> y no lo disfraza.</p>
+      </section>
+
+      <section id="confianza">
+        <h2>Qué significa “confianza”</h2>
+        <p>El número de confianza de cada pick es un <b>índice compuesto de 0 a 100</b>, no la probabilidad de acierto. Mezcla:</p>
+        <ul>
+          <li><b>Probabilidad final</b> del pick. Más probabilidad, más confianza.</li>
+          <li><b>Valor</b> (edge). Más precio a favor, más confianza.</li>
+          <li><b>Acuerdo entre casas.</b> Si las casas discrepan mucho, hay menos certeza.</li>
+          <li><b>Número de casas.</b> Menos casas, menos señal.</li>
+          <li><b>Modelo.</b> Si no hay modelo para ese mercado, se penaliza.</li>
+        </ul>
+        <p>Además se aplica un multiplicador por familia de mercado: un resultado final pesa más que un córner o una tarjeta, porque tiene menos varianza y más liquidez.</p>
+      </section>
+
+      <section id="limites">
+        <h2>Lo que no hacemos</h2>
+        <ul>
+          <li><b>No garantizamos nada.</b> Una probabilidad del 70 % sigue fallando 3 de cada 10 veces.</li>
+          <li><b>No publicamos un historial inventado.</b> El historial empieza vacío y se llena con resultados reales.</li>
+          <li><b>No perseguimos pérdidas.</b> Si un día sale mal, el siguiente se analiza desde cero.</li>
+          <li><b>No vendemos la combinada como segura.</b> Multiplicar cuotas multiplica el riesgo. La probabilidad de acertar 10 de 10 es mínima.</li>
+          <li><b>No ignoramos el margen de la casa.</b> Si no hay precio, no hay apuesta.</li>
+          <li><b>No usamos información privilegiada.</b> Todo sale de datos públicos y cuotas publicadas.</li>
+        </ul>
+      </section>
+
+      <section id="fuentes">
+        <h2>Fuentes y actualización</h2>
+        <p>El calendario, las clasificaciones y los averages salen de <b>ESPN</b>. Las cuotas comparadas salen de <b>BetExplorer</b>, que publica precios de casas como Bet365, 1xBet, 888sport, Codere, Luckia, Paf, Retabet, SpeedyBet, Sportium, Versus, William Hill y Winamax.</p>
+        <p>La foto de cuotas tiene fecha y hora. Una cuota de las 15:00 puede no existir a las 20:00. Antes de apostar, comprueba el precio en la casa. Si la cuota ha bajado, el edge puede haber desaparecido.</p>
+        <p>El generador está en <code>scripts/generar-datos.js</code>. Para actualizar: <code>node scripts/generar-datos.js</code>. También puedes editar el JSON desde el <a href="panel.html">panel</a>.</p>
+      </section>
+
+      <section id="responsable">
+        <h2>Juego responsable</h2>
+        <p>Esto es información, no una invitación a apostar. Si decides hacerlo, hazlo con dinero que puedas perder, con límites claros y sin intentar recuperar pérdidas.</p>
+        <ul>
+          <li>Solo mayores de 18 años. Comprueba la legalidad en tu comunidad autónoma.</li>
+          <li>Fija un presupuesto semanal y no lo amplíes después de una mala racha.</li>
+          <li>No pidas dinero prestado para apostar ni apuestes dinero que necesitas para otra cosa.</li>
+          <li>Si el juego deja de ser un entretenimiento, busca ayuda. En España: <a href="https://www.jugarbien.es" target="_blank" rel="noopener">jugarbien.es</a> y <a href="https://www.fejar.org" target="_blank" rel="noopener">FEJAR</a>.</li>
+          <li>El juego puede crear adicción. La probabilidad de perder a largo plazo siempre está del lado de la casa.</li>
+        </ul>
+      </section>
+
+      <section id="legal">
+        <h2>Aviso legal</h2>
+        <p class="aviso-legal">DIEZ es un proyecto informativo y estadístico. No es asesoramiento financiero, ni una recomendación personalizada, ni una garantía de resultados. Las cuotas, los mercados y la disponibilidad dependen de cada casa y pueden cambiar sin aviso. Verifica siempre las condiciones antes de realizar una apuesta. El usuario es el único responsable de sus decisiones. Los beneficios por apuestas pueden estar sujetos a impuestos según el país. Prohibido para menores de 18 años.</p>
+      </section>
+
+      <div class="pagina-cta">
+        <div><h2>¿Vemos las 10?</h2><p>Volver a la jornada, cambiar de perfil y revisar el cupón.</p></div>
+        <a class="boton boton-primario" href="./">Ir a las 10 <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="pie-marca"><span class="marca-icono marca-icono-pequeno">10</span><div><b>DIEZ</b><span>Apuestas del día</span></div></div>
+    <p class="pie-aviso">Contenido informativo. No es asesoramiento financiero ni una invitación a apostar. Las cuotas cambian y pueden no estar disponibles. Comprueba siempre las condiciones de la casa. Prohibido para menores de 18 años.</p>
+    <div class="pie-derecha"><span class="credito"><img src="assets/img/titinho-256.png" alt="" width="24" height="24" loading="lazy"> Hecho con amor <span class="corazon">♥</span> por <strong>Titinho</strong></span><span class="pie-enlaces"><a href="./">Las 10</a><a href="historial.html">Historial</a><a href="panel.html">Panel</a></span></div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b08">
+  <meta name="description" content="Panel de datos de DIEZ: edita eventos, cuotas, ajustes y descarga el JSON para publicar.">
+  <title>Panel de datos · DIEZ</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/img/titinho-256.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/app.css?v=20261214a">
+  <link rel="stylesheet" href="assets/css/pagina.css?v=20261214a">
+</head>
+<body>
+  <div class="textura" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="marca" href="./"><span class="marca-icono">10</span><span class="marca-texto"><b>DIEZ</b><small>apuestas del día</small></span></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="./">Las 10</a>
+      <a href="metodologia.html">Método</a>
+      <a href="historial.html">Historial</a>
+      <a href="panel.html" aria-current="page">Panel</a>
+    </nav>
+    <div class="topbar-derecha"><span class="fecha-top">Edición estática</span><a class="banca-boton" href="./">Ver la web</a></div>
+  </header>
+
+  <main class="panel">
+    <header class="panel-cabecera">
+      <div>
+        <p class="kicker"><span class="punto"></span> Panel de datos</p>
+        <h1>Control de la<br>jornada.</h1>
+        <p>Edita los eventos, las cuotas y los ajustes. El panel no escribe en el servidor: descarga <code>apuestas-actual.json</code> y súbelo al repositorio. Guardamos un borrador en tu navegador por si cierras sin querer.</p>
+      </div>
+      <div class="panel-acciones">
+        <button class="boton boton-primario" type="button" data-accion="preview">Vista previa</button>
+        <button class="boton boton-fantasma" type="button" data-accion="validar">Validar</button>
+        <button class="boton boton-fantasma" type="button" data-accion="descargar">Descargar JSON</button>
+        <label class="boton boton-fantasma importar-label">Importar<input id="importar" type="file" accept=".json,application/json"></label>
+      </div>
+    </header>
+
+    <div class="panel-aviso" id="panel-aviso">Cargando datos…</div>
+
+    <div class="panel-grid">
+      <div>
+        <section class="panel-seccion" aria-labelledby="t-resumen">
+          <h2 id="t-resumen">Resumen</h2>
+          <div id="panel-resumen" class="panel-hint">—</div>
+        </section>
+        <section class="panel-seccion" aria-labelledby="t-ajustes">
+          <h2 id="t-ajustes">Ajustes</h2>
+          <div id="form-ajustes"></div>
+        </section>
+      </div>
+
+      <section class="panel-seccion panel-seccion-ancha" aria-labelledby="t-eventos">
+        <div class="panel-seccion-cabeza">
+          <h2 id="t-eventos">Eventos</h2>
+          <button class="boton-mini" type="button" data-accion="add-evento">+ Añadir evento</button>
+        </div>
+        <p class="panel-hint">Cada mercado guarda sus opciones y las cuotas por casa. Puedes pegar el JSON de opciones y cuotas. Para córners o tarjetas, usa los presets y escribe la probabilidad del modelo a mano.</p>
+        <div id="eventos"></div>
+      </section>
+    </div>
+
+    <section class="panel-seccion" id="preview-seccion" hidden>
+      <div class="panel-seccion-cabeza"><h2>Vista previa de las 10</h2><button class="boton-mini" type="button" data-accion="cerrar-preview">Cerrar</button></div>
+      <div id="preview" class="panel-preview"></div>
+    </section>
+
+    <section class="panel-seccion" id="json-seccion">
+      <div class="panel-seccion-cabeza"><h2>JSON completo</h2><div class="panel-pie-acciones" style="margin:0"><button class="boton-mini" type="button" data-accion="volcar-json">Volcar estado</button><button class="boton-mini" type="button" data-accion="formatear">Formatear</button><button class="boton-mini" type="button" data-accion="aplicar-json">Aplicar JSON</button></div></div>
+      <p class="panel-hint">La fuente de verdad es el estado del panel. El textarea se rellena al pulsar “Volcar estado”. Si pegas un JSON y aplicas, se valida antes de reemplazar.</p>
+      <textarea id="json" spellcheck="false" aria-label="JSON completo de la jornada"></textarea>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="pie-marca"><span class="marca-icono marca-icono-pequeno">10</span><div><b>DIEZ</b><span>Apuestas del día</span></div></div>
+    <p class="pie-aviso">Panel para uso local. En GitHub Pages o Vercel no hay backend: los cambios se publican descargando el JSON y haciendo commit. No expongas datos privados.</p>
+    <div class="pie-derecha"><span class="credito"><img src="assets/img/titinho-256.png" alt="" width="24" height="24" loading="lazy"> Hecho con amor <span class="corazon">♥</span> por <strong>Titinho</strong></span><span class="pie-enlaces"><a href="./">Las 10</a><a href="metodologia.html">Método</a><a href="historial.html">Historial</a></span></div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/js/engine.js?v=20261214a"></script>
+  <script src="assets/js/panel.js?v=20261214a"></script>
+</body>
+</html>

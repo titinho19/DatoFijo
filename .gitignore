@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+.env
+.env.*
+data/backups/
+_original/
+.vscode/
+.idea/

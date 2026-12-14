@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="DIEZ">
+  <rect width="64" height="64" rx="13" fill="#d6ff3f"/>
+  <text x="32" y="43" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="31" font-weight="900" letter-spacing="-2" fill="#080b08">10</text>
+  <rect x="10" y="49" width="44" height="3" fill="#080b08"/>
+</svg>

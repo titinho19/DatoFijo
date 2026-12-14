@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b08">
+  <meta name="description" content="Historial de DIEZ: resultados reales, aciertos, stake y ROI. Sin récords inventados.">
+  <title>Historial · DIEZ</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/img/titinho-256.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/app.css?v=20261214a">
+  <link rel="stylesheet" href="assets/css/pagina.css?v=20261214a">
+</head>
+<body>
+  <div class="textura" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="marca" href="./"><span class="marca-icono">10</span><span class="marca-texto"><b>DIEZ</b><small>apuestas del día</small></span></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="./">Las 10</a>
+      <a href="metodologia.html">Método</a>
+      <a href="historial.html" aria-current="page">Historial</a>
+      <a href="panel.html">Panel</a>
+    </nav>
+    <div class="topbar-derecha"><span class="fecha-top">Sin maquillaje</span><a class="banca-boton" href="./">Volver a las 10</a></div>
+  </header>
+
+  <main class="pagina">
+    <header class="pagina-hero">
+      <div>
+        <p class="kicker"><span class="punto"></span> Historial</p>
+        <h1>El récord,<br><span class="verde">sin</span><br>maquillaje.</h1>
+        <p class="lede">Aquí solo entran resultados reales. No hay días de demostración disfrazados de récord, ni picks “acertados” después de jugados. El historial empieza vacío y se llena cuando se cierra la jornada.</p>
+      </div>
+      <div class="pagina-meta">
+        <span>Días <b id="meta-dias">—</b></span>
+        <span>Picks <b id="meta-picks">—</b></span>
+        <span>ROI <b id="meta-roi">—</b></span>
+        <span>Actualizado <b id="meta-actualizado">—</b></span>
+      </div>
+    </header>
+
+    <div class="prosa" style="max-width:100%">
+      <section>
+        <div id="historial-contenido">
+          <div class="historial-vacio">
+            <div class="numero">0</div>
+            <h2>Aún no hay días cerrados</h2>
+            <p>No inventamos un track récord. Cuando termine la jornada, añade el resultado real en <code>data/historial.json</code> y aparecerá aquí con su stake, retorno y ROI.</p>
+            <p><a class="boton boton-fantasma" href="panel.html">Abrir el panel</a> <a class="boton boton-fantasma" href="metodologia.html">Leer el método</a></p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Cómo se calcula</h2>
+        <p>El historial es deliberadamente simple. Cada día guarda el número de picks, los aciertos, el stake en unidades y el retorno. El ROI es <code>(retorno − stake) / stake</code>. No se recalcula con cuotas de después ni se cambia el pick a posteriori.</p>
+        <div class="formula">
+          <div class="formula-titulo">Formato de un día</div>
+          <pre>{
+  "fecha": "2026-12-14",
+  "perfil": "equilibrado",
+  "picks": 10,
+  "acertadas": 6,
+  "stake_u": 5.38,
+  "retorno_u": 5.72,
+  "beneficio_u": 0.34
+}</pre>
+        </div>
+        <p>El archivo está en <code>data/historial.json</code>. Si prefieres automatizarlo, puedes escribir un script que lea los resultados de tu fuente y añada el día. La web solo pinta lo que hay en el archivo.</p>
+      </section>
+
+      <div class="pagina-cta">
+        <div><h2>La transparencia es el producto</h2><p>Si un día sale mal, se queda en el historial. Si sale bien, también.</p></div>
+        <a class="boton boton-primario" href="./">Ver la jornada <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="pie-marca"><span class="marca-icono marca-icono-pequeno">10</span><div><b>DIEZ</b><span>Apuestas del día</span></div></div>
+    <p class="pie-aviso">Contenido informativo. No es asesoramiento financiero ni una invitación a apostar. Las cuotas cambian y pueden no estar disponibles. Comprueba siempre las condiciones de la casa. Prohibido para menores de 18 años.</p>
+    <div class="pie-derecha"><span class="credito"><img src="assets/img/titinho-256.png" alt="" width="24" height="24" loading="lazy"> Hecho con amor <span class="corazon">♥</span> por <strong>Titinho</strong></span><span class="pie-enlaces"><a href="./">Las 10</a><a href="metodologia.html">Método</a><a href="panel.html">Panel</a></span></div>
+  </footer>
+
+  <script src="assets/js/historial.js?v=20261214a"></script>
+</body>
+</html>
