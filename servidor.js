@@ -5,7 +5,7 @@
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
-const { exec } = require('child_process');
+const { spawn } = require('child_process');
 
 const RAIZ = __dirname;
 const PUERTO = Number(process.env.PORT) || 8080;
@@ -69,7 +69,9 @@ servidor.listen(PUERTO, '127.0.0.1', () => {
   console.log(`\n  DIEZ · ${url}\n`);
   console.log('  Ctrl+C para parar.\n');
   if (process.env.ABRIR === '1') {
-    const cmd = process.platform === 'win32' ? `start "" "${url}"` : process.platform === 'darwin' ? `open "${url}"` : `xdg-open "${url}"`;
-    exec(cmd, { shell: process.platform === 'win32' ? 'cmd.exe' : undefined });
+    const cmd = process.platform === 'win32' ? 'cmd' : process.platform === 'darwin' ? 'open' : 'xdg-open';
+    const args = process.platform === 'win32' ? ['/c', 'start', '', url] : [url];
+    const hijo = spawn(cmd, args, { windowsHide: true, detached: true, stdio: 'ignore' });
+    hijo.unref();
   }
 });

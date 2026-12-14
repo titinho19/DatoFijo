@@ -370,7 +370,7 @@
       return `<button class="chip ${estado.deporte === d ? 'activo' : ''}" type="button" data-deporte="${esc(d)}" aria-pressed="${estado.deporte === d}">${ICONOS[d] || ICONOS.todos} ${esc(nombre)} <span class="cuenta">${n}</span></button>`;
     }).join('');
     $('perfiles').innerHTML = Object.entries(PERFILES).map(([k, v]) =>
-      `<button class="perfil ${estado.perfil === k ? 'activo' : ''}" type="button" data-perfil="${k}" title="${esc(v.desc)}">${esc(v.nombre)}</button>`
+      `<button class="perfil ${estado.perfil === k ? 'activo' : ''}" type="button" data-perfil="${k}" title="${esc(v.desc)}" aria-pressed="${estado.perfil === k}">${esc(v.nombre)}</button>`
     ).join('');
   }
 
@@ -398,7 +398,7 @@
         <span>Edge medio <b class="${r.edge >= 0 ? 'pos' : 'neg'}">${signedPct(r.edge)}</b></span>
         ${estado.aviso ? `<span class="aviso-inline">${esc(estado.aviso)}</span>` : ''}
       </div>
-      <button class="enlace-boton" type="button" data-radar>${radarBoton}</button>`;
+      <button class="enlace-boton" type="button" data-radar aria-expanded="${estado.verRadar}" aria-controls="radar">${radarBoton}</button>`;
   }
 
   function tarjetaPick(p) {
@@ -522,8 +522,8 @@
     $('cupon').innerHTML = `
       <div class="cupon-cabeza"><h2>Tu cupón</h2><span class="cupon-count">${picks.length}</span></div>
       <div class="cupon-modo" role="group" aria-label="Modo de cupón">
-        <button class="modo ${estado.modo === 'singles' ? 'activo' : ''}" type="button" data-modo="singles">Singles</button>
-        <button class="modo ${estado.modo === 'combinada' ? 'activo' : ''}" type="button" data-modo="combinada">Combinada</button>
+        <button class="modo ${estado.modo === 'singles' ? 'activo' : ''}" type="button" data-modo="singles" aria-pressed="${estado.modo === 'singles'}">Singles</button>
+        <button class="modo ${estado.modo === 'combinada' ? 'activo' : ''}" type="button" data-modo="combinada" aria-pressed="${estado.modo === 'combinada'}">Combinada</button>
       </div>
       ${picks.length
         ? `<div class="cupon-lista">${picks.map(itemCupon).join('')}</div>`

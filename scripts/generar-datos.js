@@ -133,7 +133,7 @@ const CASAS = {
 const args = process.argv.slice(2);
 const opciones = {
   fecha: (args.find(a => a.startsWith('--fecha=')) || '').split('=')[1] || null,
-  limiteEventos: Number((args.find(a => a.startsWith('--limite-eventos=')) || '').split('=')[1]) || 18,
+  limiteEventos: Number((args.find(a => a.startsWith('--limite-eventos=')) || '').split('=')[1]) || 24,
   dry: args.includes('--dry'),
   debug: args.includes('--debug')
 };
@@ -208,7 +208,8 @@ async function bajar(url, tipo = 'texto', intentos = 3) {
           'user-agent': UA,
           'accept': tipo === 'json' ? 'application/json, text/plain, */*' : 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
           'accept-language': 'es-ES,es;q=0.9,en;q=0.8'
-        }
+        },
+        signal: AbortSignal.timeout(20000)
       });
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
       return tipo === 'json' ? await r.json() : await r.text();
@@ -822,13 +823,13 @@ async function main() {
     console.log('\n(dry) no se ha escrito nada');
   }
 
-  const evaluados = Engine.evaluarTodo(eventos, Engine.configPerfil(AJUSTES, 'equilibrado'));
-  const positivos = evaluados.filter(c => c.pFinal >= 0.52 && c.edge > 0 && c.nCasas >= 3);
-  console.log(`\nEventos: ${eventos.length} · mercados: ${totalMercados} · casas: ${casas.size} · candidatos con valor: ${positivos.length}`);
-  const top = positivos.sort((a, b) => b.puntuacion - a.puntuacion).slice(0, 10);
-  for (const c of top) {
-    console.log(`  ${c.confianza.toString().padStart(3)} | ${c.local} - ${c.visitante} | ${c.mercado}: ${c.seleccion} | ${c.cuota.toFixed(2)} ${c.casa} | p ${pct(c.pFinal)} | edge ${(c.edge * 100).toFixed(1)} %`);
-  }
+  const res = Engine.seleccionar(eventos, AJUSTES, AJUSTES.perfil, 10);
+  const conValor = res.evaluados.filter(c => c.edge >= 0.02 && c.nCasas >= 3).length;
+  console.log(`\nEventos: ${eventos.length} · mercados: ${totalMercados} · casas: ${casas.size} · picks con valor: ${conValor}`);
+  console.log(`Selección por defecto (${AJUSTES.perfil}): ${res.picks.length} picks${res.aviso ? ` · ${res.aviso}` : ''}`);
+  res.picks.forEach((c, i) => {
+    console.log(`  ${String(i + 1).padStart(2, '0')} | ${c.confianza.toString().padStart(3)} | ${c.local} - ${c.visitante} | ${c.mercado}: ${c.seleccion} | ${c.cuota.toFixed(2)} ${c.casa} | p ${pct(c.pFinal)} | edge ${(c.edge * 100).toFixed(1)} %`);
+  });
 }
 
 main().catch(e => {

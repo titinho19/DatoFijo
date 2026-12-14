@@ -189,7 +189,7 @@
 .mercado-editor > summary::-webkit-details-marker { display: none; }
 .mercado-editor[open] > summary { border-bottom: 1px solid var(--linea); }
 .mercado-cuerpo { padding: 10px; display: grid; gap: 8px; }
-.boton-mini { padding: 6px 8px; border: 1px solid var(--linea-fuerte); background: transparent; color: var(--lima); font: 500 8.5px/1 var(--mono); text-transform: uppercase; letter-spacing: .05em; }
+.boton-mini { padding: 6px 8px; min-height: 26px; border: 1px solid var(--linea-fuerte); background: transparent; color: var(--lima); font: 500 8.5px/1 var(--mono); text-transform: uppercase; letter-spacing: .05em; }
 .boton-mini:hover { background: var(--lima); color: var(--fondo); }
 .boton-peligro { border-color: rgba(255, 107, 61, .4); color: var(--naranja); }
 .boton-peligro:hover { background: var(--naranja); color: var(--fondo); }
