@@ -7,6 +7,20 @@
 const BASE = 'https://api.the-odds-api.com/v4';
 const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 
+// Casas con presencia o marca accesible desde España. Las variantes regionales
+// (Winamax FR/DE, Unibet FR/SE/NL, Codere IT...) se mantienen porque el usuario
+// puede contrastar el precio en la versión española de la marca.
+const CASAS = [
+  'william hill', 'winamax', 'betclic', '1xbet', 'unibet', '888sport',
+  'betfair', 'marathon bet', 'codere', 'pinnacle', 'bet365', 'bwin',
+  'sportium', 'luckia', 'retabet', 'paf', 'betway', 'betano'
+];
+
+function casaPermitida(titulo) {
+  const n = norm(titulo);
+  return CASAS.some(c => n === c || n.startsWith(c + ' '));
+}
+
 function precio(outcome) {
   const p = Number(outcome?.price);
   return Number.isFinite(p) && p > 1 ? p : null;
@@ -165,6 +179,7 @@ async function eventosLiga(liga, apiKey) {
   return json.map(ev => {
     const books = new Map();
     for (const b of ev.bookmakers || []) {
+      if (!casaPermitida(b.title || b.key)) continue;
       const book = books.get(b.key) || { title: b.title || b.key, h2h: null, totals: [], spreads: [] };
       const h2h = (b.markets || []).find(m => m.key === 'h2h');
       const totals = (b.markets || []).find(m => m.key === 'totals');

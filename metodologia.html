@@ -11,8 +11,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/app.css?v=20261214a">
-  <link rel="stylesheet" href="assets/css/pagina.css?v=20261214a">
+  <link rel="stylesheet" href="assets/css/app.css?v=20261214b">
+  <link rel="stylesheet" href="assets/css/pagina.css?v=20261214b">
 </head>
 <body>
   <div class="textura" aria-hidden="true"></div>
@@ -35,7 +35,7 @@
         <p class="lede">No hay una fórmula que garantice premios. Hay un proceso reproducible: comparar lo que pagan las casas, estimar una probabilidad con datos y decidir cuánto arriesgar. Esto es todo lo que hay detrás de las 10.</p>
       </div>
       <div class="pagina-meta">
-        <span>Cuotas <b>31 casas</b></span>
+        <span>Cuotas <b>12 casas</b></span>
         <span>Datos <b>ESPN</b></span>
         <span>Modelo <b>Poisson + normal</b></span>
         <span>Stake <b>Kelly fraccionado</b></span>
@@ -173,7 +173,7 @@ margen_ajustado = 0,45 × margen_modelo + 0,55 × (−handicap_local)</pre>
 
       <section id="fuentes">
         <h2>Fuentes y actualización</h2>
-        <p>El calendario, las clasificaciones y los averages salen de <b>ESPN</b>. Las cuotas comparadas salen de <b>The Odds API</b> (hasta 31 casas en la muestra) y, en el modo local sin clave, de <b>BetExplorer</b>. Casas como Bet365, Pinnacle, 1xBet, Winamax, Unibet, William Hill, FanDuel, DraftKings y muchas más.</p>
+        <p>El calendario, las clasificaciones y los averages salen de <b>ESPN</b>. Las cuotas comparadas salen de <b>The Odds API</b> (hasta 31 bookmakers, filtrados a 12 casas accesibles desde España: 1xBet, Betfair, 888sport, William Hill, Winamax, Unibet, Codere, Betclic, Marathon Bet, entre otras) y, en el modo local sin clave, de <b>BetExplorer</b>.</p>
         <p>La foto de cuotas tiene fecha y hora. Una cuota de las 15:00 puede no existir a las 20:00. Antes de apostar, comprueba el precio en la casa. Si la cuota ha bajado, el edge puede haber desaparecido.</p>
         <p>El generador está en <code>scripts/generar-datos.js</code>. Para actualizar: <code>node scripts/generar-datos.js</code>. También puedes editar el JSON desde el <a href="panel.html">panel</a>.</p>
       </section>

@@ -3,19 +3,19 @@
     "version": 1,
     "titulo": "Las 10 del día",
     "fecha": "2026-12-14",
-    "actualizado": "2026-12-14T15:47:24.746Z",
-    "actualizado_texto": "14/12/26, 16:47",
+    "actualizado": "2026-12-14T15:52:07.168Z",
+    "actualizado_texto": "14/12/26, 16:52",
     "origen": "real",
     "fuentes": [
       "ESPN (calendario, clasificaciones y estadísticas)",
       "The Odds API (cuotas multi-casa)"
     ],
-    "casas": 31,
+    "casas": 12,
     "eventos": 19,
-    "mercados": 53,
+    "mercados": 48,
     "moneda": "EUR",
     "banca_sugerida": 1000,
-    "aviso": "Cuotas comparadas el 14/12/26, 16:47 (Europe/Madrid). Son cuotas de mercado y pueden cambiar. No hay ninguna apuesta garantizada. 18+."
+    "aviso": "Cuotas comparadas el 14/12/26, 16:52 (Europe/Madrid). Son cuotas de mercado y pueden cambiar. No hay ninguna apuesta garantizada. 18+."
   },
   "ajustes": {
     "perfil": "equilibrado",
@@ -142,19 +142,11 @@
               }
             },
             {
-              "casa": "BetAnything",
-              "odds": {
-                "1": 4.47,
-                "2": 1.86,
-                "X": 3.65
-              }
-            },
-            {
               "casa": "Betclic (FR)",
               "odds": {
                 "1": 4.2,
                 "2": 1.84,
-                "X": 3.58
+                "X": 3.6
               }
             },
             {
@@ -166,59 +158,11 @@
               }
             },
             {
-              "casa": "BetOnline.Ag",
-              "odds": {
-                "1": 4.47,
-                "2": 1.86,
-                "X": 3.65
-              }
-            },
-            {
-              "casa": "Betsson",
-              "odds": {
-                "1": 4.26,
-                "2": 1.87,
-                "X": 3.52
-              }
-            },
-            {
               "casa": "Codere (IT)",
               "odds": {
-                "1": 4.2,
-                "2": 1.84,
-                "X": 3.6
-              }
-            },
-            {
-              "casa": "Coolbet",
-              "odds": {
-                "1": 4.65,
-                "2": 1.87,
-                "X": 3.7
-              }
-            },
-            {
-              "casa": "Everygame",
-              "odds": {
-                "1": 4.5,
-                "2": 1.83,
-                "X": 3.5
-              }
-            },
-            {
-              "casa": "GTbets",
-              "odds": {
-                "1": 4.43,
-                "2": 1.85,
-                "X": 3.6
-              }
-            },
-            {
-              "casa": "LeoVegas (SE)",
-              "odds": {
-                "1": 4.4,
-                "2": 1.83,
-                "X": 3.5
+                "1": 4.1,
+                "2": 1.86,
+                "X": 3.55
               }
             },
             {
@@ -227,46 +171,6 @@
                 "1": 4.5,
                 "2": 1.87,
                 "X": 3.64
-              }
-            },
-            {
-              "casa": "Matchbook",
-              "odds": {
-                "1": 4.6,
-                "2": 1.93,
-                "X": 3.7
-              }
-            },
-            {
-              "casa": "MyBookie.Ag",
-              "odds": {
-                "1": 4.2,
-                "2": 1.85,
-                "X": 3.55
-              }
-            },
-            {
-              "casa": "Nordic Bet",
-              "odds": {
-                "1": 4.25,
-                "2": 1.88,
-                "X": 3.5
-              }
-            },
-            {
-              "casa": "PMU (FR)",
-              "odds": {
-                "1": 4.1,
-                "2": 1.75,
-                "X": 3.3
-              }
-            },
-            {
-              "casa": "Tipico",
-              "odds": {
-                "1": 4.4,
-                "2": 1.83,
-                "X": 3.5
               }
             },
             {
@@ -346,20 +250,6 @@
               }
             },
             {
-              "casa": "BetOnline.Ag",
-              "odds": {
-                "over": 1.96,
-                "under": 1.88
-              }
-            },
-            {
-              "casa": "Betsson",
-              "odds": {
-                "over": 1.96,
-                "under": 1.86
-              }
-            },
-            {
               "casa": "Codere (IT)",
               "odds": {
                 "over": 1.87,
@@ -367,59 +257,10 @@
               }
             },
             {
-              "casa": "Coolbet",
-              "odds": {
-                "over": 1.95,
-                "under": 1.92
-              }
-            },
-            {
-              "casa": "GTbets",
-              "odds": {
-                "over": 1.88,
-                "under": 1.88
-              }
-            },
-            {
-              "casa": "LeoVegas (SE)",
-              "odds": {
-                "over": 1.96,
-                "under": 1.85
-              }
-            },
-            {
               "casa": "Marathon Bet",
               "odds": {
                 "over": 1.93,
                 "under": 1.89
-              }
-            },
-            {
-              "casa": "MyBookie.Ag",
-              "odds": {
-                "over": 1.91,
-                "under": 1.83
-              }
-            },
-            {
-              "casa": "Nordic Bet",
-              "odds": {
-                "over": 1.95,
-                "under": 1.85
-              }
-            },
-            {
-              "casa": "PMU (FR)",
-              "odds": {
-                "over": 1.83,
-                "under": 1.73
-              }
-            },
-            {
-              "casa": "Tipico",
-              "odds": {
-                "over": 1.85,
-                "under": 1.9
               }
             },
             {
@@ -443,8 +284,8 @@
         "tesis": [
           "El modelo Poisson estima 1.18 goles para Hull City y 0.90 para Tottenham Hotspur.",
           "En la clasificación, Hull City promedia 1.50 puntos por partido y Tottenham Hotspur 1.43.",
-          "El mercado compara 24 casas: 41,1 % para Hull City, 31,8 % para el empate y 27,0 % para Tottenham Hotspur.",
-          "Mejores cuotas del 1X2: 4.65 (Coolbet), 3.70 (Betfair) y 1.93 (Betfair)."
+          "El mercado compara 12 casas: 41,1 % para Hull City, 31,8 % para el empate y 27,0 % para Tottenham Hotspur.",
+          "Mejores cuotas del 1X2: 4.60 (Betfair), 3.70 (Betfair) y 1.93 (Betfair)."
         ],
         "riesgos": [
           "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
@@ -551,49 +392,9 @@
               }
             },
             {
-              "casa": "BetOnline.Ag",
-              "odds": {
-                "1": 2.67,
-                "2": 2.89,
-                "X": 3.18
-              }
-            },
-            {
-              "casa": "Betsson",
-              "odds": {
-                "1": 2.6,
-                "2": 2.82,
-                "X": 3.15
-              }
-            },
-            {
               "casa": "Codere (IT)",
               "odds": {
                 "1": 2.7,
-                "2": 2.75,
-                "X": 3.1
-              }
-            },
-            {
-              "casa": "Coolbet",
-              "odds": {
-                "1": 2.65,
-                "2": 2.9,
-                "X": 3.25
-              }
-            },
-            {
-              "casa": "Everygame",
-              "odds": {
-                "1": 2.65,
-                "2": 2.85,
-                "X": 3.1
-              }
-            },
-            {
-              "casa": "LeoVegas (SE)",
-              "odds": {
-                "1": 2.48,
                 "2": 2.75,
                 "X": 3.1
               }
@@ -604,38 +405,6 @@
                 "1": 2.66,
                 "2": 2.94,
                 "X": 3.18
-              }
-            },
-            {
-              "casa": "Matchbook",
-              "odds": {
-                "1": 2.74,
-                "2": 2.98,
-                "X": 3.3
-              }
-            },
-            {
-              "casa": "Nordic Bet",
-              "odds": {
-                "1": 2.58,
-                "2": 2.82,
-                "X": 3.15
-              }
-            },
-            {
-              "casa": "PMU (FR)",
-              "odds": {
-                "1": 2.43,
-                "2": 2.7,
-                "X": 3
-              }
-            },
-            {
-              "casa": "Tipico",
-              "odds": {
-                "1": 2.55,
-                "2": 2.9,
-                "X": 3.1
               }
             },
             {
@@ -715,20 +484,6 @@
               }
             },
             {
-              "casa": "BetOnline.Ag",
-              "odds": {
-                "over": 2.16,
-                "under": 1.74
-              }
-            },
-            {
-              "casa": "Betsson",
-              "odds": {
-                "over": 2.03,
-                "under": 1.81
-              }
-            },
-            {
               "casa": "Codere (IT)",
               "odds": {
                 "over": 2.02,
@@ -736,52 +491,10 @@
               }
             },
             {
-              "casa": "Coolbet",
-              "odds": {
-                "over": 2.13,
-                "under": 1.79
-              }
-            },
-            {
-              "casa": "LeoVegas (SE)",
-              "odds": {
-                "over": 2.05,
-                "under": 1.74
-              }
-            },
-            {
               "casa": "Marathon Bet",
               "odds": {
                 "over": 2.1,
                 "under": 1.75
-              }
-            },
-            {
-              "casa": "Matchbook",
-              "odds": {
-                "over": 2.14,
-                "under": 1.86
-              }
-            },
-            {
-              "casa": "Nordic Bet",
-              "odds": {
-                "over": 2,
-                "under": 1.78
-              }
-            },
-            {
-              "casa": "PMU (FR)",
-              "odds": {
-                "over": 1.93,
-                "under": 1.65
-              }
-            },
-            {
-              "casa": "Tipico",
-              "odds": {
-                "over": 2,
-                "under": 1.77
               }
             },
             {
@@ -805,7 +518,7 @@
         "tesis": [
           "El modelo Poisson estima 1.16 goles para Espanyol y 0.79 para Celta Vigo.",
           "En la clasificación, Espanyol promedia 1.13 puntos por partido y Celta Vigo 0.87.",
-          "El mercado compara 20 casas: 43,3 % para Espanyol, 32,6 % para el empate y 24,0 % para Celta Vigo.",
+          "El mercado compara 11 casas: 43,3 % para Espanyol, 32,6 % para el empate y 24,0 % para Celta Vigo.",
           "Mejores cuotas del 1X2: 2.74 (Betfair), 3.30 (Betfair) y 2.98 (1xBet)."
         ],
         "riesgos": [
@@ -921,22 +634,6 @@
               }
             },
             {
-              "casa": "BetOnline.Ag",
-              "odds": {
-                "1": 1.82,
-                "2": 4.3,
-                "X": 3.95
-              }
-            },
-            {
-              "casa": "Betsson",
-              "odds": {
-                "1": 1.8,
-                "2": 4.25,
-                "X": 3.8
-              }
-            },
-            {
               "casa": "Codere (IT)",
               "odds": {
                 "1": 1.8,
@@ -945,83 +642,11 @@
               }
             },
             {
-              "casa": "Coolbet",
-              "odds": {
-                "1": 1.83,
-                "2": 4.3,
-                "X": 4
-              }
-            },
-            {
-              "casa": "Everygame",
-              "odds": {
-                "1": 1.8,
-                "2": 4.1,
-                "X": 3.85
-              }
-            },
-            {
-              "casa": "GTbets",
-              "odds": {
-                "1": 1.83,
-                "2": 4.19,
-                "X": 3.8
-              }
-            },
-            {
-              "casa": "LeoVegas (SE)",
-              "odds": {
-                "1": 1.74,
-                "2": 4.1,
-                "X": 3.7
-              }
-            },
-            {
               "casa": "Marathon Bet",
               "odds": {
                 "1": 1.83,
                 "2": 4.15,
                 "X": 3.88
-              }
-            },
-            {
-              "casa": "Matchbook",
-              "odds": {
-                "1": 1.85,
-                "2": 4.6,
-                "X": 4.1
-              }
-            },
-            {
-              "casa": "MyBookie.Ag",
-              "odds": {
-                "1": 1.79,
-                "2": 4.1,
-                "X": 3.9
-              }
-            },
-            {
-              "casa": "Nordic Bet",
-              "odds": {
-                "1": 1.8,
-                "2": 4.2,
-                "X": 3.75
-              }
-            },
-            {
-              "casa": "PMU (FR)",
-              "odds": {
-                "1": 1.68,
-                "2": 3.95,
-                "X": 3.55
-              }
-            },
-            {
-              "casa": "Tipico",
-              "odds": {
-                "1": 1.75,
-                "2": 4.3,
-                "X": 3.9
               }
             },
             {
@@ -1101,13 +726,6 @@
               }
             },
             {
-              "casa": "Betsson",
-              "odds": {
-                "over": 1.68,
-                "under": 2.21
-              }
-            },
-            {
               "casa": "Codere (IT)",
               "odds": {
                 "over": 1.61,
@@ -1115,52 +733,10 @@
               }
             },
             {
-              "casa": "GTbets",
-              "odds": {
-                "over": 1.68,
-                "under": 2.22
-              }
-            },
-            {
-              "casa": "LeoVegas (SE)",
-              "odds": {
-                "over": 1.66,
-                "under": 2.2
-              }
-            },
-            {
               "casa": "Marathon Bet",
               "odds": {
                 "over": 1.64,
                 "under": 2.27
-              }
-            },
-            {
-              "casa": "MyBookie.Ag",
-              "odds": {
-                "over": 1.62,
-                "under": 2.22
-              }
-            },
-            {
-              "casa": "Nordic Bet",
-              "odds": {
-                "over": 1.65,
-                "under": 2.18
-              }
-            },
-            {
-              "casa": "PMU (FR)",
-              "odds": {
-                "over": 1.56,
-                "under": 2.07
-              }
-            },
-            {
-              "casa": "Tipico",
-              "odds": {
-                "over": 1.6,
-                "under": 2.25
               }
             },
             {
@@ -1184,7 +760,7 @@
         "tesis": [
           "El modelo Poisson estima 1.90 goles para Atalanta y 1.30 para Genoa.",
           "En la clasificación, Atalanta promedia 1.36 puntos por partido y Genoa 1.21.",
-          "El mercado compara 23 casas: 50,7 % para Atalanta, 24,0 % para el empate y 25,3 % para Genoa.",
+          "El mercado compara 12 casas: 50,7 % para Atalanta, 24,0 % para el empate y 25,3 % para Genoa.",
           "Mejores cuotas del 1X2: 1.88 (1xBet), 4.10 (Betfair) y 4.60 (Betfair)."
         ],
         "riesgos": [
@@ -1287,7 +863,7 @@
               "casa": "Betclic (FR)",
               "odds": {
                 "1": 1.35,
-                "2": 7.75,
+                "2": 8,
                 "X": 5.25
               }
             },
@@ -1300,59 +876,11 @@
               }
             },
             {
-              "casa": "BetOnline.Ag",
-              "odds": {
-                "1": 1.39,
-                "2": 8.3,
-                "X": 5.08
-              }
-            },
-            {
-              "casa": "Betsson",
-              "odds": {
-                "1": 1.38,
-                "2": 8.1,
-                "X": 4.85
-              }
-            },
-            {
               "casa": "Codere (IT)",
               "odds": {
                 "1": 1.38,
-                "2": 7.4,
-                "X": 4.9
-              }
-            },
-            {
-              "casa": "Coolbet",
-              "odds": {
-                "1": 1.42,
-                "2": 8.25,
-                "X": 5
-              }
-            },
-            {
-              "casa": "Everygame",
-              "odds": {
-                "1": 1.4,
-                "2": 8,
-                "X": 4.75
-              }
-            },
-            {
-              "casa": "GTbets",
-              "odds": {
-                "1": 1.44,
                 "2": 7.6,
-                "X": 4.88
-              }
-            },
-            {
-              "casa": "LeoVegas (SE)",
-              "odds": {
-                "1": 1.34,
-                "2": 8,
-                "X": 4.7
+                "X": 5
               }
             },
             {
@@ -1364,51 +892,11 @@
               }
             },
             {
-              "casa": "Matchbook",
-              "odds": {
-                "1": 1.4,
-                "2": 9.4,
-                "X": 5.3
-              }
-            },
-            {
-              "casa": "MyBookie.Ag",
-              "odds": {
-                "1": 1.36,
-                "2": 7.7,
-                "X": 5.1
-              }
-            },
-            {
-              "casa": "Nordic Bet",
-              "odds": {
-                "1": 1.37,
-                "2": 8,
-                "X": 4.8
-              }
-            },
-            {
-              "casa": "PMU (FR)",
-              "odds": {
-                "1": 1.3,
-                "2": 7.5,
-                "X": 4.5
-              }
-            },
-            {
-              "casa": "Tipico",
-              "odds": {
-                "1": 1.35,
-                "2": 7.8,
-                "X": 5.2
-              }
-            },
-            {
               "casa": "Unibet (FR)",
               "odds": {
                 "1": 1.34,
-                "2": 8,
-                "X": 5.3
+                "2": 8.5,
+                "X": 5.2
               }
             },
             {
@@ -1480,13 +968,6 @@
               }
             },
             {
-              "casa": "Betsson",
-              "odds": {
-                "over": 1.63,
-                "under": 2.31
-              }
-            },
-            {
               "casa": "Codere (IT)",
               "odds": {
                 "over": 1.59,
@@ -1494,51 +975,9 @@
               }
             },
             {
-              "casa": "GTbets",
-              "odds": {
-                "over": 1.69,
-                "under": 2.13
-              }
-            },
-            {
-              "casa": "LeoVegas (SE)",
-              "odds": {
-                "over": 1.68,
-                "under": 2.2
-              }
-            },
-            {
               "casa": "Marathon Bet",
               "odds": {
                 "over": 1.66,
-                "under": 2.25
-              }
-            },
-            {
-              "casa": "MyBookie.Ag",
-              "odds": {
-                "over": 1.62,
-                "under": 2.21
-              }
-            },
-            {
-              "casa": "Nordic Bet",
-              "odds": {
-                "over": 1.6,
-                "under": 2.28
-              }
-            },
-            {
-              "casa": "PMU (FR)",
-              "odds": {
-                "over": 1.57,
-                "under": 2.04
-              }
-            },
-            {
-              "casa": "Tipico",
-              "odds": {
-                "over": 1.6,
                 "under": 2.25
               }
             },
@@ -1563,8 +1002,8 @@
         "tesis": [
           "El modelo Poisson estima 2.17 goles para Juventus y 1.13 para Monza.",
           "En la clasificación, Juventus promedia 1.71 puntos por partido y Monza 0.93.",
-          "El mercado compara 23 casas: 60,3 % para Juventus, 21,5 % para el empate y 18,2 % para Monza.",
-          "Mejores cuotas del 1X2: 1.44 (GTbets), 5.30 (Betfair) y 9.40 (Betfair)."
+          "El mercado compara 12 casas: 60,3 % para Juventus, 21,5 % para el empate y 18,2 % para Monza.",
+          "Mejores cuotas del 1X2: 1.41 (Betfair), 5.30 (Betfair) y 9.40 (Betfair)."
         ],
         "riesgos": [
           "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
@@ -1657,9 +1096,9 @@
             {
               "casa": "888sport",
               "odds": {
-                "1": 5.5,
-                "2": 1.44,
-                "X": 4.4
+                "1": 5,
+                "2": 1.5,
+                "X": 4.33
               }
             },
             {
@@ -1679,22 +1118,6 @@
               }
             },
             {
-              "casa": "BetOnline.Ag",
-              "odds": {
-                "1": 5.75,
-                "2": 1.51,
-                "X": 4.7
-              }
-            },
-            {
-              "casa": "Betsson",
-              "odds": {
-                "1": 6.2,
-                "2": 1.43,
-                "X": 4.7
-              }
-            },
-            {
               "casa": "Codere (IT)",
               "odds": {
                 "1": 5.8,
@@ -1703,67 +1126,11 @@
               }
             },
             {
-              "casa": "Coolbet",
-              "odds": {
-                "1": 6.25,
-                "2": 1.48,
-                "X": 4.5
-              }
-            },
-            {
-              "casa": "GTbets",
-              "odds": {
-                "1": 5.8,
-                "2": 1.49,
-                "X": 4.63
-              }
-            },
-            {
-              "casa": "LeoVegas (SE)",
-              "odds": {
-                "1": 5.5,
-                "2": 1.47,
-                "X": 4.1
-              }
-            },
-            {
               "casa": "Marathon Bet",
               "odds": {
                 "1": 5.45,
                 "2": 1.49,
                 "X": 4.55
-              }
-            },
-            {
-              "casa": "Matchbook",
-              "odds": {
-                "1": 6.6,
-                "2": 1.53,
-                "X": 4.9
-              }
-            },
-            {
-              "casa": "Nordic Bet",
-              "odds": {
-                "1": 6.16,
-                "2": 1.42,
-                "X": 4.65
-              }
-            },
-            {
-              "casa": "PMU (FR)",
-              "odds": {
-                "1": 5.4,
-                "2": 1.43,
-                "X": 4
-              }
-            },
-            {
-              "casa": "Tipico",
-              "odds": {
-                "1": 6.2,
-                "2": 1.45,
-                "X": 4.8
               }
             },
             {
@@ -1793,9 +1160,9 @@
             {
               "casa": "William Hill",
               "odds": {
-                "1": 5.5,
-                "2": 1.44,
-                "X": 4.4
+                "1": 5,
+                "2": 1.5,
+                "X": 4.33
               }
             },
             {
@@ -1850,45 +1217,10 @@
               }
             },
             {
-              "casa": "GTbets",
-              "odds": {
-                "over": 2.23,
-                "under": 1.62
-              }
-            },
-            {
-              "casa": "LeoVegas (SE)",
-              "odds": {
-                "over": 2.32,
-                "under": 1.51
-              }
-            },
-            {
               "casa": "Marathon Bet",
               "odds": {
                 "over": 2.23,
                 "under": 1.61
-              }
-            },
-            {
-              "casa": "Matchbook",
-              "odds": {
-                "over": 2.36,
-                "under": 1.71
-              }
-            },
-            {
-              "casa": "PMU (FR)",
-              "odds": {
-                "over": 2.23,
-                "under": 1.45
-              }
-            },
-            {
-              "casa": "Tipico",
-              "odds": {
-                "over": 2.1,
-                "under": 1.67
               }
             },
             {
@@ -1912,7 +1244,7 @@
         "tesis": [
           "El modelo Poisson estima 0.95 goles para Gaziantep FK y 2.06 para Besiktas.",
           "En la clasificación, Gaziantep FK promedia 0.57 puntos por partido y Besiktas 2.07.",
-          "El mercado compara 21 casas: 15,9 % para Gaziantep FK, 22,1 % para el empate y 62,1 % para Besiktas.",
+          "El mercado compara 12 casas: 15,9 % para Gaziantep FK, 22,1 % para el empate y 62,1 % para Besiktas.",
           "Mejores cuotas del 1X2: 6.80 (Betfair), 5.10 (Betfair) y 1.55 (1xBet)."
         ],
         "riesgos": [
@@ -2014,9 +1346,9 @@
             {
               "casa": "Betclic (FR)",
               "odds": {
-                "1": 1.93,
-                "2": 3.53,
-                "X": 3.15
+                "1": 1.95,
+                "2": 3.47,
+                "X": 3.13
               }
             },
             {
@@ -2024,23 +1356,7 @@
               "odds": {
                 "1": 2.2,
                 "2": 3.75,
-                "X": 3.45
-              }
-            },
-            {
-              "casa": "BetOnline.Ag",
-              "odds": {
-                "1": 2.12,
-                "2": 3.5,
-                "X": 3.3
-              }
-            },
-            {
-              "casa": "Betsson",
-              "odds": {
-                "1": 2.05,
-                "2": 3.6,
-                "X": 3.4
+                "X": 3.5
               }
             },
             {
@@ -2049,46 +1365,6 @@
                 "1": 2.04,
                 "2": 3.35,
                 "X": 3.2
-              }
-            },
-            {
-              "casa": "Coolbet",
-              "odds": {
-                "1": 2.1,
-                "2": 3.75,
-                "X": 3.3
-              }
-            },
-            {
-              "casa": "LeoVegas (SE)",
-              "odds": {
-                "1": 1.96,
-                "2": 3.3,
-                "X": 3.15
-              }
-            },
-            {
-              "casa": "Nordic Bet",
-              "odds": {
-                "1": 2,
-                "2": 3.55,
-                "X": 3.25
-              }
-            },
-            {
-              "casa": "PMU (FR)",
-              "odds": {
-                "1": 1.91,
-                "2": 3.2,
-                "X": 3.05
-              }
-            },
-            {
-              "casa": "Tipico",
-              "odds": {
-                "1": 2,
-                "2": 3.4,
-                "X": 3.3
               }
             },
             {
@@ -2168,52 +1444,10 @@
               }
             },
             {
-              "casa": "Betsson",
-              "odds": {
-                "over": 2.12,
-                "under": 1.75
-              }
-            },
-            {
               "casa": "Codere (IT)",
               "odds": {
                 "over": 2.02,
                 "under": 1.68
-              }
-            },
-            {
-              "casa": "Coolbet",
-              "odds": {
-                "over": 2.08,
-                "under": 1.76
-              }
-            },
-            {
-              "casa": "LeoVegas (SE)",
-              "odds": {
-                "over": 1.97,
-                "under": 1.71
-              }
-            },
-            {
-              "casa": "Nordic Bet",
-              "odds": {
-                "over": 2.08,
-                "under": 1.72
-              }
-            },
-            {
-              "casa": "PMU (FR)",
-              "odds": {
-                "over": 1.85,
-                "under": 1.6
-              }
-            },
-            {
-              "casa": "Tipico",
-              "odds": {
-                "over": 1.9,
-                "under": 1.75
               }
             },
             {
@@ -2237,8 +1471,8 @@
         "tesis": [
           "El modelo Poisson estima 1.45 goles para Kifisia y 1.38 para OFI Crete.",
           "En la clasificación, Kifisia promedia 1.38 puntos por partido y OFI Crete 1.77.",
-          "El mercado compara 18 casas: 38,0 % para Kifisia, 27,0 % para el empate y 34,9 % para OFI Crete.",
-          "Mejores cuotas del 1X2: 2.20 (Betfair), 3.45 (Betfair) y 3.75 (Betfair)."
+          "El mercado compara 11 casas: 38,0 % para Kifisia, 27,0 % para el empate y 34,9 % para OFI Crete.",
+          "Mejores cuotas del 1X2: 2.20 (Betfair), 3.50 (Betfair) y 3.75 (Betfair)."
         ],
         "riesgos": [
           "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
@@ -2348,24 +1582,8 @@
               "casa": "Betfair",
               "odds": {
                 "1": 4.1,
-                "2": 2.1,
+                "2": 2.06,
                 "X": 3.4
-              }
-            },
-            {
-              "casa": "BetOnline.Ag",
-              "odds": {
-                "1": 3.8,
-                "2": 2,
-                "X": 3.3
-              }
-            },
-            {
-              "casa": "Betsson",
-              "odds": {
-                "1": 3.65,
-                "2": 1.98,
-                "X": 3.2
               }
             },
             {
@@ -2377,59 +1595,11 @@
               }
             },
             {
-              "casa": "Coolbet",
-              "odds": {
-                "1": 3.85,
-                "2": 2.03,
-                "X": 3.4
-              }
-            },
-            {
-              "casa": "LeoVegas (SE)",
-              "odds": {
-                "1": 3.4,
-                "2": 1.88,
-                "X": 3.2
-              }
-            },
-            {
               "casa": "Marathon Bet",
               "odds": {
                 "1": 3.8,
                 "2": 1.93,
                 "X": 3.4
-              }
-            },
-            {
-              "casa": "Matchbook",
-              "odds": {
-                "1": 4.1,
-                "2": 2.08,
-                "X": 3.45
-              }
-            },
-            {
-              "casa": "Nordic Bet",
-              "odds": {
-                "1": 3.65,
-                "2": 1.98,
-                "X": 3.2
-              }
-            },
-            {
-              "casa": "PMU (FR)",
-              "odds": {
-                "1": 3.4,
-                "2": 1.88,
-                "X": 3.2
-              }
-            },
-            {
-              "casa": "Tipico",
-              "odds": {
-                "1": 4,
-                "2": 1.83,
-                "X": 3.2
               }
             },
             {
@@ -2487,8 +1657,8 @@
         "tesis": [
           "El modelo Poisson estima 0.75 goles para Sochaux y 1.17 para Montpellier.",
           "En la clasificación, Sochaux promedia 0.86 puntos por partido y Montpellier 1.79.",
-          "El mercado compara 20 casas: 22,5 % para Sochaux, 32,6 % para el empate y 44,9 % para Montpellier.",
-          "Mejores cuotas del 1X2: 4.10 (Betfair), 3.45 (Matchbook) y 2.10 (Betfair)."
+          "El mercado compara 12 casas: 22,5 % para Sochaux, 32,6 % para el empate y 44,9 % para Montpellier.",
+          "Mejores cuotas del 1X2: 4.10 (Betfair), 3.40 (1xBet) y 2.06 (Betfair)."
         ],
         "riesgos": [
           "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
@@ -2579,14 +1749,6 @@
               }
             },
             {
-              "casa": "BetAnything",
-              "odds": {
-                "1": 2.58,
-                "2": 2.78,
-                "X": 3.15
-              }
-            },
-            {
               "casa": "Betclic (FR)",
               "odds": {
                 "1": 2.38,
@@ -2603,22 +1765,6 @@
               }
             },
             {
-              "casa": "BetOnline.Ag",
-              "odds": {
-                "1": 2.58,
-                "2": 2.78,
-                "X": 3.15
-              }
-            },
-            {
-              "casa": "Betsson",
-              "odds": {
-                "1": 2.52,
-                "2": 2.65,
-                "X": 3.15
-              }
-            },
-            {
               "casa": "Codere (IT)",
               "odds": {
                 "1": 2.47,
@@ -2627,59 +1773,11 @@
               }
             },
             {
-              "casa": "Coolbet",
-              "odds": {
-                "1": 2.55,
-                "2": 2.75,
-                "X": 3.3
-              }
-            },
-            {
-              "casa": "LeoVegas (SE)",
-              "odds": {
-                "1": 2.2,
-                "2": 2.8,
-                "X": 3.25
-              }
-            },
-            {
               "casa": "Marathon Bet",
               "odds": {
                 "1": 2.51,
                 "2": 2.66,
                 "X": 3.32
-              }
-            },
-            {
-              "casa": "Matchbook",
-              "odds": {
-                "1": 2.7,
-                "2": 2.94,
-                "X": 3.35
-              }
-            },
-            {
-              "casa": "Nordic Bet",
-              "odds": {
-                "1": 2.52,
-                "2": 2.65,
-                "X": 3.15
-              }
-            },
-            {
-              "casa": "PMU (FR)",
-              "odds": {
-                "1": 2.1,
-                "2": 2.7,
-                "X": 3.15
-              }
-            },
-            {
-              "casa": "Tipico",
-              "odds": {
-                "1": 2.3,
-                "2": 2.8,
-                "X": 3.2
               }
             },
             {
@@ -2737,7 +1835,7 @@
         "tesis": [
           "El modelo Poisson estima 1.62 goles para Eldense y 1.22 para FC Andorra.",
           "En la clasificación, Eldense promedia 1.24 puntos por partido y FC Andorra 1.00.",
-          "El mercado compara 20 casas: 45,9 % para Eldense, 26,3 % para el empate y 27,8 % para FC Andorra.",
+          "El mercado compara 11 casas: 45,9 % para Eldense, 26,3 % para el empate y 27,8 % para FC Andorra.",
           "Mejores cuotas del 1X2: 2.70 (Betfair), 3.45 (Unibet (NL)) y 2.95 (Unibet (NL))."
         ],
         "riesgos": [
@@ -2759,10 +1857,10 @@
       "modelo": {
         "tipo": "normal",
         "margen": 0.88,
-        "total": 216.5,
+        "total": 216.9,
         "margen_bruto": 3.8,
         "total_bruto": 226.8,
-        "linea_total": 211,
+        "linea_total": 211.5,
         "linea_handicap": 1.5,
         "sd_margen": 13.5,
         "sd_total": 24,
@@ -2820,45 +1918,87 @@
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
+              "casa": "1xBet",
               "odds": {
-                "local": 1.98,
-                "visitante": 1.85
-              }
-            },
-            {
-              "casa": "BetRivers",
-              "odds": {
-                "local": 1.96,
-                "visitante": 1.85
-              }
-            },
-            {
-              "casa": "Bovada",
-              "odds": {
-                "local": 1.95,
-                "visitante": 1.87
-              }
-            },
-            {
-              "casa": "DraftKings",
-              "odds": {
-                "local": 1.95,
+                "local": 1.97,
                 "visitante": 1.89
               }
             },
             {
-              "casa": "FanDuel",
+              "casa": "888sport",
               "odds": {
                 "local": 2,
-                "visitante": 1.85
+                "visitante": 1.8
               }
             },
             {
-              "casa": "MyBookie.Ag",
+              "casa": "Betclic (FR)",
               "odds": {
                 "local": 1.96,
-                "visitante": 1.85
+                "visitante": 1.82
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "local": 2.02,
+                "visitante": 1.95
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "local": 1.94,
+                "visitante": 1.84
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "local": 1.97,
+                "visitante": 1.83
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "local": 1.91,
+                "visitante": 1.79
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "local": 1.97,
+                "visitante": 1.87
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "local": 1.97,
+                "visitante": 1.87
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "local": 2,
+                "visitante": 1.8
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "local": 1.94,
+                "visitante": 1.92
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "local": 1.88,
+                "visitante": 1.88
               }
             }
           ]
@@ -2883,72 +2023,114 @@
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
+              "casa": "1xBet",
               "odds": {
-                "handicap_local": 1.87,
-                "handicap_visitante": 1.95
+                "handicap_local": 1.9,
+                "handicap_visitante": 1.96
               }
             },
             {
-              "casa": "Bovada",
+              "casa": "888sport",
+              "odds": {
+                "handicap_local": 1.91,
+                "handicap_visitante": 1.91
+              }
+            },
+            {
+              "casa": "Marathon Bet",
               "odds": {
                 "handicap_local": 1.83,
-                "handicap_visitante": 2
+                "handicap_visitante": 1.93
               }
             },
             {
-              "casa": "DraftKings",
+              "casa": "William Hill",
               "odds": {
-                "handicap_local": 1.85,
-                "handicap_visitante": 1.97
-              }
-            },
-            {
-              "casa": "FanDuel",
-              "odds": {
-                "handicap_local": 1.88,
-                "handicap_visitante": 1.94
+                "handicap_local": 1.91,
+                "handicap_visitante": 1.91
               }
             }
           ]
         },
         {
-          "id": "ou-211",
+          "id": "ou-211.5",
           "familia": "goles",
           "nombre": "Total de puntos",
-          "linea": 211,
+          "linea": 211.5,
           "factor": 1,
           "opciones": [
             {
               "codigo": "over",
-              "seleccion": "Más de 211",
-              "prob_modelo": 0.5906302659808121
+              "seleccion": "Más de 211.5",
+              "prob_modelo": 0.5890103209974662
             },
             {
               "codigo": "under",
-              "seleccion": "Menos de 211",
-              "prob_modelo": 0.40936973401918786
+              "seleccion": "Menos de 211.5",
+              "prob_modelo": 0.41098967900253375
             }
           ],
           "cuotas": [
             {
-              "casa": "BetOnline.Ag",
+              "casa": "888sport",
               "odds": {
                 "over": 1.91,
                 "under": 1.91
               }
             },
             {
-              "casa": "BetUS",
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 1.87,
+                "under": 1.83
+              }
+            },
+            {
+              "casa": "William Hill",
               "odds": {
                 "over": 1.91,
                 "under": 1.91
               }
+            }
+          ]
+        },
+        {
+          "id": "ou-210.5",
+          "familia": "goles",
+          "nombre": "Total de puntos",
+          "linea": 210.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "over",
+              "seleccion": "Más de 210.5",
+              "prob_modelo": 0.6051370281726536
             },
             {
-              "casa": "LowVig.Ag",
+              "codigo": "under",
+              "seleccion": "Menos de 210.5",
+              "prob_modelo": 0.3948629718273465
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
               "odds": {
-                "over": 1.93,
+                "over": 1.91,
+                "under": 1.95
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "over": 1.86,
+                "under": 1.91
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "over": 1.88,
                 "under": 1.93
               }
             }
@@ -2957,8 +2139,8 @@
       ],
       "analisis": {
         "tesis": [
-          "El modelo proyecta un margen de +0.9 para Charlotte Hornets y un total de 216.5 puntos (ajustado a la línea del mercado).",
-          "Línea del mercado: total 211 y handicap +1.5. Se comparan 6 casas para el ganador y 3 para el total.",
+          "El modelo proyecta un margen de +0.9 para Charlotte Hornets y un total de 216.9 puntos (ajustado a la línea del mercado).",
+          "Línea del mercado: total 211.5 y handicap +1.5. Se comparan 12 casas para el ganador y 3 para el total.",
           "Registros: Charlotte Hornets 44-38; Toronto Raptors 46-36.",
           "Probabilidad del modelo para Charlotte Hornets: 52,6 %; para Toronto Raptors: 47,4 %."
         ],
@@ -3042,66 +2224,87 @@
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
-              "odds": {
-                "local": 1.33,
-                "visitante": 3.5
-              }
-            },
-            {
-              "casa": "BetOnline.Ag",
-              "odds": {
-                "local": 1.31,
-                "visitante": 3.63
-              }
-            },
-            {
-              "casa": "BetRivers",
-              "odds": {
-                "local": 1.3,
-                "visitante": 3.55
-              }
-            },
-            {
-              "casa": "BetUS",
-              "odds": {
-                "local": 1.31,
-                "visitante": 3.65
-              }
-            },
-            {
-              "casa": "Bovada",
-              "odds": {
-                "local": 1.27,
-                "visitante": 3.85
-              }
-            },
-            {
-              "casa": "DraftKings",
-              "odds": {
-                "local": 1.31,
-                "visitante": 3.62
-              }
-            },
-            {
-              "casa": "FanDuel",
-              "odds": {
-                "local": 1.33,
-                "visitante": 3.45
-              }
-            },
-            {
-              "casa": "LowVig.Ag",
+              "casa": "1xBet",
               "odds": {
                 "local": 1.31,
                 "visitante": 3.67
               }
             },
             {
-              "casa": "MyBookie.Ag",
+              "casa": "888sport",
               "odds": {
                 "local": 1.29,
                 "visitante": 3.6
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "local": 1.28,
+                "visitante": 3.58
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "local": 1.33,
+                "visitante": 3.8
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "local": 1.29,
+                "visitante": 3.5
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "local": 1.29,
+                "visitante": 3.62
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "local": 1.27,
+                "visitante": 3.4
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "local": 1.32,
+                "visitante": 3.55
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "local": 1.32,
+                "visitante": 3.55
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "local": 1.29,
+                "visitante": 3.6
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "local": 1.3,
+                "visitante": 3.6
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "local": 1.29,
+                "visitante": 3.5
               }
             }
           ]
@@ -3126,49 +2329,42 @@
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
+              "casa": "1xBet",
               "odds": {
-                "handicap_local": 1.93,
+                "handicap_local": 1.96,
                 "handicap_visitante": 1.91
               }
             },
             {
-              "casa": "BetRivers",
+              "casa": "888sport",
+              "odds": {
+                "handicap_local": 1.91,
+                "handicap_visitante": 1.91
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "handicap_local": 1.88,
+                "handicap_visitante": 1.87
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
               "odds": {
                 "handicap_local": 1.94,
                 "handicap_visitante": 1.85
               }
             },
             {
-              "casa": "BetUS",
+              "casa": "Unibet (SE)",
               "odds": {
-                "handicap_local": 1.91,
-                "handicap_visitante": 1.91
-              }
-            },
-            {
-              "casa": "Bovada",
-              "odds": {
-                "handicap_local": 1.91,
-                "handicap_visitante": 1.91
-              }
-            },
-            {
-              "casa": "DraftKings",
-              "odds": {
-                "handicap_local": 1.9,
-                "handicap_visitante": 1.92
-              }
-            },
-            {
-              "casa": "FanDuel",
-              "odds": {
-                "handicap_local": 1.96,
+                "handicap_local": 1.94,
                 "handicap_visitante": 1.85
               }
             },
             {
-              "casa": "MyBookie.Ag",
+              "casa": "William Hill",
               "odds": {
                 "handicap_local": 1.91,
                 "handicap_visitante": 1.91
@@ -3196,42 +2392,35 @@
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
+              "casa": "1xBet",
               "odds": {
-                "over": 1.89,
-                "under": 1.95
+                "over": 1.93,
+                "under": 1.93
               }
             },
             {
-              "casa": "BetOnline.Ag",
-              "odds": {
-                "over": 1.87,
-                "under": 1.95
-              }
-            },
-            {
-              "casa": "BetUS",
+              "casa": "888sport",
               "odds": {
                 "over": 1.91,
                 "under": 1.91
               }
             },
             {
-              "casa": "FanDuel",
+              "casa": "Codere (IT)",
               "odds": {
-                "over": 1.88,
-                "under": 1.94
+                "over": 1.85,
+                "under": 1.86
               }
             },
             {
-              "casa": "LowVig.Ag",
+              "casa": "Marathon Bet",
               "odds": {
-                "over": 1.88,
-                "under": 1.98
+                "over": 1.87,
+                "under": 1.9
               }
             },
             {
-              "casa": "MyBookie.Ag",
+              "casa": "William Hill",
               "odds": {
                 "over": 1.91,
                 "under": 1.91
@@ -3243,7 +2432,7 @@
       "analisis": {
         "tesis": [
           "El modelo proyecta un margen de +10.0 para Detroit Pistons y un total de 216.7 puntos (ajustado a la línea del mercado).",
-          "Línea del mercado: total 212.5 y handicap -8.5. Se comparan 9 casas para el ganador y 6 para el total.",
+          "Línea del mercado: total 212.5 y handicap -8.5. Se comparan 12 casas para el ganador y 5 para el total.",
           "Registros: Detroit Pistons 60-22; Brooklyn Nets 20-62.",
           "Probabilidad del modelo para Detroit Pistons: 77,1 %; para Brooklyn Nets: 22,9 %."
         ],
@@ -3327,66 +2516,87 @@
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
+              "casa": "1xBet",
               "odds": {
-                "local": 2.1,
-                "visitante": 1.77
+                "local": 2.08,
+                "visitante": 1.8
               }
             },
             {
-              "casa": "BetOnline.Ag",
+              "casa": "888sport",
               "odds": {
                 "local": 2.15,
+                "visitante": 1.7
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "local": 2.07,
                 "visitante": 1.74
               }
             },
             {
-              "casa": "BetRivers",
+              "casa": "Betfair",
               "odds": {
-                "local": 2.17,
+                "local": 2.16,
+                "visitante": 1.83
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "local": 2.09,
+                "visitante": 1.72
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "local": 2.1,
+                "visitante": 1.73
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "local": 2.05,
                 "visitante": 1.71
               }
             },
             {
-              "casa": "BetUS",
+              "casa": "Unibet (NL)",
               "odds": {
-                "local": 2.1,
-                "visitante": 1.77
+                "local": 2.18,
+                "visitante": 1.72
               }
             },
             {
-              "casa": "Bovada",
+              "casa": "Unibet (SE)",
+              "odds": {
+                "local": 2.18,
+                "visitante": 1.72
+              }
+            },
+            {
+              "casa": "William Hill",
               "odds": {
                 "local": 2.15,
-                "visitante": 1.74
+                "visitante": 1.7
               }
             },
             {
-              "casa": "DraftKings",
+              "casa": "Winamax (DE)",
               "odds": {
-                "local": 2.08,
+                "local": 2.1,
                 "visitante": 1.78
               }
             },
             {
-              "casa": "FanDuel",
+              "casa": "Winamax (FR)",
               "odds": {
-                "local": 2.08,
-                "visitante": 1.79
-              }
-            },
-            {
-              "casa": "LowVig.Ag",
-              "odds": {
-                "local": 2.17,
-                "visitante": 1.75
-              }
-            },
-            {
-              "casa": "MyBookie.Ag",
-              "odds": {
-                "local": 2.06,
-                "visitante": 1.77
+                "local": 2.05,
+                "visitante": 1.72
               }
             }
           ]
@@ -3411,24 +2621,31 @@
           ],
           "cuotas": [
             {
-              "casa": "BetRivers",
+              "casa": "888sport",
+              "odds": {
+                "handicap_local": 1.91,
+                "handicap_visitante": 1.91
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
               "odds": {
                 "handicap_local": 1.88,
                 "handicap_visitante": 1.92
               }
             },
             {
-              "casa": "Bovada",
+              "casa": "Unibet (SE)",
               "odds": {
-                "handicap_local": 1.87,
-                "handicap_visitante": 1.95
+                "handicap_local": 1.88,
+                "handicap_visitante": 1.92
               }
             },
             {
-              "casa": "DraftKings",
+              "casa": "William Hill",
               "odds": {
-                "handicap_local": 1.86,
-                "handicap_visitante": 1.96
+                "handicap_local": 1.91,
+                "handicap_visitante": 1.91
               }
             }
           ]
@@ -3453,66 +2670,38 @@
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
-              "odds": {
-                "over": 1.91,
-                "under": 1.93
-              }
-            },
-            {
-              "casa": "BetOnline.Ag",
-              "odds": {
-                "over": 1.91,
-                "under": 1.91
-              }
-            },
-            {
-              "casa": "BetRivers",
-              "odds": {
-                "over": 1.91,
-                "under": 1.89
-              }
-            },
-            {
-              "casa": "BetUS",
-              "odds": {
-                "over": 1.91,
-                "under": 1.91
-              }
-            },
-            {
-              "casa": "Bovada",
-              "odds": {
-                "over": 1.91,
-                "under": 1.91
-              }
-            },
-            {
-              "casa": "DraftKings",
-              "odds": {
-                "over": 1.91,
-                "under": 1.91
-              }
-            },
-            {
-              "casa": "FanDuel",
-              "odds": {
-                "over": 1.91,
-                "under": 1.91
-              }
-            },
-            {
-              "casa": "LowVig.Ag",
+              "casa": "1xBet",
               "odds": {
                 "over": 1.93,
                 "under": 1.93
               }
             },
             {
-              "casa": "MyBookie.Ag",
+              "casa": "888sport",
+              "odds": {
+                "over": 1.95,
+                "under": 1.8
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "over": 1.92,
+                "under": 1.85
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
               "odds": {
                 "over": 1.91,
-                "under": 1.91
+                "under": 1.89
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "over": 1.95,
+                "under": 1.8
               }
             }
           ]
@@ -3521,7 +2710,7 @@
       "analisis": {
         "tesis": [
           "El modelo proyecta un margen de +0.1 para Orlando Magic y un total de 217.8 puntos (ajustado a la línea del mercado).",
-          "Línea del mercado: total 210.5 y handicap +2.5. Se comparan 9 casas para el ganador y 9 para el total.",
+          "Línea del mercado: total 210.5 y handicap +2.5. Se comparan 12 casas para el ganador y 5 para el total.",
           "Registros: Orlando Magic 45-37; Philadelphia 76ers 45-37.",
           "Probabilidad del modelo para Orlando Magic: 50,2 %; para Philadelphia 76ers: 49,8 %."
         ],
@@ -3605,66 +2794,87 @@
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
-              "odds": {
-                "local": 1.25,
-                "visitante": 4.1
-              }
-            },
-            {
-              "casa": "BetOnline.Ag",
-              "odds": {
-                "local": 1.26,
-                "visitante": 4.03
-              }
-            },
-            {
-              "casa": "BetRivers",
+              "casa": "1xBet",
               "odds": {
                 "local": 1.22,
-                "visitante": 4.35
+                "visitante": 4.57
               }
             },
             {
-              "casa": "BetUS",
+              "casa": "888sport",
               "odds": {
-                "local": 1.26,
-                "visitante": 4.05
-              }
-            },
-            {
-              "casa": "Bovada",
-              "odds": {
-                "local": 1.23,
-                "visitante": 4.3
-              }
-            },
-            {
-              "casa": "DraftKings",
-              "odds": {
-                "local": 1.26,
+                "local": 1.25,
                 "visitante": 4
               }
             },
             {
-              "casa": "FanDuel",
+              "casa": "Betclic (FR)",
               "odds": {
-                "local": 1.27,
-                "visitante": 3.95
+                "local": 1.26,
+                "visitante": 3.78
               }
             },
             {
-              "casa": "LowVig.Ag",
+              "casa": "Betfair",
               "odds": {
-                "local": 1.27,
-                "visitante": 4.08
+                "local": 1.29,
+                "visitante": 4.2
               }
             },
             {
-              "casa": "MyBookie.Ag",
+              "casa": "Codere (IT)",
               "odds": {
-                "local": 1.28,
-                "visitante": 3.75
+                "local": 1.27,
+                "visitante": 3.7
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "local": 1.27,
+                "visitante": 3.74
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "local": 1.25,
+                "visitante": 3.6
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "local": 1.23,
+                "visitante": 4.35
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "local": 1.23,
+                "visitante": 4.35
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "local": 1.25,
+                "visitante": 4
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "local": 1.27,
+                "visitante": 4
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "local": 1.25,
+                "visitante": 3.8
               }
             }
           ]
@@ -3689,42 +2899,35 @@
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
+              "casa": "888sport",
               "odds": {
                 "handicap_local": 1.91,
-                "handicap_visitante": 1.93
+                "handicap_visitante": 1.91
               }
             },
             {
-              "casa": "BetRivers",
+              "casa": "Marathon Bet",
+              "odds": {
+                "handicap_local": 1.9,
+                "handicap_visitante": 1.85
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
               "odds": {
                 "handicap_local": 1.88,
                 "handicap_visitante": 1.92
               }
             },
             {
-              "casa": "Bovada",
-              "odds": {
-                "handicap_local": 2,
-                "handicap_visitante": 1.83
-              }
-            },
-            {
-              "casa": "DraftKings",
-              "odds": {
-                "handicap_local": 1.96,
-                "handicap_visitante": 1.85
-              }
-            },
-            {
-              "casa": "FanDuel",
+              "casa": "Unibet (SE)",
               "odds": {
                 "handicap_local": 1.88,
-                "handicap_visitante": 1.94
+                "handicap_visitante": 1.92
               }
             },
             {
-              "casa": "MyBookie.Ag",
+              "casa": "William Hill",
               "odds": {
                 "handicap_local": 1.91,
                 "handicap_visitante": 1.91
@@ -3752,66 +2955,31 @@
           ],
           "cuotas": [
             {
-              "casa": "BetUS",
+              "casa": "888sport",
               "odds": {
-                "over": 1.91,
-                "under": 1.91
+                "over": 1.95,
+                "under": 1.8
               }
             },
             {
-              "casa": "Bovada",
+              "casa": "Codere (IT)",
               "odds": {
-                "over": 1.91,
-                "under": 1.91
+                "over": 1.89,
+                "under": 1.82
               }
             },
             {
-              "casa": "DraftKings",
+              "casa": "Marathon Bet",
               "odds": {
-                "over": 1.91,
-                "under": 1.91
-              }
-            }
-          ]
-        },
-        {
-          "id": "ou-214",
-          "familia": "goles",
-          "nombre": "Total de puntos",
-          "linea": 214,
-          "factor": 1,
-          "opciones": [
-            {
-              "codigo": "over",
-              "seleccion": "Más de 214",
-              "prob_modelo": 0.5970943206753299
-            },
-            {
-              "codigo": "under",
-              "seleccion": "Menos de 214",
-              "prob_modelo": 0.40290567932467014
-            }
-          ],
-          "cuotas": [
-            {
-              "casa": "BetOnline.Ag",
-              "odds": {
-                "over": 1.87,
-                "under": 1.95
+                "over": 1.92,
+                "under": 1.85
               }
             },
             {
-              "casa": "LowVig.Ag",
+              "casa": "William Hill",
               "odds": {
-                "over": 1.88,
-                "under": 1.98
-              }
-            },
-            {
-              "casa": "MyBookie.Ag",
-              "odds": {
-                "over": 1.91,
-                "under": 1.91
+                "over": 1.95,
+                "under": 1.8
               }
             }
           ]
@@ -3820,7 +2988,7 @@
       "analisis": {
         "tesis": [
           "El modelo proyecta un margen de +10.9 para Boston Celtics y un total de 219.9 puntos (ajustado a la línea del mercado).",
-          "Línea del mercado: total 214.5 y handicap -9.5. Se comparan 9 casas para el ganador y 3 para el total.",
+          "Línea del mercado: total 214.5 y handicap -9.5. Se comparan 12 casas para el ganador y 4 para el total.",
           "Registros: Boston Celtics 56-26; Washington Wizards 17-65.",
           "Probabilidad del modelo para Boston Celtics: 79,1 %; para Washington Wizards: 20,9 %."
         ],
@@ -3904,66 +3072,87 @@
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
+              "casa": "1xBet",
               "odds": {
-                "local": 3.5,
-                "visitante": 1.33
-              }
-            },
-            {
-              "casa": "BetOnline.Ag",
-              "odds": {
-                "local": 3.45,
-                "visitante": 1.33
-              }
-            },
-            {
-              "casa": "BetRivers",
-              "odds": {
-                "local": 3.25,
-                "visitante": 1.35
-              }
-            },
-            {
-              "casa": "BetUS",
-              "odds": {
-                "local": 3.5,
-                "visitante": 1.33
-              }
-            },
-            {
-              "casa": "Bovada",
-              "odds": {
-                "local": 3.6,
-                "visitante": 1.31
-              }
-            },
-            {
-              "casa": "DraftKings",
-              "odds": {
-                "local": 3.43,
-                "visitante": 1.33
-              }
-            },
-            {
-              "casa": "FanDuel",
-              "odds": {
-                "local": 3.5,
-                "visitante": 1.32
-              }
-            },
-            {
-              "casa": "LowVig.Ag",
-              "odds": {
-                "local": 3.48,
+                "local": 3.42,
                 "visitante": 1.34
               }
             },
             {
-              "casa": "MyBookie.Ag",
+              "casa": "888sport",
               "odds": {
-                "local": 3.44,
+                "local": 3.5,
+                "visitante": 1.3
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "local": 3.45,
+                "visitante": 1.3
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "local": 3.75,
+                "visitante": 1.35
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "local": 3.4,
                 "visitante": 1.31
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "local": 3.42,
+                "visitante": 1.31
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "local": 3.3,
+                "visitante": 1.29
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "local": 3.4,
+                "visitante": 1.34
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "local": 3.4,
+                "visitante": 1.34
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "local": 3.5,
+                "visitante": 1.3
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "local": 3.6,
+                "visitante": 1.32
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "local": 3.4,
+                "visitante": 1.3
               }
             }
           ]
@@ -3988,24 +3177,45 @@
           ],
           "cuotas": [
             {
-              "casa": "BetRivers",
+              "casa": "1xBet",
               "odds": {
-                "handicap_local": 1.85,
+                "handicap_local": 1.93,
                 "handicap_visitante": 1.93
               }
             },
             {
-              "casa": "Bovada",
+              "casa": "888sport",
               "odds": {
-                "handicap_local": 1.95,
-                "handicap_visitante": 1.87
+                "handicap_local": 2,
+                "handicap_visitante": 1.73
               }
             },
             {
-              "casa": "FanDuel",
+              "casa": "Marathon Bet",
               "odds": {
-                "handicap_local": 1.96,
-                "handicap_visitante": 1.85
+                "handicap_local": 1.92,
+                "handicap_visitante": 1.84
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "handicap_local": 1.91,
+                "handicap_visitante": 1.88
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "handicap_local": 1.91,
+                "handicap_visitante": 1.88
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "handicap_local": 2,
+                "handicap_visitante": 1.73
               }
             }
           ]
@@ -4030,80 +3240,38 @@
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
+              "casa": "1xBet",
               "odds": {
-                "over": 1.91,
-                "under": 1.93
+                "over": 1.9,
+                "under": 1.96
               }
             },
             {
-              "casa": "BetOnline.Ag",
+              "casa": "888sport",
               "odds": {
-                "over": 1.91,
-                "under": 1.91
+                "over": 1.8,
+                "under": 1.95
               }
             },
             {
-              "casa": "BetUS",
+              "casa": "Codere (IT)",
               "odds": {
-                "over": 1.91,
-                "under": 1.91
-              }
-            },
-            {
-              "casa": "FanDuel",
-              "odds": {
-                "over": 1.91,
-                "under": 1.91
-              }
-            },
-            {
-              "casa": "LowVig.Ag",
-              "odds": {
-                "over": 1.93,
-                "under": 1.93
-              }
-            }
-          ]
-        },
-        {
-          "id": "ou-235.5",
-          "familia": "goles",
-          "nombre": "Total de puntos",
-          "linea": 235.5,
-          "factor": 1,
-          "opciones": [
-            {
-              "codigo": "over",
-              "seleccion": "Más de 235.5",
-              "prob_modelo": 0.5066487653900219
-            },
-            {
-              "codigo": "under",
-              "seleccion": "Menos de 235.5",
-              "prob_modelo": 0.4933512346099781
-            }
-          ],
-          "cuotas": [
-            {
-              "casa": "BetRivers",
-              "odds": {
-                "over": 1.92,
+                "over": 1.82,
                 "under": 1.88
               }
             },
             {
-              "casa": "Bovada",
+              "casa": "Marathon Bet",
               "odds": {
-                "over": 1.91,
-                "under": 1.91
+                "over": 1.9,
+                "under": 1.87
               }
             },
             {
-              "casa": "DraftKings",
+              "casa": "William Hill",
               "odds": {
-                "over": 1.91,
-                "under": 1.91
+                "over": 1.8,
+                "under": 1.95
               }
             }
           ]
@@ -4112,7 +3280,7 @@
       "analisis": {
         "tesis": [
           "El modelo proyecta un margen de -4.6 para Chicago Bulls y un total de 235.9 puntos (ajustado a la línea del mercado).",
-          "Línea del mercado: total 234.5 y handicap +7.5. Se comparan 9 casas para el ganador y 5 para el total.",
+          "Línea del mercado: total 234.5 y handicap +7.5. Se comparan 12 casas para el ganador y 5 para el total.",
           "Registros: Chicago Bulls 31-51; Miami Heat 43-39.",
           "Probabilidad del modelo para Chicago Bulls: 36,8 %; para Miami Heat: 63,2 %."
         ],
@@ -4196,66 +3364,87 @@
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
+              "casa": "1xBet",
               "odds": {
                 "local": 1.36,
-                "visitante": 3.25
+                "visitante": 3.31
               }
             },
             {
-              "casa": "BetOnline.Ag",
+              "casa": "888sport",
               "odds": {
-                "local": 1.36,
+                "local": 1.33,
                 "visitante": 3.3
               }
             },
             {
-              "casa": "BetRivers",
+              "casa": "Betclic (FR)",
+              "odds": {
+                "local": 1.34,
+                "visitante": 3.22
+              }
+            },
+            {
+              "casa": "Betfair",
               "odds": {
                 "local": 1.35,
+                "visitante": 3.6
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "local": 1.35,
+                "visitante": 3.15
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "local": 1.35,
+                "visitante": 3.18
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "local": 1.32,
+                "visitante": 3.1
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "local": 1.36,
                 "visitante": 3.25
               }
             },
             {
-              "casa": "BetUS",
+              "casa": "Unibet (SE)",
               "odds": {
                 "local": 1.36,
-                "visitante": 3.35
+                "visitante": 3.25
               }
             },
             {
-              "casa": "Bovada",
+              "casa": "William Hill",
               "odds": {
                 "local": 1.33,
-                "visitante": 3.5
+                "visitante": 3.3
               }
             },
             {
-              "casa": "DraftKings",
+              "casa": "Winamax (DE)",
               "odds": {
-                "local": 1.36,
-                "visitante": 3.28
+                "local": 1.34,
+                "visitante": 3.45
               }
             },
             {
-              "casa": "FanDuel",
+              "casa": "Winamax (FR)",
               "odds": {
-                "local": 1.37,
-                "visitante": 3.2
-              }
-            },
-            {
-              "casa": "LowVig.Ag",
-              "odds": {
-                "local": 1.36,
-                "visitante": 3.33
-              }
-            },
-            {
-              "casa": "MyBookie.Ag",
-              "odds": {
-                "local": 1.36,
-                "visitante": 3.2
+                "local": 1.32,
+                "visitante": 3.25
               }
             }
           ]
@@ -4280,49 +3469,42 @@
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
+              "casa": "1xBet",
               "odds": {
-                "handicap_local": 1.91,
-                "handicap_visitante": 1.93
+                "handicap_local": 1.94,
+                "handicap_visitante": 1.92
               }
             },
             {
-              "casa": "BetRivers",
+              "casa": "888sport",
+              "odds": {
+                "handicap_local": 1.91,
+                "handicap_visitante": 1.91
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "handicap_local": 1.94,
+                "handicap_visitante": 1.82
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
               "odds": {
                 "handicap_local": 1.93,
                 "handicap_visitante": 1.87
               }
             },
             {
-              "casa": "BetUS",
+              "casa": "Unibet (SE)",
               "odds": {
-                "handicap_local": 1.91,
-                "handicap_visitante": 1.91
+                "handicap_local": 1.93,
+                "handicap_visitante": 1.87
               }
             },
             {
-              "casa": "Bovada",
-              "odds": {
-                "handicap_local": 1.91,
-                "handicap_visitante": 1.91
-              }
-            },
-            {
-              "casa": "DraftKings",
-              "odds": {
-                "handicap_local": 1.9,
-                "handicap_visitante": 1.92
-              }
-            },
-            {
-              "casa": "FanDuel",
-              "odds": {
-                "handicap_local": 1.91,
-                "handicap_visitante": 1.91
-              }
-            },
-            {
-              "casa": "MyBookie.Ag",
+              "casa": "William Hill",
               "odds": {
                 "handicap_local": 1.91,
                 "handicap_visitante": 1.91
@@ -4350,63 +3532,42 @@
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
-              "odds": {
-                "over": 1.93,
-                "under": 1.91
-              }
-            },
-            {
-              "casa": "BetOnline.Ag",
-              "odds": {
-                "over": 1.91,
-                "under": 1.91
-              }
-            },
-            {
-              "casa": "BetRivers",
-              "odds": {
-                "over": 1.92,
-                "under": 1.88
-              }
-            },
-            {
-              "casa": "BetUS",
-              "odds": {
-                "over": 1.91,
-                "under": 1.91
-              }
-            },
-            {
-              "casa": "Bovada",
-              "odds": {
-                "over": 1.91,
-                "under": 1.91
-              }
-            },
-            {
-              "casa": "DraftKings",
-              "odds": {
-                "over": 1.91,
-                "under": 1.91
-              }
-            },
-            {
-              "casa": "FanDuel",
-              "odds": {
-                "over": 1.91,
-                "under": 1.91
-              }
-            },
-            {
-              "casa": "LowVig.Ag",
+              "casa": "1xBet",
               "odds": {
                 "over": 1.93,
                 "under": 1.93
               }
             },
             {
-              "casa": "MyBookie.Ag",
+              "casa": "888sport",
+              "odds": {
+                "over": 1.91,
+                "under": 1.91
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 1.86,
+                "under": 1.84
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "over": 1.91,
+                "under": 1.86
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "over": 1.92,
+                "under": 1.88
+              }
+            },
+            {
+              "casa": "William Hill",
               "odds": {
                 "over": 1.91,
                 "under": 1.91
@@ -4418,7 +3579,7 @@
       "analisis": {
         "tesis": [
           "El modelo proyecta un margen de +5.5 para Dallas Mavericks y un total de 231.2 puntos (ajustado a la línea del mercado).",
-          "Línea del mercado: total 231.5 y handicap -7.5. Se comparan 9 casas para el ganador y 9 para el total.",
+          "Línea del mercado: total 231.5 y handicap -7.5. Se comparan 12 casas para el ganador y 6 para el total.",
           "Registros: Dallas Mavericks 26-56; Milwaukee Bucks 32-50.",
           "Probabilidad del modelo para Dallas Mavericks: 65,9 %; para Milwaukee Bucks: 34,1 %."
         ],
@@ -4502,66 +3663,87 @@
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
+              "casa": "1xBet",
               "odds": {
-                "local": 1.98,
-                "visitante": 1.85
-              }
-            },
-            {
-              "casa": "BetOnline.Ag",
-              "odds": {
-                "local": 2,
-                "visitante": 1.83
-              }
-            },
-            {
-              "casa": "BetRivers",
-              "odds": {
-                "local": 1.96,
-                "visitante": 1.85
-              }
-            },
-            {
-              "casa": "BetUS",
-              "odds": {
-                "local": 2,
-                "visitante": 1.83
-              }
-            },
-            {
-              "casa": "Bovada",
-              "odds": {
-                "local": 2,
-                "visitante": 1.83
-              }
-            },
-            {
-              "casa": "DraftKings",
-              "odds": {
-                "local": 1.99,
-                "visitante": 1.85
-              }
-            },
-            {
-              "casa": "FanDuel",
-              "odds": {
-                "local": 1.98,
+                "local": 2.01,
                 "visitante": 1.86
               }
             },
             {
-              "casa": "LowVig.Ag",
+              "casa": "888sport",
               "odds": {
-                "local": 2.02,
-                "visitante": 1.85
+                "local": 2,
+                "visitante": 1.8
               }
             },
             {
-              "casa": "MyBookie.Ag",
+              "casa": "Betclic (FR)",
+              "odds": {
+                "local": 1.96,
+                "visitante": 1.82
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "local": 2.04,
+                "visitante": 1.93
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "local": 1.98,
+                "visitante": 1.8
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "local": 1.99,
+                "visitante": 1.81
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "local": 1.95,
+                "visitante": 1.76
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "local": 1.97,
+                "visitante": 1.87
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "local": 1.97,
+                "visitante": 1.87
+              }
+            },
+            {
+              "casa": "William Hill",
               "odds": {
                 "local": 2,
-                "visitante": 1.82
+                "visitante": 1.8
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "local": 2,
+                "visitante": 1.84
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "local": 1.96,
+                "visitante": 1.8
               }
             }
           ]
@@ -4586,42 +3768,28 @@
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
+              "casa": "1xBet",
               "odds": {
-                "handicap_local": 1.89,
-                "handicap_visitante": 1.95
+                "handicap_local": 1.92,
+                "handicap_visitante": 1.94
               }
             },
             {
-              "casa": "BetUS",
+              "casa": "888sport",
               "odds": {
                 "handicap_local": 1.91,
                 "handicap_visitante": 1.91
               }
             },
             {
-              "casa": "Bovada",
+              "casa": "Marathon Bet",
               "odds": {
-                "handicap_local": 1.87,
-                "handicap_visitante": 1.95
+                "handicap_local": 1.84,
+                "handicap_visitante": 1.92
               }
             },
             {
-              "casa": "DraftKings",
-              "odds": {
-                "handicap_local": 1.87,
-                "handicap_visitante": 1.95
-              }
-            },
-            {
-              "casa": "FanDuel",
-              "odds": {
-                "handicap_local": 1.89,
-                "handicap_visitante": 1.93
-              }
-            },
-            {
-              "casa": "MyBookie.Ag",
+              "casa": "William Hill",
               "odds": {
                 "handicap_local": 1.91,
                 "handicap_visitante": 1.91
@@ -4649,42 +3817,35 @@
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
+              "casa": "1xBet",
               "odds": {
-                "over": 1.89,
-                "under": 1.95
+                "over": 1.93,
+                "under": 1.93
               }
             },
             {
-              "casa": "BetUS",
-              "odds": {
-                "over": 1.91,
-                "under": 1.91
-              }
-            },
-            {
-              "casa": "Bovada",
+              "casa": "888sport",
               "odds": {
                 "over": 1.91,
                 "under": 1.91
               }
             },
             {
-              "casa": "DraftKings",
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 1.84,
+                "under": 1.86
+              }
+            },
+            {
+              "casa": "Marathon Bet",
               "odds": {
                 "over": 1.91,
-                "under": 1.91
+                "under": 1.86
               }
             },
             {
-              "casa": "FanDuel",
-              "odds": {
-                "over": 1.88,
-                "under": 1.94
-              }
-            },
-            {
-              "casa": "MyBookie.Ag",
+              "casa": "William Hill",
               "odds": {
                 "over": 1.91,
                 "under": 1.91
@@ -4696,7 +3857,7 @@
       "analisis": {
         "tesis": [
           "El modelo proyecta un margen de -0.8 para Memphis Grizzlies y un total de 226.7 puntos (ajustado a la línea del mercado).",
-          "Línea del mercado: total 223.5 y handicap +1.5. Se comparan 9 casas para el ganador y 6 para el total.",
+          "Línea del mercado: total 223.5 y handicap +1.5. Se comparan 12 casas para el ganador y 5 para el total.",
           "Registros: Memphis Grizzlies 25-57; Golden State Warriors 37-45.",
           "Probabilidad del modelo para Memphis Grizzlies: 47,7 %; para Golden State Warriors: 52,3 %."
         ],
@@ -4780,66 +3941,87 @@
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
-              "odds": {
-                "local": 1.54,
-                "visitante": 2.5
-              }
-            },
-            {
-              "casa": "BetOnline.Ag",
-              "odds": {
-                "local": 1.57,
-                "visitante": 2.53
-              }
-            },
-            {
-              "casa": "BetRivers",
-              "odds": {
-                "local": 1.5,
-                "visitante": 2.6
-              }
-            },
-            {
-              "casa": "BetUS",
+              "casa": "1xBet",
               "odds": {
                 "local": 1.57,
                 "visitante": 2.5
               }
             },
             {
-              "casa": "Bovada",
+              "casa": "888sport",
               "odds": {
-                "local": 1.54,
-                "visitante": 2.6
+                "local": 1.53,
+                "visitante": 2.5
               }
             },
             {
-              "casa": "DraftKings",
+              "casa": "Betclic (FR)",
+              "odds": {
+                "local": 1.52,
+                "visitante": 2.48
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "local": 1.61,
+                "visitante": 2.54
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "local": 1.54,
+                "visitante": 2.44
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "local": 1.53,
+                "visitante": 2.49
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "local": 1.53,
+                "visitante": 2.4
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "local": 1.51,
+                "visitante": 2.63
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "local": 1.51,
+                "visitante": 2.63
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "local": 1.53,
+                "visitante": 2.5
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
               "odds": {
                 "local": 1.56,
                 "visitante": 2.5
               }
             },
             {
-              "casa": "FanDuel",
+              "casa": "Winamax (FR)",
               "odds": {
-                "local": 1.57,
-                "visitante": 2.46
-              }
-            },
-            {
-              "casa": "LowVig.Ag",
-              "odds": {
-                "local": 1.57,
-                "visitante": 2.54
-              }
-            },
-            {
-              "casa": "MyBookie.Ag",
-              "odds": {
-                "local": 1.57,
-                "visitante": 2.42
+                "local": 1.52,
+                "visitante": 2.4
               }
             }
           ]
@@ -4864,38 +4046,45 @@
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
+              "casa": "1xBet",
               "odds": {
-                "handicap_local": 1.95,
-                "handicap_visitante": 1.89
+                "handicap_local": 1.94,
+                "handicap_visitante": 1.92
               }
             },
             {
-              "casa": "BetRivers",
+              "casa": "888sport",
+              "odds": {
+                "handicap_local": 1.91,
+                "handicap_visitante": 1.91
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "handicap_local": 1.93,
+                "handicap_visitante": 1.83
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
               "odds": {
                 "handicap_local": 1.87,
                 "handicap_visitante": 1.93
               }
             },
             {
-              "casa": "Bovada",
+              "casa": "Unibet (SE)",
               "odds": {
-                "handicap_local": 1.95,
-                "handicap_visitante": 1.87
+                "handicap_local": 1.87,
+                "handicap_visitante": 1.93
               }
             },
             {
-              "casa": "DraftKings",
+              "casa": "William Hill",
               "odds": {
-                "handicap_local": 1.93,
-                "handicap_visitante": 1.89
-              }
-            },
-            {
-              "casa": "FanDuel",
-              "odds": {
-                "handicap_local": 1.94,
-                "handicap_visitante": 1.88
+                "handicap_local": 1.91,
+                "handicap_visitante": 1.91
               }
             }
           ]
@@ -4920,56 +4109,35 @@
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
-              "odds": {
-                "over": 1.91,
-                "under": 1.93
-              }
-            },
-            {
-              "casa": "BetOnline.Ag",
-              "odds": {
-                "over": 1.91,
-                "under": 1.91
-              }
-            },
-            {
-              "casa": "BetRivers",
-              "odds": {
-                "over": 1.88,
-                "under": 1.92
-              }
-            },
-            {
-              "casa": "BetUS",
-              "odds": {
-                "over": 1.91,
-                "under": 1.91
-              }
-            },
-            {
-              "casa": "DraftKings",
-              "odds": {
-                "over": 1.91,
-                "under": 1.91
-              }
-            },
-            {
-              "casa": "FanDuel",
-              "odds": {
-                "over": 1.89,
-                "under": 1.93
-              }
-            },
-            {
-              "casa": "LowVig.Ag",
+              "casa": "1xBet",
               "odds": {
                 "over": 1.93,
                 "under": 1.93
               }
             },
             {
-              "casa": "MyBookie.Ag",
+              "casa": "888sport",
+              "odds": {
+                "over": 1.91,
+                "under": 1.91
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 1.85,
+                "under": 1.86
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "over": 1.88,
+                "under": 1.92
+              }
+            },
+            {
+              "casa": "William Hill",
               "odds": {
                 "over": 1.91,
                 "under": 1.91
@@ -4981,7 +4149,7 @@
       "analisis": {
         "tesis": [
           "El modelo proyecta un margen de +3.5 para Houston Rockets y un total de 217.2 puntos (ajustado a la línea del mercado).",
-          "Línea del mercado: total 212.5 y handicap -4.5. Se comparan 9 casas para el ganador y 8 para el total.",
+          "Línea del mercado: total 212.5 y handicap -4.5. Se comparan 12 casas para el ganador y 5 para el total.",
           "Registros: Houston Rockets 52-30; New York Knicks 53-29.",
           "Probabilidad del modelo para Houston Rockets: 60,2 %; para New York Knicks: 39,8 %."
         ],
@@ -5004,10 +4172,10 @@
       "modelo": {
         "tipo": "normal",
         "margen": 1.87,
-        "total": 225.1,
+        "total": 224.8,
         "margen_bruto": 2.32,
         "total_bruto": 229.1,
-        "linea_total": 223,
+        "linea_total": 222.5,
         "linea_handicap": -1.5,
         "sd_margen": 13.5,
         "sd_total": 24,
@@ -5065,66 +4233,87 @@
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
+              "casa": "1xBet",
+              "odds": {
+                "local": 1.85,
+                "visitante": 2.02
+              }
+            },
+            {
+              "casa": "888sport",
               "odds": {
                 "local": 1.8,
+                "visitante": 2
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "local": 1.75,
                 "visitante": 2.05
               }
             },
             {
-              "casa": "BetOnline.Ag",
+              "casa": "Betfair",
               "odds": {
-                "local": 1.87,
-                "visitante": 1.95
+                "local": 1.9,
+                "visitante": 2.1
               }
             },
             {
-              "casa": "BetRivers",
+              "casa": "Codere (IT)",
               "odds": {
-                "local": 1.78,
-                "visitante": 2.06
+                "local": 1.77,
+                "visitante": 2.02
               }
             },
             {
-              "casa": "BetUS",
-              "odds": {
-                "local": 1.87,
-                "visitante": 1.95
-              }
-            },
-            {
-              "casa": "Bovada",
-              "odds": {
-                "local": 1.8,
-                "visitante": 2.05
-              }
-            },
-            {
-              "casa": "DraftKings",
-              "odds": {
-                "local": 1.81,
-                "visitante": 2.05
-              }
-            },
-            {
-              "casa": "FanDuel",
+              "casa": "Marathon Bet",
               "odds": {
                 "local": 1.79,
-                "visitante": 2.08
+                "visitante": 2.02
               }
             },
             {
-              "casa": "LowVig.Ag",
+              "casa": "Unibet (FR)",
               "odds": {
-                "local": 1.88,
-                "visitante": 1.97
+                "local": 1.73,
+                "visitante": 1.99
               }
             },
             {
-              "casa": "MyBookie.Ag",
+              "casa": "Unibet (NL)",
               "odds": {
                 "local": 1.8,
-                "visitante": 2.02
+                "visitante": 2.07
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "local": 1.8,
+                "visitante": 2.07
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "local": 1.8,
+                "visitante": 2
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "local": 1.76,
+                "visitante": 2.15
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "local": 1.7,
+                "visitante": 2.05
               }
             }
           ]
@@ -5149,115 +4338,45 @@
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
+              "casa": "1xBet",
               "odds": {
-                "handicap_local": 1.89,
-                "handicap_visitante": 1.93
+                "handicap_local": 1.96,
+                "handicap_visitante": 1.9
               }
             },
             {
-              "casa": "BetOnline.Ag",
+              "casa": "888sport",
               "odds": {
-                "handicap_local": 1.87,
-                "handicap_visitante": 1.95
+                "handicap_local": 1.91,
+                "handicap_visitante": 1.91
               }
             },
             {
-              "casa": "BetRivers",
+              "casa": "Marathon Bet",
+              "odds": {
+                "handicap_local": 1.88,
+                "handicap_visitante": 1.87
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
               "odds": {
                 "handicap_local": 1.88,
                 "handicap_visitante": 1.92
               }
             },
             {
-              "casa": "BetUS",
+              "casa": "Unibet (SE)",
+              "odds": {
+                "handicap_local": 1.88,
+                "handicap_visitante": 1.92
+              }
+            },
+            {
+              "casa": "William Hill",
               "odds": {
                 "handicap_local": 1.91,
                 "handicap_visitante": 1.91
-              }
-            },
-            {
-              "casa": "Bovada",
-              "odds": {
-                "handicap_local": 1.91,
-                "handicap_visitante": 1.91
-              }
-            },
-            {
-              "casa": "DraftKings",
-              "odds": {
-                "handicap_local": 1.89,
-                "handicap_visitante": 1.93
-              }
-            },
-            {
-              "casa": "FanDuel",
-              "odds": {
-                "handicap_local": 1.91,
-                "handicap_visitante": 1.91
-              }
-            },
-            {
-              "casa": "LowVig.Ag",
-              "odds": {
-                "handicap_local": 1.9,
-                "handicap_visitante": 1.99
-              }
-            },
-            {
-              "casa": "MyBookie.Ag",
-              "odds": {
-                "handicap_local": 1.91,
-                "handicap_visitante": 1.91
-              }
-            }
-          ]
-        },
-        {
-          "id": "ou-223",
-          "familia": "goles",
-          "nombre": "Total de puntos",
-          "linea": 223,
-          "factor": 1,
-          "opciones": [
-            {
-              "codigo": "over",
-              "seleccion": "Más de 223",
-              "prob_modelo": 0.5348630211755022
-            },
-            {
-              "codigo": "under",
-              "seleccion": "Menos de 223",
-              "prob_modelo": 0.4651369788244978
-            }
-          ],
-          "cuotas": [
-            {
-              "casa": "BetOnline.Ag",
-              "odds": {
-                "over": 1.91,
-                "under": 1.91
-              }
-            },
-            {
-              "casa": "BetUS",
-              "odds": {
-                "over": 1.91,
-                "under": 1.91
-              }
-            },
-            {
-              "casa": "LowVig.Ag",
-              "odds": {
-                "over": 1.93,
-                "under": 1.93
-              }
-            },
-            {
-              "casa": "MyBookie.Ag",
-              "odds": {
-                "over": 1.91,
-                "under": 1.91
               }
             }
           ]
@@ -5272,34 +4391,48 @@
             {
               "codigo": "over",
               "seleccion": "Más de 222.5",
-              "prob_modelo": 0.5431344105763393
+              "prob_modelo": 0.5381735880933025
             },
             {
               "codigo": "under",
               "seleccion": "Menos de 222.5",
-              "prob_modelo": 0.45686558942366073
+              "prob_modelo": 0.4618264119066975
             }
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
+              "casa": "1xBet",
               "odds": {
                 "over": 1.91,
-                "under": 1.93
+                "under": 1.96
               }
             },
             {
-              "casa": "BetRivers",
+              "casa": "888sport",
+              "odds": {
+                "over": 1.8,
+                "under": 1.95
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 1.81,
+                "under": 1.89
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
               "odds": {
                 "over": 1.92,
                 "under": 1.88
               }
             },
             {
-              "casa": "FanDuel",
+              "casa": "William Hill",
               "odds": {
-                "over": 1.88,
-                "under": 1.94
+                "over": 1.8,
+                "under": 1.95
               }
             }
           ]
@@ -5307,8 +4440,8 @@
       ],
       "analisis": {
         "tesis": [
-          "El modelo proyecta un margen de +1.9 para Phoenix Suns y un total de 225.1 puntos (ajustado a la línea del mercado).",
-          "Línea del mercado: total 223 y handicap -1.5. Se comparan 9 casas para el ganador y 4 para el total.",
+          "El modelo proyecta un margen de +1.9 para Phoenix Suns y un total de 224.8 puntos (ajustado a la línea del mercado).",
+          "Línea del mercado: total 222.5 y handicap -1.5. Se comparan 12 casas para el ganador y 5 para el total.",
           "Registros: Phoenix Suns 45-37; Atlanta Hawks 46-36.",
           "Probabilidad del modelo para Phoenix Suns: 55,5 %; para Atlanta Hawks: 44,5 %."
         ],
@@ -5331,10 +4464,10 @@
       "modelo": {
         "tipo": "normal",
         "margen": -3.87,
-        "total": 229.6,
+        "total": 229.3,
         "margen_bruto": -3.1,
         "total_bruto": 238.1,
-        "linea_total": 225,
+        "linea_total": 224.5,
         "linea_handicap": 4.5,
         "sd_margen": 13.5,
         "sd_total": 24,
@@ -5392,66 +4525,87 @@
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
+              "casa": "1xBet",
               "odds": {
-                "local": 2.7,
-                "visitante": 1.48
-              }
-            },
-            {
-              "casa": "BetOnline.Ag",
-              "odds": {
-                "local": 2.7,
+                "local": 2.66,
                 "visitante": 1.51
               }
             },
             {
-              "casa": "BetRivers",
+              "casa": "888sport",
               "odds": {
-                "local": 2.7,
-                "visitante": 1.47
-              }
-            },
-            {
-              "casa": "BetUS",
-              "odds": {
-                "local": 2.67,
-                "visitante": 1.51
-              }
-            },
-            {
-              "casa": "Bovada",
-              "odds": {
-                "local": 2.7,
+                "local": 2.6,
                 "visitante": 1.5
               }
             },
             {
-              "casa": "DraftKings",
+              "casa": "Betclic (FR)",
               "odds": {
-                "local": 2.63,
-                "visitante": 1.51
+                "local": 2.6,
+                "visitante": 1.48
               }
             },
             {
-              "casa": "FanDuel",
+              "casa": "Betfair",
               "odds": {
-                "local": 2.72,
+                "local": 2.74,
+                "visitante": 1.55
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "local": 2.55,
+                "visitante": 1.5
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "local": 2.6,
                 "visitante": 1.49
               }
             },
             {
-              "casa": "LowVig.Ag",
+              "casa": "Unibet (FR)",
               "odds": {
-                "local": 2.71,
-                "visitante": 1.51
+                "local": 2.5,
+                "visitante": 1.47
               }
             },
             {
-              "casa": "MyBookie.Ag",
+              "casa": "Unibet (NL)",
               "odds": {
-                "local": 2.58,
-                "visitante": 1.51
+                "local": 2.75,
+                "visitante": 1.48
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "local": 2.75,
+                "visitante": 1.48
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "local": 2.6,
+                "visitante": 1.5
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "local": 2.65,
+                "visitante": 1.52
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "local": 2.55,
+                "visitante": 1.48
               }
             }
           ]
@@ -5476,35 +4630,28 @@
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
+              "casa": "1xBet",
               "odds": {
-                "handicap_local": 1.98,
-                "handicap_visitante": 1.85
+                "handicap_local": 1.96,
+                "handicap_visitante": 1.91
               }
             },
             {
-              "casa": "Bovada",
+              "casa": "888sport",
               "odds": {
                 "handicap_local": 1.91,
                 "handicap_visitante": 1.91
               }
             },
             {
-              "casa": "DraftKings",
+              "casa": "Marathon Bet",
               "odds": {
                 "handicap_local": 1.93,
-                "handicap_visitante": 1.89
+                "handicap_visitante": 1.83
               }
             },
             {
-              "casa": "FanDuel",
-              "odds": {
-                "handicap_local": 1.96,
-                "handicap_visitante": 1.85
-              }
-            },
-            {
-              "casa": "MyBookie.Ag",
+              "casa": "William Hill",
               "odds": {
                 "handicap_local": 1.91,
                 "handicap_visitante": 1.91
@@ -5513,99 +4660,57 @@
           ]
         },
         {
-          "id": "ou-225",
+          "id": "ou-224.5",
           "familia": "goles",
           "nombre": "Total de puntos",
-          "linea": 225,
+          "linea": 224.5,
           "factor": 1,
           "opciones": [
             {
               "codigo": "over",
-              "seleccion": "Más de 225",
-              "prob_modelo": 0.5759983226187589
+              "seleccion": "Más de 224.5",
+              "prob_modelo": 0.5792596846244752
             },
             {
               "codigo": "under",
-              "seleccion": "Menos de 225",
-              "prob_modelo": 0.42400167738124106
+              "seleccion": "Menos de 224.5",
+              "prob_modelo": 0.4207403153755248
             }
           ],
           "cuotas": [
             {
-              "casa": "BetOnline.Ag",
+              "casa": "1xBet",
               "odds": {
-                "over": 1.87,
+                "over": 1.9,
+                "under": 1.96
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "over": 1.8,
                 "under": 1.95
               }
             },
             {
-              "casa": "BetUS",
+              "casa": "Codere (IT)",
               "odds": {
-                "over": 1.91,
-                "under": 1.91
-              }
-            },
-            {
-              "casa": "LowVig.Ag",
-              "odds": {
-                "over": 1.88,
-                "under": 1.98
-              }
-            },
-            {
-              "casa": "MyBookie.Ag",
-              "odds": {
-                "over": 1.91,
-                "under": 1.91
-              }
-            }
-          ]
-        },
-        {
-          "id": "ou-225.5",
-          "familia": "goles",
-          "nombre": "Total de puntos",
-          "linea": 225.5,
-          "factor": 1,
-          "opciones": [
-            {
-              "codigo": "over",
-              "seleccion": "Más de 225.5",
-              "prob_modelo": 0.5678225898626418
-            },
-            {
-              "codigo": "under",
-              "seleccion": "Menos de 225.5",
-              "prob_modelo": 0.4321774101373582
-            }
-          ],
-          "cuotas": [
-            {
-              "casa": "BetMGM",
-              "odds": {
-                "over": 1.95,
+                "over": 1.81,
                 "under": 1.89
               }
             },
             {
-              "casa": "Bovada",
+              "casa": "Marathon Bet",
               "odds": {
-                "over": 1.95,
-                "under": 1.87
+                "over": 1.85,
+                "under": 1.92
               }
             },
             {
-              "casa": "DraftKings",
+              "casa": "William Hill",
               "odds": {
-                "over": 1.93,
-                "under": 1.88
-              }
-            },
-            {
-              "casa": "FanDuel",
-              "odds": {
-                "over": 1.94,
-                "under": 1.88
+                "over": 1.8,
+                "under": 1.95
               }
             }
           ]
@@ -5613,8 +4718,8 @@
       ],
       "analisis": {
         "tesis": [
-          "El modelo proyecta un margen de -3.9 para Utah Jazz y un total de 229.6 puntos (ajustado a la línea del mercado).",
-          "Línea del mercado: total 225 y handicap +4.5. Se comparan 9 casas para el ganador y 4 para el total.",
+          "El modelo proyecta un margen de -3.9 para Utah Jazz y un total de 229.3 puntos (ajustado a la línea del mercado).",
+          "Línea del mercado: total 224.5 y handicap +4.5. Se comparan 12 casas para el ganador y 5 para el total.",
           "Registros: Utah Jazz 22-60; Minnesota Timberwolves 49-33.",
           "Probabilidad del modelo para Utah Jazz: 38,7 %; para Minnesota Timberwolves: 61,3 %."
         ],
@@ -5698,66 +4803,87 @@
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
-              "odds": {
-                "local": 1.36,
-                "visitante": 3.2
-              }
-            },
-            {
-              "casa": "BetOnline.Ag",
+              "casa": "1xBet",
               "odds": {
                 "local": 1.38,
-                "visitante": 3.19
+                "visitante": 3.21
               }
             },
             {
-              "casa": "BetRivers",
+              "casa": "888sport",
               "odds": {
                 "local": 1.36,
-                "visitante": 3.15
+                "visitante": 3.1
               }
             },
             {
-              "casa": "BetUS",
-              "odds": {
-                "local": 1.38,
-                "visitante": 3.23
-              }
-            },
-            {
-              "casa": "Bovada",
+              "casa": "Betclic (FR)",
               "odds": {
                 "local": 1.35,
-                "visitante": 3.35
+                "visitante": 3.1
               }
             },
             {
-              "casa": "DraftKings",
+              "casa": "Betfair",
               "odds": {
-                "local": 1.38,
-                "visitante": 3.17
+                "local": 1.4,
+                "visitante": 3.45
               }
             },
             {
-              "casa": "FanDuel",
+              "casa": "Codere (IT)",
               "odds": {
                 "local": 1.37,
+                "visitante": 3.05
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "local": 1.36,
+                "visitante": 3.12
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "local": 1.34,
+                "visitante": 3
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "local": 1.38,
                 "visitante": 3.2
               }
             },
             {
-              "casa": "LowVig.Ag",
+              "casa": "Unibet (SE)",
               "odds": {
                 "local": 1.38,
-                "visitante": 3.22
+                "visitante": 3.2
               }
             },
             {
-              "casa": "MyBookie.Ag",
+              "casa": "William Hill",
+              "odds": {
+                "local": 1.36,
+                "visitante": 3.1
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
               "odds": {
                 "local": 1.38,
-                "visitante": 3.1
+                "visitante": 3.25
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "local": 1.35,
+                "visitante": 3.05
               }
             }
           ]
@@ -5782,21 +4908,42 @@
           ],
           "cuotas": [
             {
-              "casa": "BetRivers",
+              "casa": "1xBet",
+              "odds": {
+                "handicap_local": 1.91,
+                "handicap_visitante": 1.96
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "handicap_local": 1.91,
+                "handicap_visitante": 1.91
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "handicap_local": 1.85,
+                "handicap_visitante": 1.9
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
               "odds": {
                 "handicap_local": 1.87,
                 "handicap_visitante": 1.93
               }
             },
             {
-              "casa": "FanDuel",
+              "casa": "Unibet (SE)",
               "odds": {
                 "handicap_local": 1.87,
-                "handicap_visitante": 1.95
+                "handicap_visitante": 1.93
               }
             },
             {
-              "casa": "MyBookie.Ag",
+              "casa": "William Hill",
               "odds": {
                 "handicap_local": 1.91,
                 "handicap_visitante": 1.91
@@ -5824,108 +4971,38 @@
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
+              "casa": "1xBet",
               "odds": {
                 "over": 1.91,
-                "under": 1.93
+                "under": 1.96
               }
             },
             {
-              "casa": "BetUS",
-              "odds": {
-                "over": 1.91,
-                "under": 1.91
-              }
-            },
-            {
-              "casa": "Bovada",
-              "odds": {
-                "over": 1.87,
-                "under": 1.95
-              }
-            }
-          ]
-        },
-        {
-          "id": "ou-228",
-          "familia": "goles",
-          "nombre": "Total de puntos",
-          "linea": 228,
-          "factor": 1,
-          "opciones": [
-            {
-              "codigo": "over",
-              "seleccion": "Más de 228",
-              "prob_modelo": 0.5249177386955128
-            },
-            {
-              "codigo": "under",
-              "seleccion": "Menos de 228",
-              "prob_modelo": 0.4750822613044871
-            }
-          ],
-          "cuotas": [
-            {
-              "casa": "BetOnline.Ag",
+              "casa": "888sport",
               "odds": {
                 "over": 1.91,
                 "under": 1.91
               }
             },
             {
-              "casa": "LowVig.Ag",
+              "casa": "Codere (IT)",
               "odds": {
-                "over": 1.93,
-                "under": 1.93
-              }
-            },
-            {
-              "casa": "MyBookie.Ag",
-              "odds": {
-                "over": 1.91,
-                "under": 1.91
-              }
-            }
-          ]
-        },
-        {
-          "id": "ou-228.5",
-          "familia": "goles",
-          "nombre": "Total de puntos",
-          "linea": 228.5,
-          "factor": 1,
-          "opciones": [
-            {
-              "codigo": "over",
-              "seleccion": "Más de 228.5",
-              "prob_modelo": 0.5166178495485965
-            },
-            {
-              "codigo": "under",
-              "seleccion": "Menos de 228.5",
-              "prob_modelo": 0.48338215045140354
-            }
-          ],
-          "cuotas": [
-            {
-              "casa": "BetRivers",
-              "odds": {
-                "over": 1.92,
+                "over": 1.83,
                 "under": 1.88
               }
             },
             {
-              "casa": "DraftKings",
+              "casa": "Marathon Bet",
               "odds": {
-                "over": 1.95,
-                "under": 1.87
+                "over": 1.85,
+                "under": 1.92
               }
             },
             {
-              "casa": "FanDuel",
+              "casa": "William Hill",
               "odds": {
-                "over": 1.95,
-                "under": 1.87
+                "over": 1.91,
+                "under": 1.91
               }
             }
           ]
@@ -5934,7 +5011,7 @@
       "analisis": {
         "tesis": [
           "El modelo proyecta un margen de +6.2 para Los Angeles Lakers y un total de 229.5 puntos (ajustado a la línea del mercado).",
-          "Línea del mercado: total 227.5 y handicap -6.5. Se comparan 9 casas para el ganador y 3 para el total.",
+          "Línea del mercado: total 227.5 y handicap -6.5. Se comparan 12 casas para el ganador y 5 para el total.",
           "Registros: Los Angeles Lakers 53-29; New Orleans Pelicans 26-56.",
           "Probabilidad del modelo para Los Angeles Lakers: 67,8 %; para New Orleans Pelicans: 32,2 %."
         ],

@@ -62,7 +62,7 @@ const LIGAS = [
   {
     deporte: 'baloncesto', espn: 'nba', nombre: 'NBA', pais: 'EE. UU.',
     be: 'https://www.betexplorer.com/basketball/usa/nba/',
-    odds: 'basketball_nba', totales: true, region: 'us'
+    odds: 'basketball_nba', totales: true, region: 'eu'
   }
 ];
 

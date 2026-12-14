@@ -36,7 +36,7 @@ Páginas:
 ## Qué incluye
 
 - **Las 10 del día** con perfil Conservador, Equilibrado o Valor. La app busca 10, pero si solo 7 pasan el filtro muestra 7 y lo dice. No rellena con picks de humo.
-- **Comparativa real de casas**: 31 bookmakers en la muestra de The Odds API (Bet365, Pinnacle, 1xBet, Winamax, Unibet, William Hill, FanDuel, DraftKings y muchos más). El modo local sin clave usa 12 casas de BetExplorer. El motor quita el margen de cada casa y calcula un consenso.
+- **Comparativa real de casas**: The Odds API devuelve hasta 31 bookmakers; el generador filtra a **12 casas accesibles desde España** (1xBet, Betfair, 888sport, William Hill, Winamax, Unibet, Codere, Betclic, Marathon Bet, entre otras). Fuera FanDuel, Bovada, LowVig o Matchbook. El modo local sin clave usa 12 casas de BetExplorer. El motor quita el margen de cada casa y calcula un consenso.
 - **Modelo propio**: Poisson con corrección Dixon-Coles para fútbol; margen y total para baloncesto.
 - **Perfiles** que cambian los mínimos y el orden, no los datos.
 - **Edge y cuota justa**: `edge = p_final × mejor cuota − 1`.
@@ -57,12 +57,12 @@ El archivo que pinta la web es **`data/apuestas-actual.json`**.
 La muestra incluida es una **foto real del 14/12/2026** generada con The Odds API:
 
 - 19 eventos (8 de fútbol y 11 de NBA).
-- 53 mercados.
-- 31 casas.
+- 48 mercados.
+- 12 casas.
 - Calendario y clasificaciones: ESPN.
 - Cuotas: The Odds API.
 
-Ese día el filtro de calidad dejó **7 picks** (54,9 % de probabilidad media y +4 % de ROI esperado). La web lo dice y no rellena los tres huecos. En local, sin `ODDS_API_KEY`, el generador usa BetExplorer y la jornada de prueba tenía 21 eventos, 72 mercados y 12 casas.
+Ese día el filtro dejó **10 picks** (54,3 % de probabilidad media y +3,2 % de ROI esperado). En local, sin `ODDS_API_KEY`, el generador usa BetExplorer y la jornada de prueba tenía 21 eventos, 72 mercados y 12 casas.
 
 Cuando la fecha del archivo no coincide con hoy, la web enseña un aviso para que no uses datos viejos como si fueran del día.
 
@@ -72,9 +72,9 @@ Cuando la fecha del archivo no coincide con hoy, la web enseña un aviso para qu
 {
   "meta": {
     "fecha": "2026-12-14",
-    "actualizado_texto": "14/12/26, 16:10",
+    "actualizado_texto": "14/12/26, 16:52",
     "origen": "real",
-    "casas": 31,
+    "casas": 12,
     "banca_sugerida": 1000
   },
   "ajustes": {

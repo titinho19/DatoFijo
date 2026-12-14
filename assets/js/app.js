@@ -82,7 +82,8 @@
     try { const v = localStorage.getItem(clave); return v ? JSON.parse(v) : null; } catch { return null; }
   }
   function guardarCupon() {
-    guardar(CLAVES.cupon, JSON.stringify([...estado.cupon]));
+    const firma = estado.datos?.meta?.actualizado || estado.datos?.meta?.fecha || '';
+    guardar(CLAVES.cupon, JSON.stringify({ firma, ids: [...estado.cupon] }));
   }
 
   /* ---------- Fechas ---------- */
@@ -186,10 +187,14 @@
     estado.verRadar = leer(CLAVES.radar) === '1';
 
     const cuponGuardado = leerJSON(CLAVES.cupon);
-    recalcular({ reset: !Array.isArray(cuponGuardado) });
-    if (Array.isArray(cuponGuardado)) {
+    const firma = datos.meta?.actualizado || datos.meta?.fecha || '';
+    const idsGuardados = cuponGuardado && cuponGuardado.firma === firma && Array.isArray(cuponGuardado.ids)
+      ? cuponGuardado.ids
+      : null;
+    recalcular({ reset: !idsGuardados });
+    if (idsGuardados) {
       const ids = new Set(estado.evaluados.map(p => p.id));
-      const filtrado = cuponGuardado.filter(id => ids.has(id));
+      const filtrado = idsGuardados.filter(id => ids.has(id));
       if (filtrado.length) estado.cupon = new Set(filtrado);
     }
     const deportes = new Set(estado.picks.map(p => p.deporte));
@@ -322,6 +327,8 @@
     const prox = proximoEvento(estado.datos.eventos);
     const abierto = Boolean(prox);
     const casas = meta.casas || new Set(estado.evaluados.map(p => p.casa)).size;
+    const objetivo = res.n >= 10 ? 7 : Math.max(1, res.n - 1);
+    const probObjetivo = Engine.probAlMenos(res.dist, objetivo);
 
     $('hero-fecha').textContent = fechaLarga(meta.fecha);
     $('panel-fecha').textContent = ddmm(meta.fecha);
@@ -336,7 +343,7 @@
       metrica('Prob. media', pct(probMedia), 'de acierto por pick'),
       metrica('ROI esperado', signedPct(res.roi), 'sobre la inversión', res.roi >= 0 ? 'pos' : 'neg'),
       metrica('Aciertos', `${num(res.aciertosEsperados, 1)} / ${res.n}`, 'esperados'),
-      metrica('P(7 o más)', pct(res.prob7), 'de la jornada')
+      metrica(`P(${objetivo} o más)`, pct(probObjetivo), 'de la jornada')
     ].join('');
 
     $('hero-pie').innerHTML = `
@@ -475,14 +482,16 @@
   }
 
   function lineasResumenSingles(res) {
+    const objetivo = Math.min(7, res.n);
+    const probObjetivo = objetivo === res.n ? res.prob10 : res.prob7;
     return `
       <div class="linea"><span>Inversión</span><b>${num(res.stakeU, 2)} u · ${euros(res.stake, 2)}</b></div>
       <div class="linea"><span>Retorno esperado</span><b>${euros(res.retorno, 2)}</b></div>
       <div class="linea"><span>Beneficio esperado</span><b class="${res.beneficio >= 0 ? 'pos' : 'neg'}">${signedEuros(res.beneficio, 2)}</b></div>
       <div class="linea"><span>ROI esperado</span><b class="${res.roi >= 0 ? 'pos' : 'neg'}">${signedPct(res.roi)}</b></div>
       <div class="linea total"><span>Aciertos esperados</span><b>${num(res.aciertosEsperados, 1)} / ${res.n}</b></div>
-      <div class="linea"><span>P(7 o más)</span><b>${pct(res.prob7)}</b></div>
-      <div class="linea"><span>P(las 10)</span><b>${pct(res.prob10, 2)}</b></div>`;
+      <div class="linea"><span>P(${objetivo} o más)</span><b>${pct(probObjetivo)}</b></div>
+      <div class="linea"><span>P(todas las ${res.n})</span><b>${pct(res.prob10, 2)}</b></div>`;
   }
 
   function lineasResumenCombi(res) {
