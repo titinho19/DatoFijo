@@ -3,8 +3,8 @@
     "version": 1,
     "titulo": "Las 10 del día",
     "fecha": "2026-12-14",
-    "actualizado": "2026-12-14T15:43:41.046Z",
-    "actualizado_texto": "14/12/26, 16:43",
+    "actualizado": "2026-12-14T15:47:24.746Z",
+    "actualizado_texto": "14/12/26, 16:47",
     "origen": "real",
     "fuentes": [
       "ESPN (calendario, clasificaciones y estadísticas)",
@@ -15,7 +15,7 @@
     "mercados": 53,
     "moneda": "EUR",
     "banca_sugerida": 1000,
-    "aviso": "Cuotas comparadas el 14/12/26, 16:43 (Europe/Madrid). Son cuotas de mercado y pueden cambiar. No hay ninguna apuesta garantizada. 18+."
+    "aviso": "Cuotas comparadas el 14/12/26, 16:47 (Europe/Madrid). Son cuotas de mercado y pueden cambiar. No hay ninguna apuesta garantizada. 18+."
   },
   "ajustes": {
     "perfil": "equilibrado",
@@ -232,7 +232,7 @@
             {
               "casa": "Matchbook",
               "odds": {
-                "1": 4.7,
+                "1": 4.6,
                 "2": 1.93,
                 "X": 3.7
               }
@@ -304,16 +304,16 @@
             {
               "casa": "Winamax (DE)",
               "odds": {
-                "1": 4.1,
-                "2": 1.8,
-                "X": 3.6
+                "1": 4,
+                "2": 1.82,
+                "X": 3.55
               }
             },
             {
               "casa": "Winamax (FR)",
               "odds": {
-                "1": 4,
-                "2": 1.78,
+                "1": 3.9,
+                "2": 1.8,
                 "X": 3.5
               }
             }
@@ -395,13 +395,6 @@
               }
             },
             {
-              "casa": "Matchbook",
-              "odds": {
-                "over": 2.04,
-                "under": 1.94
-              }
-            },
-            {
               "casa": "MyBookie.Ag",
               "odds": {
                 "over": 1.91,
@@ -451,7 +444,7 @@
           "El modelo Poisson estima 1.18 goles para Hull City y 0.90 para Tottenham Hotspur.",
           "En la clasificación, Hull City promedia 1.50 puntos por partido y Tottenham Hotspur 1.43.",
           "El mercado compara 24 casas: 41,1 % para Hull City, 31,8 % para el empate y 27,0 % para Tottenham Hotspur.",
-          "Mejores cuotas del 1X2: 4.70 (Matchbook), 3.70 (Betfair) y 1.93 (Betfair)."
+          "Mejores cuotas del 1X2: 4.65 (Coolbet), 3.70 (Betfair) y 1.93 (Betfair)."
         ],
         "riesgos": [
           "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
@@ -569,8 +562,8 @@
               "casa": "Betsson",
               "odds": {
                 "1": 2.6,
-                "2": 2.85,
-                "X": 3.1
+                "2": 2.82,
+                "X": 3.15
               }
             },
             {
@@ -625,8 +618,8 @@
               "casa": "Nordic Bet",
               "odds": {
                 "1": 2.58,
-                "2": 2.85,
-                "X": 3.1
+                "2": 2.82,
+                "X": 3.15
               }
             },
             {
@@ -641,8 +634,8 @@
               "casa": "Tipico",
               "odds": {
                 "1": 2.55,
-                "2": 2.8,
-                "X": 3.2
+                "2": 2.9,
+                "X": 3.1
               }
             },
             {
@@ -731,8 +724,8 @@
             {
               "casa": "Betsson",
               "odds": {
-                "over": 2.09,
-                "under": 1.76
+                "over": 2.03,
+                "under": 1.81
               }
             },
             {
@@ -767,14 +760,14 @@
               "casa": "Matchbook",
               "odds": {
                 "over": 2.14,
-                "under": 1.85
+                "under": 1.86
               }
             },
             {
               "casa": "Nordic Bet",
               "odds": {
-                "over": 2.05,
-                "under": 1.72
+                "over": 2,
+                "under": 1.78
               }
             },
             {
@@ -787,8 +780,8 @@
             {
               "casa": "Tipico",
               "odds": {
-                "over": 2.05,
-                "under": 1.72
+                "over": 2,
+                "under": 1.77
               }
             },
             {
@@ -922,7 +915,7 @@
             {
               "casa": "Betfair",
               "odds": {
-                "1": 1.84,
+                "1": 1.85,
                 "2": 4.6,
                 "X": 4.1
               }
@@ -994,7 +987,7 @@
             {
               "casa": "Matchbook",
               "odds": {
-                "1": 1.84,
+                "1": 1.85,
                 "2": 4.6,
                 "X": 4.1
               }
@@ -1145,8 +1138,8 @@
             {
               "casa": "MyBookie.Ag",
               "odds": {
-                "over": 1.6,
-                "under": 2.25
+                "over": 1.62,
+                "under": 2.22
               }
             },
             {
@@ -1373,7 +1366,7 @@
             {
               "casa": "Matchbook",
               "odds": {
-                "1": 1.41,
+                "1": 1.4,
                 "2": 9.4,
                 "X": 5.3
               }
@@ -1680,7 +1673,7 @@
             {
               "casa": "Betfair",
               "odds": {
-                "1": 6.6,
+                "1": 6.8,
                 "2": 1.52,
                 "X": 5.1
               }
@@ -1720,7 +1713,7 @@
             {
               "casa": "GTbets",
               "odds": {
-                "1": 5.49,
+                "1": 5.8,
                 "2": 1.49,
                 "X": 4.63
               }
@@ -1920,7 +1913,7 @@
           "El modelo Poisson estima 0.95 goles para Gaziantep FK y 2.06 para Besiktas.",
           "En la clasificación, Gaziantep FK promedia 0.57 puntos por partido y Besiktas 2.07.",
           "El mercado compara 21 casas: 15,9 % para Gaziantep FK, 22,1 % para el empate y 62,1 % para Besiktas.",
-          "Mejores cuotas del 1X2: 6.60 (Betfair), 5.10 (Betfair) y 1.55 (1xBet)."
+          "Mejores cuotas del 1X2: 6.80 (Betfair), 5.10 (Betfair) y 1.55 (1xBet)."
         ],
         "riesgos": [
           "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
@@ -3272,12 +3265,12 @@
       "estado": "abierto",
       "modelo": {
         "tipo": "normal",
-        "margen": 0.62,
+        "margen": 0.07,
         "total": 217.8,
         "margen_bruto": 3.21,
         "total_bruto": 231.4,
         "linea_total": 210.5,
-        "linea_handicap": 1.5,
+        "linea_handicap": 2.5,
         "sd_margen": 13.5,
         "sd_total": 24,
         "muestra": "82 y 82 partidos"
@@ -3324,12 +3317,12 @@
             {
               "codigo": "local",
               "seleccion": "Orlando Magic",
-              "prob_modelo": 0.5183154204264586
+              "prob_modelo": 0.5020685932371918
             },
             {
               "codigo": "visitante",
               "seleccion": "Philadelphia 76ers",
-              "prob_modelo": 0.4816845795735414
+              "prob_modelo": 0.4979314067628082
             }
           ],
           "cuotas": [
@@ -3399,43 +3392,43 @@
           ]
         },
         {
-          "id": "ah-1.5",
+          "id": "ah-2.5",
           "familia": "handicap",
           "nombre": "Handicap",
-          "linea": 1.5,
+          "linea": 2.5,
           "factor": 1,
           "opciones": [
             {
               "codigo": "handicap_local",
-              "seleccion": "Orlando Magic +1.5",
-              "prob_modelo": 0.562392181570056
+              "seleccion": "Orlando Magic +2.5",
+              "prob_modelo": 0.5754905255941354
             },
             {
               "codigo": "handicap_visitante",
-              "seleccion": "Philadelphia 76ers -1.5",
-              "prob_modelo": 0.437607818429944
+              "seleccion": "Philadelphia 76ers -2.5",
+              "prob_modelo": 0.4245094744058646
             }
           ],
           "cuotas": [
             {
-              "casa": "BetMGM",
+              "casa": "BetRivers",
               "odds": {
-                "handicap_local": 1.98,
-                "handicap_visitante": 1.85
+                "handicap_local": 1.88,
+                "handicap_visitante": 1.92
               }
             },
             {
               "casa": "Bovada",
               "odds": {
-                "handicap_local": 1.95,
-                "handicap_visitante": 1.87
+                "handicap_local": 1.87,
+                "handicap_visitante": 1.95
               }
             },
             {
-              "casa": "FanDuel",
+              "casa": "DraftKings",
               "odds": {
-                "handicap_local": 1.91,
-                "handicap_visitante": 1.91
+                "handicap_local": 1.86,
+                "handicap_visitante": 1.96
               }
             }
           ]
@@ -3527,10 +3520,10 @@
       ],
       "analisis": {
         "tesis": [
-          "El modelo proyecta un margen de +0.6 para Orlando Magic y un total de 217.8 puntos (ajustado a la línea del mercado).",
-          "Línea del mercado: total 210.5 y handicap +1.5. Se comparan 9 casas para el ganador y 9 para el total.",
+          "El modelo proyecta un margen de +0.1 para Orlando Magic y un total de 217.8 puntos (ajustado a la línea del mercado).",
+          "Línea del mercado: total 210.5 y handicap +2.5. Se comparan 9 casas para el ganador y 9 para el total.",
           "Registros: Orlando Magic 45-37; Philadelphia 76ers 45-37.",
-          "Probabilidad del modelo para Orlando Magic: 51,8 %; para Philadelphia 76ers: 48,2 %."
+          "Probabilidad del modelo para Orlando Magic: 50,2 %; para Philadelphia 76ers: 49,8 %."
         ],
         "riesgos": [
           "El modelo usa averages de temporada; no descuenta bajas de última hora ni gestión de minutos.",
