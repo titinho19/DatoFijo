@@ -18,6 +18,12 @@ Se abre <http://127.0.0.1:8080/>.
 
 > No abras `index.html` con doble clic: la app usa `fetch()` y los navegadores lo bloquean en `file://`.
 
+Si el puerto 8080 está ocupado:
+
+```powershell
+$env:PORT=8081; node servidor.js
+```
+
 Páginas:
 
 - `/` · Las 10 del día
