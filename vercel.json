@@ -1,4 +1,10 @@
 {
+  "functions": {
+    "api/proxy.js": {
+      "regions": ["cdg1"],
+      "maxDuration": 20
+    }
+  },
   "headers": [
     {
       "source": "/data/(.*)",

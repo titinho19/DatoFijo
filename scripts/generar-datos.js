@@ -17,6 +17,7 @@ const Engine = require('../assets/js/engine.js');
 
 const RAIZ = path.resolve(__dirname, '..');
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
+const PROXY = process.env.BETEXPLORER_PROXY || '';
 
 const LIGAS = [
   {
@@ -201,9 +202,13 @@ function normalizarCasa(nombre) {
 
 async function bajar(url, tipo = 'texto', intentos = 3) {
   let ultimoError;
+  let destino = url;
+  if (PROXY && /^https:\/\/www\.betexplorer\.com\//.test(url)) {
+    destino = `${PROXY}${PROXY.includes('?') ? '&' : '?'}url=${encodeURIComponent(url)}`;
+  }
   for (let i = 0; i < intentos; i++) {
     try {
-      const r = await fetch(url, {
+      const r = await fetch(destino, {
         headers: {
           'user-agent': UA,
           'accept': tipo === 'json' ? 'application/json, text/plain, */*' : 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
@@ -679,6 +684,7 @@ function construirBaloncesto(liga, espn, be, odds, tabla) {
 async function main() {
   const fecha = opciones.fecha || fechaMadridHoy();
   console.log(`\nDIEZ · generador de datos · ${fecha}`);
+  if (PROXY) console.log(`Proxy de cuotas: ${PROXY}`);
   const beCache = new Map();
   const tablaCache = new Map();
   const eventos = [];
@@ -778,6 +784,14 @@ async function main() {
       totalMercados++;
       for (const l of m.cuotas) casas.add(l.casa);
     }
+  }
+
+  // Control de calidad: si la fuente devuelve una jornada pobre, no pisamos
+  // el último JSON bueno. Esto evita que un geobloqueo deje la web sin picks.
+  const minEventos = Number(process.env.DIEZ_MIN_EVENTOS || 8);
+  const minCasas = Number(process.env.DIEZ_MIN_CASAS || 4);
+  if (eventos.length < minEventos || casas.size < minCasas) {
+    throw new Error(`Calidad insuficiente: ${eventos.length} eventos y ${casas.size} casas (mínimo ${minEventos} y ${minCasas}). No se sobrescribe el JSON anterior.`);
   }
 
   const ahora = new Intl.DateTimeFormat('es-ES', {
