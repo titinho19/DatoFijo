@@ -3,8 +3,8 @@
     "version": 1,
     "titulo": "Las 10 del día",
     "fecha": "2026-12-15",
-    "actualizado": "2026-12-15T15:10:30.878Z",
-    "actualizado_texto": "15/12/26, 16:10",
+    "actualizado": "2026-12-15T15:12:32.517Z",
+    "actualizado_texto": "15/12/26, 16:12",
     "origen": "real",
     "fuentes": [
       "ESPN (calendario, clasificaciones y estadísticas)",
@@ -15,7 +15,7 @@
     "mercados": 21,
     "moneda": "EUR",
     "banca_sugerida": 1000,
-    "aviso": "Cuotas comparadas el 15/12/26, 16:10 (Europe/Madrid). Son cuotas de mercado y pueden cambiar. No hay ninguna apuesta garantizada. 18+."
+    "aviso": "Cuotas comparadas el 15/12/26, 16:12 (Europe/Madrid). Son cuotas de mercado y pueden cambiar. No hay ninguna apuesta garantizada. 18+."
   },
   "ajustes": {
     "perfil": "equilibrado",
@@ -1004,9 +1004,9 @@
             {
               "casa": "Pinnacle",
               "odds": {
-                "1": 1.14,
-                "2": 16.13,
-                "X": 10.01
+                "1": 1.15,
+                "2": 15.49,
+                "X": 9.76
               }
             },
             {
@@ -1122,8 +1122,8 @@
             {
               "casa": "Betfair",
               "odds": {
-                "1": 1.66,
-                "2": 5.7,
+                "1": 1.65,
+                "2": 5.6,
                 "X": 4.5
               }
             },
@@ -1138,8 +1138,8 @@
             {
               "casa": "Pinnacle",
               "odds": {
-                "1": 1.63,
-                "2": 5.34,
+                "1": 1.64,
+                "2": 5.33,
                 "X": 4.25
               }
             },
@@ -1198,7 +1198,7 @@
         "tesis": [
           "Coppa Italia: sin clasificación de liga para estos equipos, así que no inventamos un modelo. La probabilidad final sale del consenso de casas.",
           "El mercado compara 11 casas en el 1X2.",
-          "Mejores cuotas: 1.66 (Betfair), 4.50 (Betfair) y 5.70 (Betfair)."
+          "Mejores cuotas: 1.65 (Betfair), 4.50 (Betfair) y 5.60 (Betfair)."
         ],
         "riesgos": [
           "Sin estadísticas de liga, el pick se basa en el precio y en el consenso; el modelo no aporta.",
@@ -1290,7 +1290,7 @@
               "odds": {
                 "1": 3.1,
                 "2": 2.27,
-                "X": 3.4
+                "X": 3.41
               }
             },
             {
@@ -1438,9 +1438,9 @@
             {
               "casa": "Pinnacle",
               "odds": {
-                "1": 7.6,
-                "2": 1.38,
-                "X": 5.03
+                "1": 7.65,
+                "2": 1.37,
+                "X": 5.05
               }
             },
             {
@@ -1548,9 +1548,9 @@
             {
               "casa": "1xBet",
               "odds": {
-                "1": 8.3,
-                "2": 1.35,
-                "X": 5.5
+                "1": 8.7,
+                "2": 1.33,
+                "X": 5.7
               }
             },
             {
@@ -1573,7 +1573,7 @@
               "casa": "Betfair",
               "odds": {
                 "1": 9.4,
-                "2": 1.35,
+                "2": 1.36,
                 "X": 6
               }
             },
@@ -1588,9 +1588,9 @@
             {
               "casa": "Pinnacle",
               "odds": {
-                "1": 8.68,
+                "1": 8.74,
                 "2": 1.3,
-                "X": 5.75
+                "X": 5.81
               }
             },
             {
@@ -1648,7 +1648,7 @@
         "tesis": [
           "Copa del Rey: sin clasificación de liga para estos equipos, así que no inventamos un modelo. La probabilidad final sale del consenso de casas.",
           "El mercado compara 12 casas en el 1X2.",
-          "Mejores cuotas: 9.40 (Betfair), 6.00 (Betfair) y 1.36 (Unibet (NL))."
+          "Mejores cuotas: 9.40 (Betfair), 6.00 (Betfair) y 1.36 (Betfair)."
         ],
         "riesgos": [
           "Sin estadísticas de liga, el pick se basa en el precio y en el consenso; el modelo no aporta.",
@@ -1730,9 +1730,9 @@
             {
               "casa": "Pinnacle",
               "odds": {
-                "1": 4.88,
-                "2": 1.6,
-                "X": 4.42
+                "1": 4.97,
+                "2": 1.58,
+                "X": 4.46
               }
             },
             {
@@ -1864,9 +1864,9 @@
             {
               "casa": "Pinnacle",
               "odds": {
-                "1": 19.52,
+                "1": 19,
                 "2": 1.09,
-                "X": 11.28
+                "X": 11.05
               }
             },
             {
@@ -2013,7 +2013,7 @@
             {
               "casa": "Betfair",
               "odds": {
-                "local": 2.8,
+                "local": 2.84,
                 "visitante": 1.54
               }
             },
@@ -2034,8 +2034,8 @@
             {
               "casa": "Pinnacle",
               "odds": {
-                "local": 2.64,
-                "visitante": 1.54
+                "local": 2.67,
+                "visitante": 1.53
               }
             },
             {
@@ -2118,8 +2118,8 @@
             {
               "casa": "Pinnacle",
               "odds": {
-                "handicap_local": 1.97,
-                "handicap_visitante": 1.93
+                "handicap_local": 1.99,
+                "handicap_visitante": 1.91
               }
             },
             {
@@ -2188,8 +2188,8 @@
             {
               "casa": "Pinnacle",
               "odds": {
-                "over": 1.93,
-                "under": 1.95
+                "over": 1.94,
+                "under": 1.94
               }
             },
             {
