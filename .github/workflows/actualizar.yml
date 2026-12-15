@@ -12,8 +12,11 @@ on:
         required: false
         default: '24'
   schedule:
-    # 09:00 UTC = 10:00 en Madrid en invierno, 11:00 en verano
+    # 09:00 UTC = 10:00 en Madrid en invierno. 12:00 y 17:00 son redes de seguridad:
+    # si la primera ya publicó la jornada de hoy, las siguientes no gastan API.
     - cron: '0 9 * * *'
+    - cron: '0 12 * * *'
+    - cron: '0 17 * * *'
 
 permissions:
   contents: write
@@ -26,8 +29,10 @@ jobs:
       FECHA: ${{ inputs.fecha }}
       LIMITE: ${{ inputs.limite }}
       ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
-      DIEZ_MIN_EVENTOS: '10'
-      DIEZ_MIN_CASAS: '6'
+      # En días sin ligas grandes puede haber solo 1-2 eventos. No bloqueamos la
+      # publicación por ello; la web avisa de que salen menos de 10 picks.
+      DIEZ_MIN_EVENTOS: '1'
+      DIEZ_MIN_CASAS: '2'
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -35,14 +40,32 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: '22'
+      - name: Comprobar si la jornada de hoy ya está publicada
+        id: check
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          HOY=$(TZ=Europe/Madrid date +%F)
+          ACTUAL=$(node -e "try{console.log(require('./data/apuestas-actual.json').meta.fecha)}catch(e){console.log('')}")
+          if [ "$ACTUAL" = "$HOY" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "La jornada de hoy ($HOY) ya está publicada; no se gasta API."
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
       - name: Generar datos
+        if: steps.check.outputs.skip != 'true'
         run: |
           args=(--limite-eventos="${LIMITE:-24}")
           if [ -n "$FECHA" ]; then args+=(--fecha="$FECHA"); fi
           node scripts/generar-datos.js "${args[@]}"
       - name: Validar
+        if: steps.check.outputs.skip != 'true'
         run: node scripts/validar.js
       - name: Commit y push
+        if: steps.check.outputs.skip != 'true'
         run: |
           git config user.name "DIEZ bot"
           git config user.email "bot@users.noreply.github.com"

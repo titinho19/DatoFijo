@@ -151,9 +151,9 @@ node scripts/generar-datos.js --limite-eventos=24
 node scripts/generar-datos.js --dry
 ```
 
-Ligas configuradas en `scripts/generar-datos.js`: Premier League, LaLiga, Serie A, Süper Lig, Super League de Grecia, Ligue 2, LaLiga 2, Eerste Divisie y NBA. The Odds API no cubre la Eerste Divisie; en modo API esos dos partidos se omiten. Puedes añadir más ligas en el array `LIGAS`.
+Ligas configuradas en `scripts/generar-datos.js`: Premier League, LaLiga, Serie A, Süper Lig, Super League de Grecia, Ligue 2, LaLiga 2, Eerste Divisie, League One, League Two, A-League, EFL Cup, Coppa Italia, Copa del Rey y NBA. En las copas (EFL Cup, Coppa Italia y Copa del Rey) no hay clasificación de liga: el modelo se marca como `manual` y la probabilidad sale del consenso de casas. The Odds API no cubre la Eerste Divisie; en modo API esos partidos se omiten. Puedes añadir más ligas en el array `LIGAS`.
 
-**Control de calidad:** si la fuente devuelve menos de 10 eventos o menos de 6 casas, el generador **no sobrescribe** el JSON bueno. En el workflow se puede ajustar con `DIEZ_MIN_EVENTOS` y `DIEZ_MIN_CASAS`.
+**Control de calidad:** si la fuente devuelve menos de 1 evento o menos de 2 casas, el generador **no sobrescribe** el JSON bueno. En el workflow se puede ajustar con `DIEZ_MIN_EVENTOS` y `DIEZ_MIN_CASAS`. En días flojos (copas, parones de liga) puede haber menos de 10 eventos: la web publica solo los picks que cumplen los filtros, sin relleno.
 
 > BetExplorer puede geobloquear o cambiar. El modo API es el recomendado para GitHub; el modo BetExplorer está pensado para ejecutarlo en España/local.
 
@@ -161,7 +161,7 @@ Ligas configuradas en `scripts/generar-datos.js`: Premier League, LaLiga, Serie 
 
 La cuenta gratuita incluye **500 créditos al mes** y todas las cuotas de resultado/totales/hándicaps. El workflow usa el secreto `ODDS_API_KEY`; la clave **no está en el repositorio**.
 
-- Coste orientativo del generador: **~15 créditos/día** (9 ligas; 5 con totales y NBA con hándicaps). Con 500 créditos da para casi un mes.
+- Coste orientativo del generador: **~15-25 créditos/día** según cuántas ligas tengan partidos (cada liga con partidos gasta 1 crédito por mercado y región). Con 500 créditos da para varias semanas.
 - Si se acaban los créditos, el workflow falla y **no publica** datos malos.
 - Para probar en local: `$env:ODDS_API_KEY="..."` antes de ejecutar el generador.
 - Alta y panel: <https://the-odds-api.com/>.
@@ -223,7 +223,7 @@ También funciona como web estática:
 Hay dos workflows en `.github/workflows/`:
 
 - **Validar datos**: en cada `push`/PR ejecuta los tests del motor y `scripts/validar.js`. No necesita red.
-- **Actualizar jornada**: se ejecuta **cada día a las 09:00 UTC** (10:00 en Madrid en invierno, 11:00 en verano) y también a mano con `workflow_dispatch`.
+- **Actualizar jornada**: se ejecuta **cada día a las 09:00 UTC** (10:00 en Madrid en invierno, 11:00 en verano), con redes de seguridad a las 12:00 y 17:00 UTC que no gastan API si la jornada de hoy ya está publicada. También a mano con `workflow_dispatch`.
   - Usa el secreto **`ODDS_API_KEY`**.
   - Genera la jornada, valida y hace commit de `data/apuestas-actual.json` y del archivo del día.
   - El commit dispara el despliegue de Vercel.

@@ -60,6 +60,33 @@ const LIGAS = [
     be: 'https://www.betexplorer.com/football/netherlands/eerste-divisie/'
   },
   {
+    deporte: 'futbol', espn: 'eng.3', nombre: 'League One', pais: 'Inglaterra',
+    be: 'https://www.betexplorer.com/football/england/league-one/',
+    odds: 'soccer_england_league1', totales: true
+  },
+  {
+    deporte: 'futbol', espn: 'eng.4', nombre: 'League Two', pais: 'Inglaterra',
+    be: 'https://www.betexplorer.com/football/england/league-two/',
+    odds: 'soccer_england_league2', totales: true
+  },
+  {
+    deporte: 'futbol', espn: 'aus.1', nombre: 'A-League', pais: 'Australia',
+    be: 'https://www.betexplorer.com/football/australia/a-league/',
+    odds: 'soccer_australia_aleague', totales: true
+  },
+  {
+    deporte: 'futbol', espn: 'eng.league_cup', nombre: 'EFL Cup', pais: 'Inglaterra',
+    be: '', odds: 'soccer_england_efl_cup', sinTabla: true
+  },
+  {
+    deporte: 'futbol', espn: 'ita.coppa_italia', nombre: 'Coppa Italia', pais: 'Italia',
+    be: '', odds: 'soccer_italy_coppa_italia', sinTabla: true
+  },
+  {
+    deporte: 'futbol', espn: 'esp.copa_del_rey', nombre: 'Copa del Rey', pais: 'España',
+    be: '', odds: 'soccer_spain_copa_del_rey', sinTabla: true
+  },
+  {
     deporte: 'baloncesto', espn: 'nba', nombre: 'NBA', pais: 'EE. UU.',
     be: 'https://www.betexplorer.com/basketball/usa/nba/',
     odds: 'basketball_nba', totales: true, region: 'eu'
@@ -447,6 +474,7 @@ function construirFutbol(liga, espn, be, odds, tabla) {
 
   const th = buscarEquipo(tabla.equipos, local);
   const ta = buscarEquipo(tabla.equipos, visitante);
+  const sinDatos = !th || !ta;
   const media = tabla.media || 1.35;
   let lh = media, la = media;
   if (th && ta && th.pj > 0 && ta.pj > 0) {
@@ -473,14 +501,16 @@ function construirFutbol(liga, espn, be, odds, tabla) {
     visitante,
     inicio: espn.inicio,
     estado: 'abierto',
-    modelo: {
-      tipo: 'poisson',
-      lambda_local: Number(lh.toFixed(3)),
-      lambda_visitante: Number(la.toFixed(3)),
-      rho: -0.08,
-      liga_media: Number(media.toFixed(3)),
-      muestra: th && ta ? `${th.pj} y ${ta.pj} partidos` : 'media de la liga'
-    },
+    modelo: sinDatos
+      ? { tipo: 'manual', muestra: liga.sinTabla ? 'Copa sin clasificación: solo consenso de casas' : 'Sin clasificación completa: solo consenso de casas' }
+      : {
+          tipo: 'poisson',
+          lambda_local: Number(lh.toFixed(3)),
+          lambda_visitante: Number(la.toFixed(3)),
+          rho: -0.08,
+          liga_media: Number(media.toFixed(3)),
+          muestra: `${th.pj} y ${ta.pj} partidos`
+        },
     stats: [],
     mercados: [],
     analisis: { tesis: [], riesgos: [] }
@@ -562,17 +592,30 @@ function construirFutbol(liga, espn, be, odds, tabla) {
   const best1 = mercado1x2 ? Engine.mejorCuota(mercado1x2, '1') : { cuota: 0, casa: '' };
   const bestX = mercado1x2 ? Engine.mejorCuota(mercado1x2, 'X') : { cuota: 0, casa: '' };
   const best2 = mercado1x2 ? Engine.mejorCuota(mercado1x2, '2') : { cuota: 0, casa: '' };
-  evento.analisis.tesis = [
-    `El modelo Poisson estima ${lh.toFixed(2)} goles para ${local} y ${la.toFixed(2)} para ${visitante}.`,
-    `En la clasificación, ${local} promedia ${th ? (th.pts / th.pj).toFixed(2) : '—'} puntos por partido y ${visitante} ${ta ? (ta.pts / ta.pj).toFixed(2) : '—'}.`,
-    `El mercado compara ${cuotas1.length} casas: ${pct(probs['1'])} para ${local}, ${pct(probs.X)} para el empate y ${pct(probs['2'])} para ${visitante}.`,
-    `Mejores cuotas del 1X2: ${best1.cuota.toFixed(2)} (${best1.casa}), ${bestX.cuota.toFixed(2)} (${bestX.casa}) y ${best2.cuota.toFixed(2)} (${best2.casa}).`
-  ].slice(0, 4);
-  evento.analisis.riesgos = [
-    'El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.',
-    'Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.',
-    'En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado.'
-  ];
+  if (sinDatos) {
+    evento.analisis.tesis = [
+      `${liga.nombre}: sin clasificación de liga para estos equipos, así que no inventamos un modelo. La probabilidad final sale del consenso de casas.`,
+      `El mercado compara ${cuotas1.length} casas en el 1X2.`,
+      `Mejores cuotas: ${best1.cuota.toFixed(2)} (${best1.casa}), ${bestX.cuota.toFixed(2)} (${bestX.casa}) y ${best2.cuota.toFixed(2)} (${best2.casa}).`
+    ];
+    evento.analisis.riesgos = [
+      'Sin estadísticas de liga, el pick se basa en el precio y en el consenso; el modelo no aporta.',
+      'En copas hay rotaciones y alineaciones sorpresa: revisa el once antes de apostar.',
+      'Las cuotas de copa se mueven rápido; si baja la cuota, el edge puede desaparecer.'
+    ];
+  } else {
+    evento.analisis.tesis = [
+      `El modelo Poisson estima ${lh.toFixed(2)} goles para ${local} y ${la.toFixed(2)} para ${visitante}.`,
+      `En la clasificación, ${local} promedia ${(th.pts / th.pj).toFixed(2)} puntos por partido y ${visitante} ${(ta.pts / ta.pj).toFixed(2)}.`,
+      `El mercado compara ${cuotas1.length} casas: ${pct(probs['1'])} para ${local}, ${pct(probs.X)} para el empate y ${pct(probs['2'])} para ${visitante}.`,
+      `Mejores cuotas del 1X2: ${best1.cuota.toFixed(2)} (${best1.casa}), ${bestX.cuota.toFixed(2)} (${bestX.casa}) y ${best2.cuota.toFixed(2)} (${best2.casa}).`
+    ].slice(0, 4);
+    evento.analisis.riesgos = [
+      'El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.',
+      'Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.',
+      'En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado.'
+    ];
+  }
 
   return Engine.recalcularEvento(evento);
 }
@@ -764,13 +807,15 @@ async function main() {
     }
 
     let tabla = null;
-    try {
-      if (!tablaCache.has(liga.espn)) {
-        tablaCache.set(liga.espn, await clasificacion(liga, fecha));
+    if (!liga.sinTabla) {
+      try {
+        if (!tablaCache.has(liga.espn)) {
+          tablaCache.set(liga.espn, await clasificacion(liga, fecha));
+        }
+        tabla = tablaCache.get(liga.espn);
+      } catch (e) {
+        console.warn(`  · sin clasificación: ${e.message}`);
       }
-      tabla = tablaCache.get(liga.espn);
-    } catch (e) {
-      console.warn(`  · sin clasificación: ${e.message}`);
     }
 
     for (const espn of espnEventos) {
@@ -849,8 +894,8 @@ async function main() {
 
   // Control de calidad: si la fuente devuelve una jornada pobre, no pisamos
   // el último JSON bueno. Esto evita que un geobloqueo deje la web sin picks.
-  const minEventos = Number(process.env.DIEZ_MIN_EVENTOS || 8);
-  const minCasas = Number(process.env.DIEZ_MIN_CASAS || 4);
+  const minEventos = Number(process.env.DIEZ_MIN_EVENTOS || 1);
+  const minCasas = Number(process.env.DIEZ_MIN_CASAS || 2);
   if (eventos.length < minEventos || casas.size < minCasas) {
     throw new Error(`Calidad insuficiente: ${eventos.length} eventos y ${casas.size} casas (mínimo ${minEventos} y ${minCasas}). No se sobrescribe el JSON anterior.`);
   }
