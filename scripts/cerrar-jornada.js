@@ -211,6 +211,7 @@ async function main() {
   const stakeU = picks.reduce((a, p) => a + (Number(p.stakeU) || 0), 0);
   let retornoU = 0;
   let acertadas = 0;
+  const detalle = [];
   for (const p of picks) {
     const r = resultados.get(String(p.eventoId));
     const gana = resultadoPick(p, r);
@@ -218,12 +219,32 @@ async function main() {
       console.log(`Cierre ${fecha}: mercado no soportado (${p.mercadoId}); no se añade al historial.`);
       return;
     }
+    const stakePick = Number(p.stakeU) || 0;
+    const cuota = Number(p.cuota) || 0;
+    let retornoPick = 0;
     if (gana === true) {
       acertadas++;
-      retornoU += (Number(p.stakeU) || 0) * (Number(p.cuota) || 0);
+      retornoPick = stakePick * cuota;
+      retornoU += retornoPick;
     } else if (gana === null) {
-      retornoU += Number(p.stakeU) || 0;
+      retornoPick = stakePick;
+      retornoU += retornoPick;
     }
+    detalle.push({
+      eventoId: String(p.eventoId),
+      local: p.local,
+      visitante: p.visitante,
+      competicion: p.competicion,
+      inicio: p.inicio,
+      mercado: p.mercado,
+      seleccion: p.seleccion,
+      cuota: redondear(cuota, 2),
+      casa: p.casa,
+      stake_u: redondear(stakePick, 2),
+      resultado: gana === true ? 'acierto' : gana === null ? 'nulo' : 'fallo',
+      retorno_u: redondear(retornoPick, 2),
+      marcador: `${r.scoreLocal}-${r.scoreVisitante}`
+    });
   }
 
   const stake = redondear(stakeU, 2);
@@ -235,7 +256,8 @@ async function main() {
     acertadas,
     stake_u: stake,
     retorno_u: retorno,
-    beneficio_u: redondear(retorno - stake, 2)
+    beneficio_u: redondear(retorno - stake, 2),
+    detalle
   };
 
   const rutaHistorial = path.join(RAIZ, 'data', 'historial.json');
@@ -256,7 +278,8 @@ async function main() {
 
   const anterior = historial.dias.find(d => d && d.fecha === fecha);
   const campos = ['perfil', 'picks', 'acertadas', 'stake_u', 'retorno_u', 'beneficio_u'];
-  const igual = anterior && campos.every(k => anterior[k] === dia[k]);
+  const detalleIgual = JSON.stringify(anterior?.detalle || []) === JSON.stringify(dia.detalle);
+  const igual = anterior && campos.every(k => anterior[k] === dia[k]) && detalleIgual;
   if (igual) {
     console.log(`Cierre ${fecha}: ya estaba en el historial (${dia.acertadas}/${dia.picks} aciertos, ${dia.beneficio_u >= 0 ? '+' : ''}${dia.beneficio_u} u). Sin cambios.`);
     return;

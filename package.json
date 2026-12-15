@@ -6,6 +6,7 @@
   "scripts": {
     "start": "node servidor.js",
     "datos": "node scripts/generar-datos.js",
+    "cerrar": "node scripts/cerrar-jornada.js",
     "validar": "node scripts/validar.js",
     "test": "node --test pruebas/engine.test.js"
   },

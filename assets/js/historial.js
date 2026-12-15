@@ -85,6 +85,53 @@
       </tr>`;
     }).join('');
 
+    const detalles = [...dias].sort((a, b) => String(b.fecha).localeCompare(String(a.fecha))).map((d, idx) => {
+      const det = Array.isArray(d.detalle) ? d.detalle.filter(p => p && p.local && p.visitante) : [];
+      const aciertos = det.filter(p => p.resultado === 'acierto').length;
+      const fallos = det.filter(p => p.resultado === 'fallo').length;
+      const nulos = det.filter(p => p.resultado === 'nulo').length;
+      const b = (Number(d.retorno_u) || 0) - (Number(d.stake_u) || 0);
+      const chips = [
+        aciertos ? `<span class="historial-chip ok">${aciertos} aciertos</span>` : '',
+        fallos ? `<span class="historial-chip no">${fallos} fallos</span>` : '',
+        nulos ? `<span class="historial-chip nulo">${nulos} nulas</span>` : ''
+      ].join('');
+
+      if (!det.length) {
+        return `<details class="historial-dia"${idx === 0 ? ' open' : ''}>
+          <summary><div><b>${esc(fechaLarga(d.fecha))}</b><small>Sin detalle pick a pick guardado para este día.</small></div></summary>
+        </details>`;
+      }
+
+      const filasDet = det.map(p => {
+        const clase = p.resultado === 'acierto' ? 'ok' : p.resultado === 'nulo' ? 'nulo' : 'no';
+        const etiqueta = p.resultado === 'acierto' ? 'Acertada' : p.resultado === 'nulo' ? 'Nula' : 'Fallada';
+        const cuota = Number(p.cuota) || 0;
+        const stake = Number(p.stake_u) || 0;
+        const retorno = Number(p.retorno_u) || 0;
+        return `<article class="historial-pick">
+          <span class="historial-pick-estado ${clase}">${etiqueta}</span>
+          <div class="historial-pick-info">
+            <b>${esc(p.local)} – ${esc(p.visitante)}${p.marcador ? ` <span class="historial-pick-marcador">${esc(p.marcador)}</span>` : ''}</b>
+            <small>${esc(p.competicion || '')} · ${esc(p.mercado || '')} · ${esc(p.seleccion || '')}</small>
+          </div>
+          <div class="historial-pick-datos">
+            <span>${num(cuota)}<small>${esc(p.casa || '')}</small></span>
+            <span>${num(stake)} u<small>stake</small></span>
+            <span class="${retorno > 0 ? 'pos' : 'cero'}">${retorno > 0 ? '+' : ''}${num(retorno)} u<small>retorno</small></span>
+          </div>
+        </article>`;
+      }).join('');
+
+      return `<details class="historial-dia"${idx === 0 ? ' open' : ''}>
+        <summary>
+          <div><b>${esc(fechaLarga(d.fecha))}</b><small>${det.length} picks · ${esc(d.perfil || '—')} · ${b >= 0 ? '+' : ''}${num(b, 2)} u</small></div>
+          <div class="historial-chips">${chips}</div>
+        </summary>
+        <div class="historial-lista">${filasDet}</div>
+      </details>`;
+    }).join('');
+
     $('historial-contenido').innerHTML = `
       <div class="historial-resumen">
         <div class="historial-metrica"><span>Días cerrados</span><b>${dias.length}</b><small>${num(mediaPicks, 1)} picks/día de media</small></div>
@@ -100,7 +147,12 @@
           <tbody>${filas}</tbody>
         </table>
       </div>
-      <p style="font-size:11px;color:var(--tenue-2);margin-top:12px">Mejor día: ${mejor >= 0 ? '+' : ''}${num(mejor, 2)} u · Peor día: ${peor >= 0 ? '+' : ''}${num(peor, 2)} u. Beneficio calculado con el stake en unidades, no con euros de una banca concreta.</p>`;
+      <p style="font-size:11px;color:var(--tenue-2);margin-top:12px">Mejor día: ${mejor >= 0 ? '+' : ''}${num(mejor, 2)} u · Peor día: ${peor >= 0 ? '+' : ''}${num(peor, 2)} u. Beneficio calculado con el stake en unidades, no con euros de una banca concreta.</p>
+      <div class="historial-detalles">
+        <h2>Resultado pick a pick</h2>
+        <p class="historial-detalles-nota">Cada apuesta con su marcador final, cuota, stake y retorno. Las jornadas más recientes aparecen abiertas.</p>
+        ${detalles}
+      </div>`;
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', cargar);

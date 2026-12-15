@@ -131,6 +131,36 @@
 .historial-tabla td:first-child { font-family: var(--texto-f); color: var(--texto); }
 .historial-tabla .pos { color: var(--lima); }
 .historial-tabla .neg { color: var(--naranja); }
+.historial-detalles { margin-top: 30px; }
+.historial-detalles h2 { margin: 0 0 6px; font: 400 26px/1 var(--display); text-transform: uppercase; }
+.historial-detalles-nota { margin: 0 0 14px; font-size: 11.5px; color: var(--tenue-2); }
+.historial-dia { border: 1px solid var(--linea); background: var(--fondo-2); }
+.historial-dia + .historial-dia { margin-top: 8px; }
+.historial-dia > summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 13px 15px; cursor: pointer; list-style: none; }
+.historial-dia > summary::-webkit-details-marker { display: none; }
+.historial-dia > summary b { display: block; font: 600 14px/1.2 var(--texto-f); color: var(--texto); }
+.historial-dia > summary small { display: block; margin-top: 3px; font: 500 9.5px/1.3 var(--mono); color: var(--tenue-2); }
+.historial-dia[open] > summary { border-bottom: 1px solid var(--linea); }
+.historial-chips { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px; }
+.historial-chip { padding: 4px 6px; border: 1px solid var(--linea); font: 500 8px/1 var(--mono); text-transform: uppercase; letter-spacing: .05em; white-space: nowrap; }
+.historial-chip.ok { color: var(--lima); border-color: rgba(214, 255, 63, .32); background: rgba(214, 255, 63, .045); }
+.historial-chip.no { color: var(--naranja); border-color: rgba(255, 107, 61, .32); background: rgba(255, 107, 61, .05); }
+.historial-chip.nulo { color: var(--tenue); }
+.historial-lista { display: grid; }
+.historial-pick { display: grid; grid-template-columns: 76px minmax(0, 1fr) auto; align-items: center; gap: 10px; padding: 10px 15px; border-top: 1px solid var(--linea); }
+.historial-pick:first-child { border-top: 0; }
+.historial-pick-estado { padding: 4px 5px; border: 1px solid currentColor; text-align: center; font: 600 7.5px/1 var(--mono); text-transform: uppercase; letter-spacing: .05em; }
+.historial-pick-estado.ok { color: var(--lima); background: rgba(214, 255, 63, .05); }
+.historial-pick-estado.no { color: var(--naranja); background: rgba(255, 107, 61, .055); }
+.historial-pick-estado.nulo { color: var(--tenue-2); }
+.historial-pick-info b { display: block; font: 600 12px/1.35 var(--texto-f); color: var(--texto); }
+.historial-pick-info small { display: block; margin-top: 3px; font: 500 9px/1.4 var(--mono); color: var(--tenue-2); }
+.historial-pick-marcador { margin-left: 5px; font: 500 10px/1 var(--mono); color: var(--tenue); white-space: nowrap; }
+.historial-pick-datos { display: flex; gap: 14px; text-align: right; font: 500 10px/1.2 var(--mono); color: var(--tenue); }
+.historial-pick-datos > span { white-space: nowrap; }
+.historial-pick-datos small { display: block; margin-top: 2px; font: 500 7.5px/1.2 var(--mono); color: var(--tenue-2); text-transform: uppercase; letter-spacing: .04em; }
+.historial-pick-datos .pos { color: var(--lima); }
+.historial-pick-datos .cero { color: var(--tenue-2); }
 .historial-vacio { padding: 46px 22px; border: 1px dashed var(--linea-fuerte); text-align: center; background: rgba(214, 255, 63, .022); }
 .historial-vacio .numero { font: 400 92px/.8 var(--display); color: var(--lima); }
 .historial-vacio h2 { margin: 12px 0 8px; font: 400 34px/1 var(--display); text-transform: uppercase; }
@@ -203,6 +233,12 @@
 .importar-label { position: relative; overflow: hidden; }
 .importar-label input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
 
+@media (max-width: 700px) {
+  .historial-dia > summary { align-items: flex-start; flex-direction: column; gap: 8px; }
+  .historial-chips { justify-content: flex-start; }
+  .historial-pick { grid-template-columns: 70px minmax(0, 1fr); }
+  .historial-pick-datos { grid-column: 2; justify-content: flex-start; gap: 16px; text-align: left; }
+}
 @media (max-width: 900px) {
   .pagina-hero { grid-template-columns: 1fr; align-items: start; }
   .pagina-meta { justify-content: flex-start; }

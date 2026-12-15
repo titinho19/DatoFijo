@@ -119,6 +119,16 @@ if (fs.existsSync(historial)) {
         if (d[k] != null && (isNaN(Number(d[k])) || Number(d[k]) < 0)) errores.push(`Historial día ${i + 1}: ${k} inválido.`);
       }
       if (Number(d.acertadas) > Number(d.picks)) errores.push(`Historial día ${i + 1}: más aciertos que picks.`);
+      if (d.detalle != null) {
+        if (!Array.isArray(d.detalle)) errores.push(`Historial día ${i + 1}: "detalle" no es un array.`);
+        else d.detalle.forEach((p, j) => {
+          if (!p || typeof p !== 'object') { errores.push(`Historial día ${i + 1}, pick ${j + 1}: no es un objeto.`); return; }
+          if (!['acierto', 'fallo', 'nulo'].includes(p.resultado)) errores.push(`Historial día ${i + 1}, pick ${j + 1}: resultado inválido.`);
+          for (const k of ['cuota', 'stake_u', 'retorno_u']) {
+            if (p[k] != null && (isNaN(Number(p[k])) || Number(p[k]) < 0)) errores.push(`Historial día ${i + 1}, pick ${j + 1}: ${k} inválido.`);
+          }
+        });
+      }
     });
   } catch (e) {
     errores.push(`historial.json inválido: ${e.message}`);

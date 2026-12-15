@@ -120,6 +120,8 @@ Un mercado puede ser de fútbol, baloncesto, córners, tarjetas, jugador u otro.
 
 `1`, `X`, `2`, `over`, `under`, `btts_si`, `btts_no`, `dc_1x`, `dc_12`, `dc_x2`, `local`, `visitante`, `handicap_local`, `handicap_visitante`.
 
+`data/historial.json` guarda las jornadas cerradas. Cada día incluye el resumen (`picks`, `acertadas`, `stake_u`, `retorno_u`, `beneficio_u`) y un array `detalle` con cada apuesta: partido, competición, mercado, selección, cuota, casa, stake, marcador final, resultado (`acierto`, `fallo` o `nulo`) y retorno. La web pinta ese detalle debajo de la tabla; la jornada más reciente aparece desplegada.
+
 Para un mercado de córners o tarjetas, añade las opciones `over`/`under`, una `linea` (por ejemplo 9.5 o 4.5), la familia `corners`/`tarjetas` y la probabilidad del modelo **a mano** en `prob_modelo` (0-1). El motor aplica el multiplicador de riesgo de esa familia.
 
 ---
@@ -368,7 +370,7 @@ Apuestas/
 ├─ data/
 │  ├─ apuestas-actual.json     Datos que pinta la web
 │  ├─ apuestas-2026-12-14.json Archivo de la jornada
-│  └─ historial.json           Días cerrados con resultados reales
+│  └─ historial.json           Días cerrados con resumen y detalle pick a pick
 ├─ scripts/
 │  ├─ generar-datos.js         ESPN + The Odds API / BetExplorer → JSON
 │  ├─ cerrar-jornada.js        Resultados ESPN → data/historial.json
