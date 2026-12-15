@@ -3,8 +3,8 @@
     "version": 1,
     "titulo": "Las 10 del día",
     "fecha": "2026-12-15",
-    "actualizado": "2026-12-15T15:12:32.517Z",
-    "actualizado_texto": "15/12/26, 16:12",
+    "actualizado": "2026-12-15T15:26:20.647Z",
+    "actualizado_texto": "15/12/26, 16:26",
     "origen": "real",
     "fuentes": [
       "ESPN (calendario, clasificaciones y estadísticas)",
@@ -15,7 +15,7 @@
     "mercados": 21,
     "moneda": "EUR",
     "banca_sugerida": 1000,
-    "aviso": "Cuotas comparadas el 15/12/26, 16:12 (Europe/Madrid). Son cuotas de mercado y pueden cambiar. No hay ninguna apuesta garantizada. 18+."
+    "aviso": "Cuotas comparadas el 15/12/26, 16:26 (Europe/Madrid). Son cuotas de mercado y pueden cambiar. No hay ninguna apuesta garantizada. 18+."
   },
   "ajustes": {
     "perfil": "equilibrado",
@@ -146,7 +146,7 @@
               "odds": {
                 "1": 3.15,
                 "2": 2.26,
-                "X": 4.1
+                "X": 4
               }
             },
             {
@@ -261,7 +261,7 @@
           "El modelo Poisson estima 1.17 goles para Barnsley y 1.86 para Milton Keynes Dons.",
           "En la clasificación, Barnsley promedia 0.61 puntos por partido y Milton Keynes Dons 1.50.",
           "El mercado compara 9 casas: 22,9 % para Barnsley, 24,3 % para el empate y 52,8 % para Milton Keynes Dons.",
-          "Mejores cuotas del 1X2: 3.15 (Betfair), 4.10 (Betfair) y 2.26 (Betfair)."
+          "Mejores cuotas del 1X2: 3.15 (Betfair), 4.00 (Betfair) y 2.26 (Betfair)."
         ],
         "riesgos": [
           "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
@@ -565,7 +565,7 @@
             {
               "casa": "888sport",
               "odds": {
-                "1": 2.4,
+                "1": 2.3,
                 "2": 2.8,
                 "X": 3.25
               }
@@ -988,9 +988,9 @@
             {
               "casa": "Betfair",
               "odds": {
-                "1": 1.16,
-                "2": 20,
-                "X": 10.5
+                "1": 1.17,
+                "2": 18,
+                "X": 10
               }
             },
             {
@@ -1036,16 +1036,16 @@
             {
               "casa": "Winamax (DE)",
               "odds": {
-                "1": 1.12,
-                "2": 14.5,
-                "X": 10
+                "1": 1.13,
+                "2": 13,
+                "X": 9.5
               }
             },
             {
               "casa": "Winamax (FR)",
               "odds": {
-                "1": 1.11,
-                "2": 13.5,
+                "1": 1.12,
+                "2": 12,
                 "X": 9
               }
             }
@@ -1056,7 +1056,7 @@
         "tesis": [
           "EFL Cup: sin clasificación de liga para estos equipos, así que no inventamos un modelo. La probabilidad final sale del consenso de casas.",
           "El mercado compara 10 casas en el 1X2.",
-          "Mejores cuotas: 1.17 (1xBet), 10.50 (Betfair) y 20.00 (Betfair)."
+          "Mejores cuotas: 1.17 (1xBet), 10.00 (Betfair) y 18.00 (Betfair)."
         ],
         "riesgos": [
           "Sin estadísticas de liga, el pick se basa en el precio y en el consenso; el modelo no aporta.",
@@ -1122,9 +1122,9 @@
             {
               "casa": "Betfair",
               "odds": {
-                "1": 1.65,
+                "1": 1.64,
                 "2": 5.6,
-                "X": 4.5
+                "X": 4.6
               }
             },
             {
@@ -1198,7 +1198,7 @@
         "tesis": [
           "Coppa Italia: sin clasificación de liga para estos equipos, así que no inventamos un modelo. La probabilidad final sale del consenso de casas.",
           "El mercado compara 11 casas en el 1X2.",
-          "Mejores cuotas: 1.65 (Betfair), 4.50 (Betfair) y 5.60 (Betfair)."
+          "Mejores cuotas: 1.64 (Betfair), 4.60 (Betfair) y 5.60 (Betfair)."
         ],
         "riesgos": [
           "Sin estadísticas de liga, el pick se basa en el precio y en el consenso; el modelo no aporta.",
@@ -1273,8 +1273,8 @@
               "casa": "Betfair",
               "odds": {
                 "1": 3.3,
-                "2": 2.32,
-                "X": 3.65
+                "2": 2.3,
+                "X": 3.7
               }
             },
             {
@@ -1297,8 +1297,8 @@
               "casa": "Unibet (FR)",
               "odds": {
                 "1": 2.85,
-                "2": 2.1,
-                "X": 3.4
+                "2": 2.15,
+                "X": 3.3
               }
             },
             {
@@ -1348,7 +1348,7 @@
         "tesis": [
           "Copa del Rey: sin clasificación de liga para estos equipos, así que no inventamos un modelo. La probabilidad final sale del consenso de casas.",
           "El mercado compara 12 casas en el 1X2.",
-          "Mejores cuotas: 3.30 (Betfair), 3.65 (Betfair) y 2.32 (1xBet)."
+          "Mejores cuotas: 3.30 (Betfair), 3.70 (Betfair) y 2.32 (1xBet)."
         ],
         "riesgos": [
           "Sin estadísticas de liga, el pick se basa en el precio y en el consenso; el modelo no aporta.",
@@ -1422,9 +1422,9 @@
             {
               "casa": "Betfair",
               "odds": {
-                "1": 8,
+                "1": 8.2,
                 "2": 1.43,
-                "X": 5.3
+                "X": 5.4
               }
             },
             {
@@ -1454,17 +1454,17 @@
             {
               "casa": "Unibet (NL)",
               "odds": {
-                "1": 8,
-                "2": 1.36,
-                "X": 4.8
+                "1": 8.5,
+                "2": 1.35,
+                "X": 5
               }
             },
             {
               "casa": "Unibet (SE)",
               "odds": {
-                "1": 8,
-                "2": 1.36,
-                "X": 4.8
+                "1": 8.5,
+                "2": 1.35,
+                "X": 5
               }
             },
             {
@@ -1479,8 +1479,8 @@
               "casa": "Winamax (DE)",
               "odds": {
                 "1": 7,
-                "2": 1.35,
-                "X": 5.2
+                "2": 1.36,
+                "X": 5.1
               }
             },
             {
@@ -1488,7 +1488,7 @@
               "odds": {
                 "1": 6.75,
                 "2": 1.33,
-                "X": 4.9
+                "X": 4.8
               }
             }
           ]
@@ -1498,7 +1498,7 @@
         "tesis": [
           "Copa del Rey: sin clasificación de liga para estos equipos, así que no inventamos un modelo. La probabilidad final sale del consenso de casas.",
           "El mercado compara 12 casas en el 1X2.",
-          "Mejores cuotas: 8.00 (1xBet), 5.30 (Betfair) y 1.43 (Betfair)."
+          "Mejores cuotas: 8.50 (Unibet (NL)), 5.40 (Betfair) y 1.43 (Betfair)."
         ],
         "riesgos": [
           "Sin estadísticas de liga, el pick se basa en el precio y en el consenso; el modelo no aporta.",
@@ -1564,24 +1564,24 @@
             {
               "casa": "Betclic (FR)",
               "odds": {
-                "1": 7.75,
-                "2": 1.3,
-                "X": 5.5
+                "1": 8,
+                "2": 1.29,
+                "X": 5.6
               }
             },
             {
               "casa": "Betfair",
               "odds": {
                 "1": 9.4,
-                "2": 1.36,
-                "X": 6
+                "2": 1.35,
+                "X": 6.2
               }
             },
             {
               "casa": "Codere (IT)",
               "odds": {
-                "1": 8,
-                "2": 1.32,
+                "1": 8.2,
+                "2": 1.31,
                 "X": 5.4
               }
             },
@@ -1596,8 +1596,8 @@
             {
               "casa": "Unibet (FR)",
               "odds": {
-                "1": 7,
-                "2": 1.29,
+                "1": 7.1,
+                "2": 1.28,
                 "X": 5
               }
             },
@@ -1628,7 +1628,7 @@
             {
               "casa": "Winamax (DE)",
               "odds": {
-                "1": 7.75,
+                "1": 7.5,
                 "2": 1.28,
                 "X": 6
               }
@@ -1648,7 +1648,7 @@
         "tesis": [
           "Copa del Rey: sin clasificación de liga para estos equipos, así que no inventamos un modelo. La probabilidad final sale del consenso de casas.",
           "El mercado compara 12 casas en el 1X2.",
-          "Mejores cuotas: 9.40 (Betfair), 6.00 (Betfair) y 1.36 (Betfair)."
+          "Mejores cuotas: 9.40 (Betfair), 6.20 (Betfair) y 1.36 (Unibet (NL))."
         ],
         "riesgos": [
           "Sin estadísticas de liga, el pick se basa en el precio y en el consenso; el modelo no aporta.",
@@ -1714,9 +1714,9 @@
             {
               "casa": "Betfair",
               "odds": {
-                "1": 5.6,
-                "2": 1.63,
-                "X": 4.7
+                "1": 5.5,
+                "2": 1.64,
+                "X": 4.6
               }
             },
             {
@@ -1782,7 +1782,7 @@
         "tesis": [
           "Copa del Rey: sin clasificación de liga para estos equipos, así que no inventamos un modelo. La probabilidad final sale del consenso de casas.",
           "El mercado compara 10 casas en el 1X2.",
-          "Mejores cuotas: 5.60 (Betfair), 4.70 (Betfair) y 1.63 (Betfair)."
+          "Mejores cuotas: 5.50 (Betfair), 4.60 (Betfair) y 1.64 (Betfair)."
         ],
         "riesgos": [
           "Sin estadísticas de liga, el pick se basa en el precio y en el consenso; el modelo no aporta.",
@@ -1833,8 +1833,8 @@
               "casa": "1xBet",
               "odds": {
                 "1": 23,
-                "2": 1.12,
-                "X": 11.5
+                "2": 1.11,
+                "X": 11.8
               }
             },
             {
@@ -1850,14 +1850,14 @@
               "odds": {
                 "1": 23,
                 "2": 1.13,
-                "X": 12.5
+                "X": 13
               }
             },
             {
               "casa": "Codere (IT)",
               "odds": {
                 "1": 17,
-                "2": 1.09,
+                "2": 1.1,
                 "X": 10
               }
             },
@@ -1908,7 +1908,7 @@
         "tesis": [
           "Copa del Rey: sin clasificación de liga para estos equipos, así que no inventamos un modelo. La probabilidad final sale del consenso de casas.",
           "El mercado compara 9 casas en el 1X2.",
-          "Mejores cuotas: 23.00 (1xBet), 12.50 (Betfair) y 1.13 (Betfair)."
+          "Mejores cuotas: 23.00 (1xBet), 13.00 (Betfair) y 1.13 (Betfair)."
         ],
         "riesgos": [
           "Sin estadísticas de liga, el pick se basa en el precio y en el consenso; el modelo no aporta.",
@@ -2013,7 +2013,7 @@
             {
               "casa": "Betfair",
               "odds": {
-                "local": 2.84,
+                "local": 2.8,
                 "visitante": 1.54
               }
             },
@@ -2034,8 +2034,8 @@
             {
               "casa": "Pinnacle",
               "odds": {
-                "local": 2.67,
-                "visitante": 1.53
+                "local": 2.66,
+                "visitante": 1.54
               }
             },
             {
@@ -2119,7 +2119,7 @@
               "casa": "Pinnacle",
               "odds": {
                 "handicap_local": 1.99,
-                "handicap_visitante": 1.91
+                "handicap_visitante": 1.92
               }
             },
             {
@@ -2188,8 +2188,8 @@
             {
               "casa": "Pinnacle",
               "odds": {
-                "over": 1.94,
-                "under": 1.94
+                "over": 1.91,
+                "under": 1.98
               }
             },
             {
@@ -2340,8 +2340,8 @@
             {
               "casa": "Pinnacle",
               "odds": {
-                "local": 2.11,
-                "visitante": 1.82
+                "local": 2.14,
+                "visitante": 1.79
               }
             },
             {
@@ -2431,8 +2431,8 @@
             {
               "casa": "Pinnacle",
               "odds": {
-                "handicap_local": 2,
-                "handicap_visitante": 1.91
+                "handicap_local": 2.03,
+                "handicap_visitante": 1.88
               }
             },
             {
@@ -2492,6 +2492,13 @@
               }
             },
             {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "over": 1.88,
+                "under": 1.92
+              }
+            },
+            {
               "casa": "William Hill",
               "odds": {
                 "over": 1.95,
@@ -2504,7 +2511,7 @@
       "analisis": {
         "tesis": [
           "El modelo proyecta un margen de -0.8 para Portland Trail Blazers y un total de 234.1 puntos (ajustado a la línea del mercado).",
-          "Línea del mercado: total 233.5 y handicap +1.5. Se comparan 13 casas para el ganador y 3 para el total.",
+          "Línea del mercado: total 233.5 y handicap +1.5. Se comparan 13 casas para el ganador y 4 para el total.",
           "Registros: Portland Trail Blazers 42-40; Denver Nuggets 54-28.",
           "Probabilidad del modelo para Portland Trail Blazers: 47,7 %; para Denver Nuggets: 52,3 %."
         ],
