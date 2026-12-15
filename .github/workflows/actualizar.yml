@@ -40,6 +40,13 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: '22'
+      - name: Cerrar jornada de ayer
+        run: |
+          if [ -n "$FECHA" ]; then
+            node scripts/cerrar-jornada.js --fecha="$FECHA"
+          else
+            node scripts/cerrar-jornada.js
+          fi
       - name: Comprobar si la jornada de hoy ya está publicada
         id: check
         run: |
@@ -62,17 +69,15 @@ jobs:
           if [ -n "$FECHA" ]; then args+=(--fecha="$FECHA"); fi
           node scripts/generar-datos.js "${args[@]}"
       - name: Validar
-        if: steps.check.outputs.skip != 'true'
         run: node scripts/validar.js
       - name: Commit y push
-        if: steps.check.outputs.skip != 'true'
         run: |
           git config user.name "DIEZ bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/apuestas-actual.json data/apuestas-*.json
+          git add data/apuestas-actual.json data/apuestas-*.json data/historial.json
           if git diff --cached --quiet; then
             echo "Sin cambios en los datos."
             exit 0
           fi
-          git commit -m "datos: jornada ${FECHA:-$(date -u +%F)}"
+          git commit -m "datos: jornada y cierre ${FECHA:-$(date -u +%F)}"
           git push

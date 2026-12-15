@@ -952,8 +952,12 @@ async function main() {
   });
 }
 
-main().catch(e => {
-  console.error('\n✗ Error:', e.message);
-  if (opciones.debug) console.error(e);
-  process.exitCode = 1;
-});
+if (require.main === module) {
+  main().catch(e => {
+    console.error('\n✗ Error:', e.message);
+    if (opciones.debug) console.error(e);
+    process.exitCode = 1;
+  });
+}
+
+module.exports = { LIGAS };

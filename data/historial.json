@@ -1,5 +1,15 @@
 {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-15",
   "nota": "Historial real. Se llena cuando se cierra una jornada. No se generan resultados automáticamente.",
-  "dias": []
+  "dias": [
+    {
+      "fecha": "2026-12-14",
+      "perfil": "equilibrado",
+      "picks": 10,
+      "acertadas": 7,
+      "stake_u": 3.96,
+      "retorno_u": 6.68,
+      "beneficio_u": 2.72
+    }
+  ]
 }

@@ -19,7 +19,7 @@
     $('meta-picks').textContent = '0';
     $('meta-roi').textContent = '—';
     $('meta-roi').className = '';
-    if (nota) $('historial-contenido').innerHTML = `<div class="historial-vacio"><div class="numero">0</div><h2>Aún no hay días cerrados</h2><p>${esc(nota)}</p><p><a class="boton boton-fantasma" href="panel.html">Abrir el panel</a> <a class="boton boton-fantasma" href="metodologia.html">Leer el método</a></p></div>`;
+    if (nota) $('historial-contenido').innerHTML = `<div class="historial-vacio"><div class="numero">0</div><h2>Aún no hay días cerrados</h2><p>${esc(nota)}</p><p><a class="boton boton-fantasma" href="metodologia.html">Leer el método</a></p></div>`;
   }
 
   async function cargar() {

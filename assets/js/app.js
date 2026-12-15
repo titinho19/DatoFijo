@@ -302,10 +302,10 @@
     const meta = estado.datos.meta || {};
     const avisos = [];
     if (meta.origen && meta.origen !== 'real') {
-      avisos.push('<b>Datos de demostración.</b> No los uses como si fueran cuotas reales. Sustitúyelos desde el <a href="panel.html">panel</a>.');
+      avisos.push('<b>Datos de demostración.</b> No los uses como si fueran cuotas reales. Sustitúyelos con <code>node scripts/generar-datos.js</code>.');
     }
     if (meta.fecha && meta.fecha !== hoyMadrid()) {
-      avisos.push(`<b>Los datos son del ${esc(meta.fecha)}.</b> Hoy es ${esc(hoyMadrid())}. Actualiza la jornada antes de usarlos: <a href="panel.html">panel</a> o <code>node scripts/generar-datos.js</code>.`);
+      avisos.push(`<b>Los datos son del ${esc(meta.fecha)}.</b> Hoy es ${esc(hoyMadrid())}. Actualiza la jornada antes de usarlos: <code>node scripts/generar-datos.js</code>.`);
     }
     const el = $('aviso-demo');
     if (avisos.length) { el.innerHTML = avisos.join(' '); el.hidden = false; }
@@ -877,8 +877,7 @@
       <p>${esc(error.message)}</p>
       <p>${file
         ? 'Estás abriendo el archivo con doble clic. Los navegadores bloquean <code>fetch()</code> en <code>file://</code>. Arranca <code>servir.bat</code> o publica la web en Vercel.'
-        : 'Revisa que <code>data/apuestas-actual.json</code> exista. Puedes generarlo con <code>node scripts/generar-datos.js</code> o editarlo en el panel.'}</p>
-      <p><a class="boton boton-fantasma" href="panel.html">Abrir el panel</a></p>
+        : 'Revisa que <code>data/apuestas-actual.json</code> exista. Puedes generarlo con <code>node scripts/generar-datos.js</code>.'}</p>
     </div>`;
     $('cupon').innerHTML = '<div class="cupon-cabeza"><h2>Tu cupón</h2><span class="cupon-count">0</span></div><div class="cupon-vacio">Sin datos.<br>No hay nada que calcular.</div>';
   }

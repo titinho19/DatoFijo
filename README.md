@@ -28,8 +28,7 @@ Páginas:
 
 - `/` · Las 10 del día
 - `/metodologia.html` · Fórmulas, perfiles y límites
-- `/historial.html` · Resultados reales (empieza vacío)
-- `/panel.html` · Editor de datos
+- `/historial.html` · Resultados reales de jornadas cerradas
 
 ---
 
@@ -44,8 +43,8 @@ Páginas:
 - **Cupón**: singles o combinada, copiar, CSV y aviso de correlación si repites partido.
 - **Ficha de cada pick**: tesis, riesgos, probabilidades, desglose de confianza, tabla de cuotas por casa, estadísticas y stake.
 - **Banquillo**: los candidatos que pasan el filtro pero no entran en las 10.
-- **Panel de datos**: edita eventos, cuotas, modelos, estadísticas y perfiles; descarga `apuestas-actual.json`.
-- **Historial honesto**: `data/historial.json` empieza vacío. No hay récords inventados.
+- **Panel de datos (solo local)**: edita eventos, cuotas, modelos, estadísticas y perfiles; descarga `apuestas-actual.json`. No está enlazado ni publicado en la web.
+- **Historial honesto**: `data/historial.json` recoge las jornadas cerradas con resultados reales. El workflow cierra ayer automáticamente al consultar los marcadores finales en ESPN. No hay récords inventados.
 - **Responsive** y sin build, sin dependencias de npm.
 
 ---
@@ -166,16 +165,26 @@ La cuenta gratuita incluye **500 créditos al mes** y todas las cuotas de result
 - Para probar en local: `$env:ODDS_API_KEY="..."` antes de ejecutar el generador.
 - Alta y panel: <https://the-odds-api.com/>.
 
-### Opción B · Panel
+### Opción B · Panel (solo local)
 
-Abre `/panel.html`:
+Abre `/panel.html` en tu servidor local. En la web publicada (Vercel) está bloqueado y no aparece enlazado:
 
 - Edita eventos, cuotas, modelos, estadísticas y perfiles.
 - Añade mercados con los presets (`1x2`, `ou`, `btts`, `dc`, `corners`, `tarjetas`, `custom`).
 - Pulsa **Validar** y **Vista previa**.
 - Pulsa **Descargar JSON**, guarda el archivo como `data/apuestas-actual.json` y haz commit.
 
-El panel no escribe en el servidor. Guarda un borrador en tu navegador; si recargas, puedes recuperarlo o descartarlo.
+El panel no escribe en el servidor. Guarda un borrador en tu navegador; si recargas, puedes recuperarlo o descartarlo. No se sube a Vercel (`vercel.json` y `.vercelignore` lo excluyen).
+
+### Cerrar una jornada
+
+Cuando terminen los partidos, el workflow ejecuta `node scripts/cerrar-jornada.js` y añade el día a `data/historial.json`. En local:
+
+```powershell
+node scripts/cerrar-jornada.js --fecha=2026-12-14
+```
+
+El script recalcula los picks por defecto de esa jornada, consulta los resultados finales en ESPN y solo escribe si todos los eventos han terminado. Si se ejecuta dos veces, no duplica el día.
 
 ### Opción C · Editar el JSON a mano
 
@@ -214,7 +223,7 @@ También funciona como web estática:
 - La web estática no requiere claves.
 - El generador del workflow usa el secreto **`ODDS_API_KEY`** de GitHub. La clave no está en el repositorio.
 - Sin `ODDS_API_KEY`, el generador local usa endpoints públicos de ESPN y BetExplorer.
-- Si publicas el panel, cualquiera puede editarlo en su navegador; no escribe en tu servidor. No pongas datos privados en el JSON.
+- El panel es una herramienta local y no se publica en la web: no hay enlaces a él, Vercel redirige `/panel.html` y `.vercelignore` lo excluye del despliegue. No pongas datos privados en el JSON.
 
 ---
 
@@ -225,9 +234,10 @@ Hay dos workflows en `.github/workflows/`:
 - **Validar datos**: en cada `push`/PR ejecuta los tests del motor y `scripts/validar.js`. No necesita red.
 - **Actualizar jornada**: se ejecuta **cada día a las 09:00 UTC** (10:00 en Madrid en invierno, 11:00 en verano), con redes de seguridad a las 12:00 y 17:00 UTC que no gastan API si la jornada de hoy ya está publicada. También a mano con `workflow_dispatch`.
   - Usa el secreto **`ODDS_API_KEY`**.
-  - Genera la jornada, valida y hace commit de `data/apuestas-actual.json` y del archivo del día.
+  - Primero cierra la jornada de ayer: `scripts/cerrar-jornada.js` consulta los marcadores finales en ESPN y actualiza `data/historial.json` si todos los eventos han terminado.
+  - Genera la jornada, valida y hace commit de `data/apuestas-actual.json`, del archivo del día y de `data/historial.json`.
   - El commit dispara el despliegue de Vercel.
-  - Si la fuente devuelve menos de 10 eventos o menos de 6 casas, falla sin tocar el JSON bueno.
+  - Si la fuente devuelve menos de 1 evento o menos de 2 casas, falla sin tocar el JSON bueno.
 
 Para lanzarlo ya: **Actions → Actualizar jornada → Run workflow**. No hace falta BetExplorer en el runner: el workflow usa The Odds API.
 
@@ -344,7 +354,7 @@ Apuestas/
 ├─ index.html                  Las 10 del día
 ├─ metodologia.html            Fórmulas, perfiles y juego responsable
 ├─ historial.html              Resultados reales
-├─ panel.html                  Editor de datos
+├─ panel.html                  Editor de datos (solo local, no publicado)
 ├─ assets/
 │  ├─ css/app.css              Sistema visual
 │  ├─ css/pagina.css           Interiores, historial y panel
@@ -354,13 +364,14 @@ Apuestas/
 │     ├─ engine.js             Motor puro (navegador y Node)
 │     ├─ app.js                Interfaz de la jornada
 │     ├─ historial.js          Render del historial
-│     └─ panel.js              Editor de datos
+│     └─ panel.js              Editor de datos (solo local)
 ├─ data/
 │  ├─ apuestas-actual.json     Datos que pinta la web
 │  ├─ apuestas-2026-12-14.json Archivo de la jornada
-│  └─ historial.json           Días cerrados (empieza vacío)
+│  └─ historial.json           Días cerrados con resultados reales
 ├─ scripts/
 │  ├─ generar-datos.js         ESPN + The Odds API / BetExplorer → JSON
+│  ├─ cerrar-jornada.js        Resultados ESPN → data/historial.json
 │  ├─ odds-api.js              Adaptador de The Odds API
 │  └─ validar.js               Validador del JSON y del historial
 ├─ pruebas/engine.test.js      10 pruebas del motor

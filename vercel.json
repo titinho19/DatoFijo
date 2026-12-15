@@ -1,4 +1,9 @@
 {
+  "redirects": [
+    { "source": "/panel.html", "destination": "/", "permanent": false },
+    { "source": "/panel", "destination": "/", "permanent": false },
+    { "source": "/assets/js/panel.js", "destination": "/", "permanent": false }
+  ],
   "headers": [
     {
       "source": "/data/(.*)",
