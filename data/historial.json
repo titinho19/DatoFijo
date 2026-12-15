@@ -1,6 +1,6 @@
 {
   "actualizado": "2026-12-15",
-  "nota": "Historial real. Se llena cuando se cierra una jornada. No se generan resultados automáticamente.",
+  "nota": "Historial real de jornadas cerradas. Solo se añaden resultados finales.",
   "dias": [
     {
       "fecha": "2026-12-14",
