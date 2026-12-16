@@ -1,0 +1,968 @@
+{
+  "meta": {
+    "version": 1,
+    "titulo": "Las 10 del día",
+    "fecha": "2026-12-17",
+    "actualizado": "2026-12-16T23:21:56.911Z",
+    "actualizado_texto": "17/12/26, 0:21",
+    "origen": "real",
+    "fuentes": [
+      "ESPN (calendario, clasificaciones y estadísticas)",
+      "The Odds API (cuotas multi-casa)"
+    ],
+    "casas": 13,
+    "eventos": 6,
+    "mercados": 7,
+    "moneda": "EUR",
+    "banca_sugerida": 1000,
+    "aviso": "Cuotas comparadas el 17/12/26, 0:21 (Europe/Madrid). Son cuotas de mercado y pueden cambiar. No hay ninguna apuesta garantizada. 18+."
+  },
+  "ajustes": {
+    "perfil": "equilibrado",
+    "peso_modelo": 0.2,
+    "desvio_max": 0.05,
+    "min_casas": 3,
+    "fraccion_kelly": 0.25,
+    "max_unidades": 1.5,
+    "max_por_evento": 1,
+    "max_por_deporte": 10,
+    "perfiles": {
+      "conservador": {
+        "min_probabilidad": 0.53,
+        "min_edge": -0.015,
+        "max_cuota": 2.2,
+        "peso_modelo": 0.15,
+        "desvio_max": 0.04,
+        "stake_base": 0.4
+      },
+      "equilibrado": {
+        "min_probabilidad": 0.5,
+        "min_edge": 0,
+        "max_cuota": 3.5,
+        "peso_modelo": 0.2,
+        "desvio_max": 0.05
+      },
+      "valor": {
+        "min_probabilidad": 0.46,
+        "min_edge": 0.02,
+        "max_cuota": 4.5,
+        "peso_modelo": 0.3,
+        "desvio_max": 0.08
+      }
+    }
+  },
+  "eventos": [
+    {
+      "id": "401881214",
+      "deporte": "futbol",
+      "competicion": "League Two",
+      "pais": "Inglaterra",
+      "local": "Crewe Alexandra",
+      "visitante": "Salford City",
+      "inicio": "2026-12-17T20:00Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "poisson",
+        "lambda_local": 1.386,
+        "lambda_visitante": 1.461,
+        "rho": -0.08,
+        "liga_media": 1.356,
+        "muestra": "19 y 19 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos por partido",
+          "local": "1.42",
+          "visitante": "1.89",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Goles a favor / partido",
+          "local": "1.47",
+          "visitante": "1.58",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Goles en contra / partido",
+          "local": "1.53",
+          "visitante": "1.11",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Diferencia de goles",
+          "local": "-1",
+          "visitante": "9",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Posición",
+          "local": "11º",
+          "visitante": "2º",
+          "mejor": "visitante"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Crewe Alexandra",
+              "prob_modelo": 0.34862414644910805
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": 0.2689938279367063
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Salford City",
+              "prob_modelo": 0.38238202561418605
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 3.04,
+                "2": 2.09,
+                "X": 3.68
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "1": 3.1,
+                "2": 2.05,
+                "X": 3.6
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 3.35,
+                "2": 2.16,
+                "X": 3.9
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 3,
+                "2": 2.06,
+                "X": 3.55
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 3.02,
+                "2": 2.07,
+                "X": 3.68
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 3.14,
+                "2": 2.09,
+                "X": 3.92
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 3.2,
+                "2": 2.12,
+                "X": 3.45
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 3.2,
+                "2": 2.12,
+                "X": 3.45
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 3.1,
+                "2": 2.05,
+                "X": 3.6
+              }
+            }
+          ]
+        },
+        {
+          "id": "ou-2.5",
+          "familia": "goles",
+          "nombre": "Total de goles",
+          "linea": 2.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "over",
+              "seleccion": "Más de 2.5",
+              "prob_modelo": 0.5416737269798145
+            },
+            {
+              "codigo": "under",
+              "seleccion": "Menos de 2.5",
+              "prob_modelo": 0.4583262730201856
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "over": 1.67,
+                "under": 2.11
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 1.63,
+                "under": 2.1
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "over": 1.67,
+                "under": 2.11
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "over": 1.71,
+                "under": 2
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "over": 1.71,
+                "under": 2
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo Poisson estima 1.39 goles para Crewe Alexandra y 1.46 para Salford City.",
+          "En la clasificación, Crewe Alexandra promedia 1.42 puntos por partido y Salford City 1.89.",
+          "El mercado compara 9 casas: 34,9 % para Crewe Alexandra, 26,9 % para el empate y 38,2 % para Salford City.",
+          "Mejores cuotas del 1X2: 3.35 (Betfair), 3.92 (Pinnacle) y 2.16 (Betfair)."
+        ],
+        "riesgos": [
+          "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
+          "Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.",
+          "En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado."
+        ]
+      }
+    },
+    {
+      "id": "401932186",
+      "deporte": "futbol",
+      "competicion": "EFL Cup",
+      "pais": "Inglaterra",
+      "local": "Fleetwood Town",
+      "visitante": "Everton",
+      "inicio": "2026-12-17T20:00Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "manual",
+        "muestra": "Copa sin clasificación: solo consenso de casas"
+      },
+      "stats": [],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Fleetwood Town",
+              "prob_modelo": null
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": null
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Everton",
+              "prob_modelo": null
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 12.4,
+                "2": 1.3,
+                "X": 6.04
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "1": 10,
+                "2": 1.25,
+                "X": 5
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 13,
+                "2": 1.29,
+                "X": 6.2
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 12.25,
+                "2": 1.28,
+                "X": 5.95
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 11.74,
+                "2": 1.27,
+                "X": 5.99
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 10.5,
+                "2": 1.26,
+                "X": 5.6
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 10.5,
+                "2": 1.26,
+                "X": 5.6
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 10,
+                "2": 1.25,
+                "X": 5
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 9,
+                "2": 1.24,
+                "X": 5.8
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 9,
+                "2": 1.23,
+                "X": 5.5
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "EFL Cup: sin clasificación de liga para estos equipos, así que no inventamos un modelo. La probabilidad final sale del consenso de casas.",
+          "El mercado compara 10 casas en el 1X2.",
+          "Mejores cuotas: 13.00 (Betfair), 6.20 (Betfair) y 1.30 (1xBet)."
+        ],
+        "riesgos": [
+          "Sin estadísticas de liga, el pick se basa en el precio y en el consenso; el modelo no aporta.",
+          "En copas hay rotaciones y alineaciones sorpresa: revisa el once antes de apostar.",
+          "Las cuotas de copa se mueven rápido; si baja la cuota, el edge puede desaparecer."
+        ]
+      }
+    },
+    {
+      "id": "401938068",
+      "deporte": "futbol",
+      "competicion": "Copa del Rey",
+      "pais": "España",
+      "local": "Cádiz",
+      "visitante": "Sporting Gijón",
+      "inicio": "2026-12-17T18:00Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "manual",
+        "muestra": "Copa sin clasificación: solo consenso de casas"
+      },
+      "stats": [],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Cádiz",
+              "prob_modelo": null
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": null
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Sporting Gijón",
+              "prob_modelo": null
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 2.68,
+                "2": 2.58,
+                "X": 3.5
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "1": 2.5,
+                "2": 2.45,
+                "X": 3.1
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 2.8,
+                "2": 2.68,
+                "X": 3.4
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 2.7,
+                "2": 2.55,
+                "X": 3.25
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 2.74,
+                "2": 2.63,
+                "X": 3.25
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 2.65,
+                "2": 2.55,
+                "X": 3.35
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 2.65,
+                "2": 2.55,
+                "X": 3.35
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 2.5,
+                "2": 2.5,
+                "X": 3.2
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 2.55,
+                "2": 2.4,
+                "X": 3.3
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 2.4,
+                "2": 2.3,
+                "X": 3.15
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "Copa del Rey: sin clasificación de liga para estos equipos, así que no inventamos un modelo. La probabilidad final sale del consenso de casas.",
+          "El mercado compara 10 casas en el 1X2.",
+          "Mejores cuotas: 2.80 (Betfair), 3.50 (1xBet) y 2.68 (Betfair)."
+        ],
+        "riesgos": [
+          "Sin estadísticas de liga, el pick se basa en el precio y en el consenso; el modelo no aporta.",
+          "En copas hay rotaciones y alineaciones sorpresa: revisa el once antes de apostar.",
+          "Las cuotas de copa se mueven rápido; si baja la cuota, el edge puede desaparecer."
+        ]
+      }
+    },
+    {
+      "id": "401938073",
+      "deporte": "futbol",
+      "competicion": "Copa del Rey",
+      "pais": "España",
+      "local": "FC Andorra",
+      "visitante": "Tenerife",
+      "inicio": "2026-12-17T18:00Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "manual",
+        "muestra": "Copa sin clasificación: solo consenso de casas"
+      },
+      "stats": [],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "FC Andorra",
+              "prob_modelo": null
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": null
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Tenerife",
+              "prob_modelo": null
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 2.08,
+                "2": 3.62,
+                "X": 3.5
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "1": 1.95,
+                "2": 3.4,
+                "X": 3.1
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "1": 1.97,
+                "2": 3.53,
+                "X": 3.22
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 2.14,
+                "2": 3.8,
+                "X": 3.4
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 2.05,
+                "2": 3.65,
+                "X": 3.25
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 2.1,
+                "2": 3.65,
+                "X": 3.28
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "1": 1.88,
+                "2": 3.6,
+                "X": 3.2
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 1.97,
+                "2": 3.8,
+                "X": 3.4
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 1.97,
+                "2": 3.8,
+                "X": 3.4
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 2,
+                "2": 3.4,
+                "X": 3.2
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 1.98,
+                "2": 3.45,
+                "X": 3.3
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 1.92,
+                "2": 3.25,
+                "X": 3.1
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "Copa del Rey: sin clasificación de liga para estos equipos, así que no inventamos un modelo. La probabilidad final sale del consenso de casas.",
+          "El mercado compara 12 casas en el 1X2.",
+          "Mejores cuotas: 2.14 (Betfair), 3.50 (1xBet) y 3.80 (Betfair)."
+        ],
+        "riesgos": [
+          "Sin estadísticas de liga, el pick se basa en el precio y en el consenso; el modelo no aporta.",
+          "En copas hay rotaciones y alineaciones sorpresa: revisa el once antes de apostar.",
+          "Las cuotas de copa se mueven rápido; si baja la cuota, el edge puede desaparecer."
+        ]
+      }
+    },
+    {
+      "id": "401938070",
+      "deporte": "futbol",
+      "competicion": "Copa del Rey",
+      "pais": "España",
+      "local": "Granada",
+      "visitante": "Athletic Club",
+      "inicio": "2026-12-17T20:00Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "manual",
+        "muestra": "Copa sin clasificación: solo consenso de casas"
+      },
+      "stats": [],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Granada",
+              "prob_modelo": null
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": null
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Athletic Club",
+              "prob_modelo": null
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 4.62,
+                "2": 1.75,
+                "X": 3.94
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "1": 4.33,
+                "2": 1.67,
+                "X": 3.5
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 5.2,
+                "2": 1.74,
+                "X": 3.9
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 4.8,
+                "2": 1.71,
+                "X": 3.6
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 4.78,
+                "2": 1.72,
+                "X": 3.79
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "1": 4.7,
+                "2": 1.59,
+                "X": 3.6
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 4.6,
+                "2": 1.67,
+                "X": 3.95
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 4.6,
+                "2": 1.67,
+                "X": 3.95
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 4.33,
+                "2": 1.7,
+                "X": 3.5
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 4.4,
+                "2": 1.66,
+                "X": 3.65
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "Copa del Rey: sin clasificación de liga para estos equipos, así que no inventamos un modelo. La probabilidad final sale del consenso de casas.",
+          "El mercado compara 10 casas en el 1X2.",
+          "Mejores cuotas: 5.20 (Betfair), 3.95 (Unibet (NL)) y 1.75 (1xBet)."
+        ],
+        "riesgos": [
+          "Sin estadísticas de liga, el pick se basa en el precio y en el consenso; el modelo no aporta.",
+          "En copas hay rotaciones y alineaciones sorpresa: revisa el once antes de apostar.",
+          "Las cuotas de copa se mueven rápido; si baja la cuota, el edge puede desaparecer."
+        ]
+      }
+    },
+    {
+      "id": "401938083",
+      "deporte": "futbol",
+      "competicion": "Copa del Rey",
+      "pais": "España",
+      "local": "Real Ávila",
+      "visitante": "Real Madrid",
+      "inicio": "2026-12-17T20:00Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "manual",
+        "muestra": "Copa sin clasificación: solo consenso de casas"
+      },
+      "stats": [],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Real Ávila",
+              "prob_modelo": null
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": null
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Real Madrid",
+              "prob_modelo": null
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 46,
+                "2": 1.04,
+                "X": 20
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "1": 36,
+                "2": 1.04,
+                "X": 15
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "1": 28,
+                "2": 1.02,
+                "X": 11.5
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 55,
+                "2": 1.05,
+                "X": 25
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 35,
+                "2": 1.04,
+                "X": 13
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 40.54,
+                "2": 1.03,
+                "X": 24.29
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "1": 25,
+                "2": 1.02,
+                "X": 10
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 46,
+                "2": 1.03,
+                "X": 19
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 36,
+                "2": 1.04,
+                "X": 17
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 25,
+                "2": 1.03,
+                "X": 14
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 19,
+                "2": 1.02,
+                "X": 11
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "Copa del Rey: sin clasificación de liga para estos equipos, así que no inventamos un modelo. La probabilidad final sale del consenso de casas.",
+          "El mercado compara 11 casas en el 1X2.",
+          "Mejores cuotas: 55.00 (Betfair), 25.00 (Betfair) y 1.05 (Betfair)."
+        ],
+        "riesgos": [
+          "Sin estadísticas de liga, el pick se basa en el precio y en el consenso; el modelo no aporta.",
+          "En copas hay rotaciones y alineaciones sorpresa: revisa el once antes de apostar.",
+          "Las cuotas de copa se mueven rápido; si baja la cuota, el edge puede desaparecer."
+        ]
+      }
+    }
+  ]
+}
