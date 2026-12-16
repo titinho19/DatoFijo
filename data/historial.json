@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-16",
   "nota": "Historial real de jornadas cerradas. Solo se añaden resultados finales.",
   "dias": [
     {
@@ -160,6 +160,32 @@
           "resultado": "acierto",
           "retorno_u": 0.27,
           "marcador": "133-101"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-15",
+      "perfil": "equilibrado",
+      "picks": 1,
+      "acertadas": 1,
+      "stake_u": 0.31,
+      "retorno_u": 0.62,
+      "beneficio_u": 0.31,
+      "detalle": [
+        {
+          "eventoId": "401910115",
+          "local": "Cleveland Cavaliers",
+          "visitante": "San Antonio Spurs",
+          "competicion": "NBA",
+          "inicio": "2026-12-16T01:00Z",
+          "mercado": "Handicap",
+          "seleccion": "Cleveland Cavaliers +4.5",
+          "cuota": 1.99,
+          "casa": "Pinnacle",
+          "stake_u": 0.31,
+          "resultado": "acierto",
+          "retorno_u": 0.62,
+          "marcador": "113-117"
         }
       ]
     }
