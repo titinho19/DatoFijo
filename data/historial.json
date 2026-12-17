@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16",
+  "actualizado": "2026-12-17",
   "nota": "Historial real de jornadas cerradas. Solo se añaden resultados finales.",
   "dias": [
     {
@@ -186,6 +186,62 @@
           "resultado": "acierto",
           "retorno_u": 0.62,
           "marcador": "113-117"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-16",
+      "perfil": "equilibrado",
+      "picks": 3,
+      "acertadas": 3,
+      "stake_u": 0.89,
+      "retorno_u": 1.67,
+      "beneficio_u": 0.78,
+      "detalle": [
+        {
+          "eventoId": "401910124",
+          "local": "Chicago Bulls",
+          "visitante": "Utah Jazz",
+          "competicion": "NBA",
+          "inicio": "2026-12-17T01:00Z",
+          "mercado": "Ganador",
+          "seleccion": "Chicago Bulls",
+          "cuota": 1.82,
+          "casa": "Betfair",
+          "stake_u": 0.6,
+          "resultado": "acierto",
+          "retorno_u": 1.09,
+          "marcador": "131-96"
+        },
+        {
+          "eventoId": "401910128",
+          "local": "Houston Rockets",
+          "visitante": "Milwaukee Bucks",
+          "competicion": "NBA",
+          "inicio": "2026-12-17T01:30Z",
+          "mercado": "Handicap",
+          "seleccion": "Milwaukee Bucks +14.5",
+          "cuota": 1.98,
+          "casa": "1xBet",
+          "stake_u": 0.28,
+          "resultado": "acierto",
+          "retorno_u": 0.55,
+          "marcador": "122-111"
+        },
+        {
+          "eventoId": "401910126",
+          "local": "New Orleans Pelicans",
+          "visitante": "New York Knicks",
+          "competicion": "NBA",
+          "inicio": "2026-12-17T01:00Z",
+          "mercado": "Handicap",
+          "seleccion": "New Orleans Pelicans +6.5",
+          "cuota": 1.97,
+          "casa": "1xBet",
+          "stake_u": 0.01,
+          "resultado": "acierto",
+          "retorno_u": 0.02,
+          "marcador": "113-114"
         }
       ]
     }
