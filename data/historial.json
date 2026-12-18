@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "nota": "Historial real de jornadas cerradas. Solo se añaden resultados finales.",
   "dias": [
     {
@@ -242,6 +242,32 @@
           "resultado": "acierto",
           "retorno_u": 0.02,
           "marcador": "113-114"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-17",
+      "perfil": "equilibrado",
+      "picks": 1,
+      "acertadas": 1,
+      "stake_u": 0,
+      "retorno_u": 0,
+      "beneficio_u": 0,
+      "detalle": [
+        {
+          "eventoId": "401910132",
+          "local": "Denver Nuggets",
+          "visitante": "Atlanta Hawks",
+          "competicion": "NBA",
+          "inicio": "2026-12-18T02:00Z",
+          "mercado": "Handicap",
+          "seleccion": "Atlanta Hawks +5.5",
+          "cuota": 1.94,
+          "casa": "1xBet",
+          "stake_u": 0,
+          "resultado": "acierto",
+          "retorno_u": 0,
+          "marcador": "115-122"
         }
       ]
     }
