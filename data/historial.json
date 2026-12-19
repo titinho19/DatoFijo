@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-19",
   "nota": "Historial real de jornadas cerradas. Solo se añaden resultados finales.",
   "dias": [
     {
@@ -268,6 +268,137 @@
           "resultado": "acierto",
           "retorno_u": 0,
           "marcador": "115-122"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-18",
+      "perfil": "equilibrado",
+      "picks": 8,
+      "acertadas": 4,
+      "stake_u": 4.21,
+      "retorno_u": 5.55,
+      "beneficio_u": 1.34,
+      "detalle": [
+        {
+          "eventoId": "401910138",
+          "local": "Detroit Pistons",
+          "visitante": "Cleveland Cavaliers",
+          "competicion": "NBA",
+          "inicio": "2026-12-19T00:30Z",
+          "mercado": "Ganador",
+          "seleccion": "Detroit Pistons",
+          "cuota": 2.02,
+          "casa": "Betfair",
+          "stake_u": 1.06,
+          "resultado": "acierto",
+          "retorno_u": 2.14,
+          "marcador": "118-109"
+        },
+        {
+          "eventoId": "401910134",
+          "local": "Miami Heat",
+          "visitante": "LA Clippers",
+          "competicion": "NBA",
+          "inicio": "2026-12-19T01:00Z",
+          "mercado": "Handicap",
+          "seleccion": "LA Clippers +10.5",
+          "cuota": 2,
+          "casa": "Pinnacle",
+          "stake_u": 0.67,
+          "resultado": "fallo",
+          "retorno_u": 0,
+          "marcador": "117-106"
+        },
+        {
+          "eventoId": "401910139",
+          "local": "Toronto Raptors",
+          "visitante": "Golden State Warriors",
+          "competicion": "NBA",
+          "inicio": "2026-12-19T00:00Z",
+          "mercado": "Ganador",
+          "seleccion": "Toronto Raptors",
+          "cuota": 1.98,
+          "casa": "Betfair",
+          "stake_u": 0.54,
+          "resultado": "acierto",
+          "retorno_u": 1.07,
+          "marcador": "115-112"
+        },
+        {
+          "eventoId": "401910142",
+          "local": "Minnesota Timberwolves",
+          "visitante": "Los Angeles Lakers",
+          "competicion": "NBA",
+          "inicio": "2026-12-19T01:00Z",
+          "mercado": "Ganador",
+          "seleccion": "Minnesota Timberwolves",
+          "cuota": 1.81,
+          "casa": "Betfair",
+          "stake_u": 0.25,
+          "resultado": "fallo",
+          "retorno_u": 0,
+          "marcador": "116-131"
+        },
+        {
+          "eventoId": "401888363",
+          "local": "Amed SFK",
+          "visitante": "Goztepe",
+          "competicion": "Süper Lig",
+          "inicio": "2026-12-18T17:00Z",
+          "mercado": "Total de goles",
+          "seleccion": "Más de 2.5",
+          "cuota": 1.88,
+          "casa": "1xBet",
+          "stake_u": 0.69,
+          "resultado": "acierto",
+          "retorno_u": 1.3,
+          "marcador": "3-0"
+        },
+        {
+          "eventoId": "401892121",
+          "local": "Wellington Phoenix",
+          "visitante": "Auckland FC",
+          "competicion": "A-League",
+          "inicio": "2026-12-19T04:00Z",
+          "mercado": "Total de goles",
+          "seleccion": "Más de 2.5",
+          "cuota": 1.89,
+          "casa": "Pinnacle",
+          "stake_u": 0.55,
+          "resultado": "acierto",
+          "retorno_u": 1.04,
+          "marcador": "1-3"
+        },
+        {
+          "eventoId": "401910135",
+          "local": "Washington Wizards",
+          "visitante": "New York Knicks",
+          "competicion": "NBA",
+          "inicio": "2026-12-19T00:00Z",
+          "mercado": "Total de puntos",
+          "seleccion": "Más de 219.5",
+          "cuota": 1.96,
+          "casa": "1xBet",
+          "stake_u": 0.19,
+          "resultado": "fallo",
+          "retorno_u": 0,
+          "marcador": "108-105"
+        },
+        {
+          "eventoId": "401910144",
+          "local": "San Antonio Spurs",
+          "visitante": "Chicago Bulls",
+          "competicion": "NBA",
+          "inicio": "2026-12-19T01:00Z",
+          "mercado": "Total de puntos",
+          "seleccion": "Más de 225.5",
+          "cuota": 1.96,
+          "casa": "1xBet",
+          "stake_u": 0.26,
+          "resultado": "fallo",
+          "retorno_u": 0,
+          "marcador": "107-111"
         }
       ]
     }
