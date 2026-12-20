@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19",
+  "actualizado": "2026-12-20",
   "nota": "Historial real de jornadas cerradas. Solo se añaden resultados finales.",
   "dias": [
     {
@@ -399,6 +399,122 @@
           "resultado": "fallo",
           "retorno_u": 0,
           "marcador": "107-111"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-19",
+      "perfil": "equilibrado",
+      "picks": 7,
+      "acertadas": 7,
+      "stake_u": 4.21,
+      "retorno_u": 7.59,
+      "beneficio_u": 3.38,
+      "detalle": [
+        {
+          "eventoId": "401882757",
+          "local": "Valencia",
+          "visitante": "Espanyol",
+          "competicion": "LaLiga",
+          "inicio": "2026-12-19T15:15Z",
+          "mercado": "Total de goles",
+          "seleccion": "Menos de 2.5",
+          "cuota": 1.86,
+          "casa": "1xBet",
+          "stake_u": 1.42,
+          "resultado": "acierto",
+          "retorno_u": 2.64,
+          "marcador": "0-2"
+        },
+        {
+          "eventoId": "401882762",
+          "local": "Barcelona",
+          "visitante": "Real Sociedad",
+          "competicion": "LaLiga",
+          "inicio": "2026-12-19T20:00Z",
+          "mercado": "Resultado final",
+          "seleccion": "Barcelona",
+          "cuota": 1.19,
+          "casa": "1xBet",
+          "stake_u": 0.26,
+          "resultado": "acierto",
+          "retorno_u": 0.31,
+          "marcador": "3-0"
+        },
+        {
+          "eventoId": "401879199",
+          "local": "Manchester City",
+          "visitante": "Hull City",
+          "competicion": "Premier League",
+          "inicio": "2026-12-19T15:00Z",
+          "mercado": "Total de goles",
+          "seleccion": "Menos de 3.5",
+          "cuota": 1.95,
+          "casa": "1xBet",
+          "stake_u": 0.96,
+          "resultado": "acierto",
+          "retorno_u": 1.87,
+          "marcador": "2-1"
+        },
+        {
+          "eventoId": "401879200",
+          "local": "Liverpool",
+          "visitante": "Tottenham Hotspur",
+          "competicion": "Premier League",
+          "inicio": "2026-12-19T17:30Z",
+          "mercado": "Total de goles",
+          "seleccion": "Menos de 3.5",
+          "cuota": 1.69,
+          "casa": "1xBet",
+          "stake_u": 1.15,
+          "resultado": "acierto",
+          "retorno_u": 1.94,
+          "marcador": "2-1"
+        },
+        {
+          "eventoId": "401880056",
+          "local": "Leyton Orient",
+          "visitante": "Notts County",
+          "competicion": "League One",
+          "inicio": "2026-12-19T15:00Z",
+          "mercado": "Total de goles",
+          "seleccion": "Menos de 2.5",
+          "cuota": 1.97,
+          "casa": "Pinnacle",
+          "stake_u": 0.33,
+          "resultado": "acierto",
+          "retorno_u": 0.65,
+          "marcador": "0-1"
+        },
+        {
+          "eventoId": "401874813",
+          "local": "AS Roma",
+          "visitante": "Juventus",
+          "competicion": "Serie A",
+          "inicio": "2026-12-19T19:45Z",
+          "mercado": "Total de goles",
+          "seleccion": "Más de 2.5",
+          "cuota": 1.75,
+          "casa": "1xBet",
+          "stake_u": 0.03,
+          "resultado": "acierto",
+          "retorno_u": 0.05,
+          "marcador": "0-3"
+        },
+        {
+          "eventoId": "401880058",
+          "local": "Bromley",
+          "visitante": "Bradford City",
+          "competicion": "League One",
+          "inicio": "2026-12-19T15:00Z",
+          "mercado": "Total de goles",
+          "seleccion": "Menos de 2.5",
+          "cuota": 1.98,
+          "casa": "Pinnacle",
+          "stake_u": 0.06,
+          "resultado": "acierto",
+          "retorno_u": 0.12,
+          "marcador": "0-1"
         }
       ]
     }
