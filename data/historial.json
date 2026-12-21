@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20",
+  "actualizado": "2026-12-21",
   "nota": "Historial real de jornadas cerradas. Solo se añaden resultados finales.",
   "dias": [
     {
@@ -515,6 +515,137 @@
           "resultado": "acierto",
           "retorno_u": 0.12,
           "marcador": "0-1"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-20",
+      "perfil": "equilibrado",
+      "picks": 8,
+      "acertadas": 4,
+      "stake_u": 3.83,
+      "retorno_u": 3.86,
+      "beneficio_u": 0.03,
+      "detalle": [
+        {
+          "eventoId": "401874777",
+          "local": "Atalanta",
+          "visitante": "Napoli",
+          "competicion": "Serie A",
+          "inicio": "2026-12-20T19:45Z",
+          "mercado": "Total de goles",
+          "seleccion": "Menos de 3.5",
+          "cuota": 1.76,
+          "casa": "1xBet",
+          "stake_u": 1.07,
+          "resultado": "fallo",
+          "retorno_u": 0,
+          "marcador": "2-2"
+        },
+        {
+          "eventoId": "401888362",
+          "local": "Genclerbirligi",
+          "visitante": "Çorum FK",
+          "competicion": "Süper Lig",
+          "inicio": "2026-12-20T10:30Z",
+          "mercado": "Total de goles",
+          "seleccion": "Más de 2.5",
+          "cuota": 1.91,
+          "casa": "1xBet",
+          "stake_u": 0.65,
+          "resultado": "acierto",
+          "retorno_u": 1.24,
+          "marcador": "2-1"
+        },
+        {
+          "eventoId": "401882763",
+          "local": "Deportivo",
+          "visitante": "Real Madrid",
+          "competicion": "LaLiga",
+          "inicio": "2026-12-20T20:00Z",
+          "mercado": "Total de goles",
+          "seleccion": "Menos de 3.5",
+          "cuota": 2.02,
+          "casa": "1xBet",
+          "stake_u": 0.75,
+          "resultado": "acierto",
+          "retorno_u": 1.52,
+          "marcador": "0-3"
+        },
+        {
+          "eventoId": "401879204",
+          "local": "Arsenal",
+          "visitante": "Manchester United",
+          "competicion": "Premier League",
+          "inicio": "2026-12-20T16:30Z",
+          "mercado": "Total de goles",
+          "seleccion": "Menos de 3.5",
+          "cuota": 1.77,
+          "casa": "1xBet",
+          "stake_u": 0.33,
+          "resultado": "fallo",
+          "retorno_u": 0,
+          "marcador": "3-2"
+        },
+        {
+          "eventoId": "401888215",
+          "local": "Besiktas",
+          "visitante": "Caykur Rizespor",
+          "competicion": "Süper Lig",
+          "inicio": "2026-12-20T16:00Z",
+          "mercado": "Total de goles",
+          "seleccion": "Menos de 3.5",
+          "cuota": 1.94,
+          "casa": "Pinnacle",
+          "stake_u": 0.5,
+          "resultado": "acierto",
+          "retorno_u": 0.97,
+          "marcador": "3-0"
+        },
+        {
+          "eventoId": "401879198",
+          "local": "Nottingham Forest",
+          "visitante": "Everton",
+          "competicion": "Premier League",
+          "inicio": "2026-12-20T14:00Z",
+          "mercado": "Total de goles",
+          "seleccion": "Menos de 2.5",
+          "cuota": 1.84,
+          "casa": "1xBet",
+          "stake_u": 0.17,
+          "resultado": "fallo",
+          "retorno_u": 0,
+          "marcador": "2-1"
+        },
+        {
+          "eventoId": "401896707",
+          "local": "Aris",
+          "visitante": "AEK Athens",
+          "competicion": "Super League",
+          "inicio": "2026-12-20T17:30Z",
+          "mercado": "Resultado final",
+          "seleccion": "AEK Athens",
+          "cuota": 1.9,
+          "casa": "Betfair",
+          "stake_u": 0.29,
+          "resultado": "fallo",
+          "retorno_u": 0,
+          "marcador": "0-0"
+        },
+        {
+          "eventoId": "401875118",
+          "local": "Venezia",
+          "visitante": "Monza",
+          "competicion": "Serie A",
+          "inicio": "2026-12-20T14:00Z",
+          "mercado": "Total de goles",
+          "seleccion": "Más de 2.5",
+          "cuota": 1.94,
+          "casa": "1xBet",
+          "stake_u": 0.07,
+          "resultado": "acierto",
+          "retorno_u": 0.14,
+          "marcador": "1-2"
         }
       ]
     }
