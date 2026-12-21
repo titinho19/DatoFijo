@@ -1,0 +1,274 @@
+{
+  "meta": {
+    "version": 1,
+    "titulo": "Las 10 del día",
+    "fecha": "2026-12-22",
+    "actualizado": "2026-12-21T23:29:14.907Z",
+    "actualizado_texto": "22/12/26, 0:29",
+    "origen": "real",
+    "fuentes": [
+      "ESPN (calendario, clasificaciones y estadísticas)",
+      "The Odds API (cuotas multi-casa)"
+    ],
+    "casas": 9,
+    "eventos": 1,
+    "mercados": 2,
+    "moneda": "EUR",
+    "banca_sugerida": 1000,
+    "aviso": "Cuotas comparadas el 22/12/26, 0:29 (Europe/Madrid). Son cuotas de mercado y pueden cambiar. No hay ninguna apuesta garantizada. 18+."
+  },
+  "ajustes": {
+    "perfil": "equilibrado",
+    "peso_modelo": 0.2,
+    "desvio_max": 0.05,
+    "min_casas": 3,
+    "fraccion_kelly": 0.25,
+    "max_unidades": 1.5,
+    "max_por_evento": 1,
+    "max_por_deporte": 10,
+    "perfiles": {
+      "conservador": {
+        "min_probabilidad": 0.53,
+        "min_edge": -0.015,
+        "max_cuota": 2.2,
+        "peso_modelo": 0.15,
+        "desvio_max": 0.04,
+        "stake_base": 0.4
+      },
+      "equilibrado": {
+        "min_probabilidad": 0.5,
+        "min_edge": 0,
+        "max_cuota": 3.5,
+        "peso_modelo": 0.2,
+        "desvio_max": 0.05
+      },
+      "valor": {
+        "min_probabilidad": 0.46,
+        "min_edge": 0.02,
+        "max_cuota": 4.5,
+        "peso_modelo": 0.3,
+        "desvio_max": 0.08
+      }
+    }
+  },
+  "eventos": [
+    {
+      "id": "401880833",
+      "deporte": "futbol",
+      "competicion": "League One",
+      "pais": "Inglaterra",
+      "local": "Mansfield Town",
+      "visitante": "Leyton Orient",
+      "inicio": "2026-12-22T19:45Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "poisson",
+        "lambda_local": 1.226,
+        "lambda_visitante": 1.321,
+        "rho": -0.08,
+        "liga_media": 1.37,
+        "muestra": "18 y 18 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos por partido",
+          "local": "1.17",
+          "visitante": "1.44",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Goles a favor / partido",
+          "local": "1.28",
+          "visitante": "1.50",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Goles en contra / partido",
+          "local": "1.39",
+          "visitante": "1.06",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Diferencia de goles",
+          "local": "-2",
+          "visitante": "8",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Posición",
+          "local": "19º",
+          "visitante": "11º",
+          "mejor": "visitante"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Mansfield Town",
+              "prob_modelo": 0.3340303789535347
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": 0.28704155897265343
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Leyton Orient",
+              "prob_modelo": 0.37892806207381147
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 2.03,
+                "2": 3.28,
+                "X": 3.66
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "1": 2,
+                "2": 3.3,
+                "X": 3.4
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 2.14,
+                "2": 3.45,
+                "X": 3.85
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 1.97,
+                "2": 3.25,
+                "X": 3.5
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 2.01,
+                "2": 3.28,
+                "X": 3.66
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 2.05,
+                "2": 3.45,
+                "X": 3.76
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 2.04,
+                "2": 3.4,
+                "X": 3.55
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 2.04,
+                "2": 3.4,
+                "X": 3.55
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 2,
+                "2": 3.3,
+                "X": 3.4
+              }
+            }
+          ]
+        },
+        {
+          "id": "ou-2.5",
+          "familia": "goles",
+          "nombre": "Total de goles",
+          "linea": 2.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "over",
+              "seleccion": "Más de 2.5",
+              "prob_modelo": 0.4681851077333836
+            },
+            {
+              "codigo": "under",
+              "seleccion": "Menos de 2.5",
+              "prob_modelo": 0.531814892266616
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "over": 1.61,
+                "under": 2.23
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 1.6,
+                "under": 2.14
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "over": 1.61,
+                "under": 2.23
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "over": 1.63,
+                "under": 2.1
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "over": 1.63,
+                "under": 2.1
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo Poisson estima 1.23 goles para Mansfield Town y 1.32 para Leyton Orient.",
+          "En la clasificación, Mansfield Town promedia 1.17 puntos por partido y Leyton Orient 1.44.",
+          "El mercado compara 9 casas: 33,4 % para Mansfield Town, 28,7 % para el empate y 37,9 % para Leyton Orient.",
+          "Mejores cuotas del 1X2: 2.14 (Betfair), 3.85 (Betfair) y 3.45 (Betfair)."
+        ],
+        "riesgos": [
+          "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
+          "Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.",
+          "En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado."
+        ]
+      }
+    }
+  ]
+}
