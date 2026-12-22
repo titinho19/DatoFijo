@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "nota": "Historial real de jornadas cerradas. Solo se añaden resultados finales.",
   "dias": [
     {
@@ -646,6 +646,107 @@
           "resultado": "acierto",
           "retorno_u": 0.14,
           "marcador": "1-2"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-21",
+      "perfil": "equilibrado",
+      "picks": 6,
+      "acertadas": 4,
+      "stake_u": 1.38,
+      "retorno_u": 1.14,
+      "beneficio_u": -0.24,
+      "detalle": [
+        {
+          "eventoId": "401910160",
+          "local": "Cleveland Cavaliers",
+          "visitante": "New York Knicks",
+          "competicion": "NBA",
+          "inicio": "2026-12-22T00:00Z",
+          "mercado": "Ganador",
+          "seleccion": "Cleveland Cavaliers",
+          "cuota": 1.8,
+          "casa": "Betfair",
+          "stake_u": 0.08,
+          "resultado": "acierto",
+          "retorno_u": 0.14,
+          "marcador": "107-100"
+        },
+        {
+          "eventoId": "401910164",
+          "local": "Minnesota Timberwolves",
+          "visitante": "Phoenix Suns",
+          "competicion": "NBA",
+          "inicio": "2026-12-22T01:00Z",
+          "mercado": "Handicap",
+          "seleccion": "Phoenix Suns +9.5",
+          "cuota": 1.91,
+          "casa": "1xBet",
+          "stake_u": 0.37,
+          "resultado": "acierto",
+          "retorno_u": 0.71,
+          "marcador": "113-119"
+        },
+        {
+          "eventoId": "401910168",
+          "local": "LA Clippers",
+          "visitante": "Denver Nuggets",
+          "competicion": "NBA",
+          "inicio": "2026-12-22T03:30Z",
+          "mercado": "Handicap",
+          "seleccion": "LA Clippers +8.5",
+          "cuota": 1.95,
+          "casa": "1xBet",
+          "stake_u": 0.5,
+          "resultado": "fallo",
+          "retorno_u": 0,
+          "marcador": "88-126"
+        },
+        {
+          "eventoId": "401910161",
+          "local": "Orlando Magic",
+          "visitante": "Sacramento Kings",
+          "competicion": "NBA",
+          "inicio": "2026-12-22T00:00Z",
+          "mercado": "Total de puntos",
+          "seleccion": "Más de 217.5",
+          "cuota": 1.91,
+          "casa": "1xBet",
+          "stake_u": 0.14,
+          "resultado": "acierto",
+          "retorno_u": 0.27,
+          "marcador": "136-103"
+        },
+        {
+          "eventoId": "401910165",
+          "local": "New Orleans Pelicans",
+          "visitante": "Memphis Grizzlies",
+          "competicion": "NBA",
+          "inicio": "2026-12-22T01:00Z",
+          "mercado": "Handicap",
+          "seleccion": "New Orleans Pelicans +3.5",
+          "cuota": 1.96,
+          "casa": "1xBet",
+          "stake_u": 0.28,
+          "resultado": "fallo",
+          "retorno_u": 0,
+          "marcador": "90-102"
+        },
+        {
+          "eventoId": "401910159",
+          "local": "Charlotte Hornets",
+          "visitante": "Philadelphia 76ers",
+          "competicion": "NBA",
+          "inicio": "2026-12-22T00:00Z",
+          "mercado": "Handicap",
+          "seleccion": "Charlotte Hornets +2.5",
+          "cuota": 1.91,
+          "casa": "888sport",
+          "stake_u": 0.01,
+          "resultado": "acierto",
+          "retorno_u": 0.02,
+          "marcador": "107-96"
         }
       ]
     }
