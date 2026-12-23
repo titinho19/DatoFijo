@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-23",
   "nota": "Historial real de jornadas cerradas. Solo se añaden resultados finales.",
   "dias": [
     {
@@ -747,6 +747,32 @@
           "resultado": "acierto",
           "retorno_u": 0.02,
           "marcador": "107-96"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-22",
+      "perfil": "equilibrado",
+      "picks": 1,
+      "acertadas": 0,
+      "stake_u": 0.46,
+      "retorno_u": 0,
+      "beneficio_u": -0.46,
+      "detalle": [
+        {
+          "eventoId": "401910170",
+          "local": "Oklahoma City Thunder",
+          "visitante": "Detroit Pistons",
+          "competicion": "NBA",
+          "inicio": "2026-12-23T01:00Z",
+          "mercado": "Ganador",
+          "seleccion": "Oklahoma City Thunder",
+          "cuota": 1.8,
+          "casa": "Betfair",
+          "stake_u": 0.46,
+          "resultado": "fallo",
+          "retorno_u": 0,
+          "marcador": "117-127"
         }
       ]
     }
