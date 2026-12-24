@@ -154,7 +154,7 @@ node scripts/generar-datos.js --dry
 
 Ligas configuradas en `scripts/generar-datos.js`: Premier League, LaLiga, Serie A, Süper Lig, Super League de Grecia, Ligue 2, LaLiga 2, Eerste Divisie, League One, League Two, A-League, EFL Cup, Coppa Italia, Copa del Rey y NBA. En las copas (EFL Cup, Coppa Italia y Copa del Rey) no hay clasificación de liga: el modelo se marca como `manual` y la probabilidad sale del consenso de casas. The Odds API no cubre la Eerste Divisie; en modo API esos partidos se omiten. Puedes añadir más ligas en el array `LIGAS`.
 
-**Control de calidad:** si la fuente devuelve menos de 1 evento o menos de 2 casas, el generador **no sobrescribe** el JSON bueno. En el workflow se puede ajustar con `DIEZ_MIN_EVENTOS` y `DIEZ_MIN_CASAS`. En días flojos (copas, parones de liga) puede haber menos de 10 eventos: la web publica solo los picks que cumplen los filtros, sin relleno.
+**Control de calidad:** si la fuente devuelve menos de 1 evento o menos de 2 casas, el generador **no sobrescribe** el JSON bueno. En el workflow se puede ajustar con `DIEZ_MIN_EVENTOS` y `DIEZ_MIN_CASAS`. En días flojos (copas, parones de liga) puede haber menos de 10 eventos: la web publica solo los picks que cumplen los filtros, sin relleno. Si ESPN confirma que no hay ningún partido programado hoy en las ligas cubiertas, el generador publica una jornada vacía (`sin_eventos: true`) y la web muestra “Hoy no hay jornada” sin fallar el workflow.
 
 > BetExplorer puede geobloquear o cambiar. El modo API es el recomendado para GitHub; el modo BetExplorer está pensado para ejecutarlo en España/local.
 

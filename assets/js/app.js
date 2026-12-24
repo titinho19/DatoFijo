@@ -3,6 +3,7 @@
   'use strict';
 
   const $ = id => document.getElementById(id);
+  const LEDE_BASE = $('hero-lede')?.innerHTML || '';
   const TZ = 'Europe/Madrid';
   const CLAVES = {
     perfil: 'diez:perfil',
@@ -159,7 +160,7 @@
         const r = await fetch(url, { cache: 'no-store' });
         if (!r.ok) continue;
         const datos = await r.json();
-        if (datos && Array.isArray(datos.eventos) && datos.eventos.length) return datos;
+        if (datos && Array.isArray(datos.eventos) && (datos.eventos.length || datos.meta?.sin_eventos === true)) return datos;
       } catch { /* siguiente fuente */ }
     }
     throw new Error('No se han podido cargar los datos. Revisa que data/apuestas-actual.json exista y que la web se sirva por HTTP.');
@@ -208,6 +209,9 @@
     estado.picks = res.picks;
     estado.radar = res.radar;
     estado.aviso = res.aviso || '';
+    if (estado.datos.meta?.sin_eventos) {
+      estado.aviso = estado.datos.meta.aviso || 'Hoy no hay partidos programados en las ligas cubiertas.';
+    }
     estado.cfg = res.cfg;
     estado.picks.forEach((p, i) => { p.rank = i + 1; });
     estado.radar.forEach(p => { p.rank = null; });
@@ -318,6 +322,7 @@
 
   function renderHero() {
     const meta = estado.datos.meta || {};
+    const sinEventos = Boolean(meta.sin_eventos);
     const picks = estado.picks || [];
     const res = Engine.resumen(picks, estado.banca);
     const probMedia = picks.length ? picks.reduce((a, p) => a + p.pFinal, 0) / picks.length : 0;
@@ -327,17 +332,22 @@
     const prox = proximoEvento(estado.datos.eventos);
     const abierto = Boolean(prox);
     const casas = meta.casas || new Set(estado.evaluados.map(p => p.casa)).size;
-    const objetivo = res.n >= 10 ? 7 : Math.max(1, res.n - 1);
-    const probObjetivo = Engine.probAlMenos(res.dist, objetivo);
+    const objetivo = res.n > 0 ? (res.n >= 10 ? 7 : Math.max(1, res.n - 1)) : 1;
+    const probObjetivo = res.n > 0 ? Engine.probAlMenos(res.dist, objetivo) : 0;
 
     $('hero-fecha').textContent = fechaLarga(meta.fecha);
     $('panel-fecha').textContent = ddmm(meta.fecha);
     $('hero-picks').textContent = String(picks.length);
     $('hero-casas').textContent = String(casas);
+    if (LEDE_BASE) {
+      $('hero-lede').innerHTML = sinEventos
+        ? 'Hoy no hay partidos programados en las ligas que cubrimos. No inventamos una jornada: volvemos cuando haya partidos.'
+        : LEDE_BASE;
+    }
     $('hero-punto').classList.toggle('cerrado', !abierto);
     const estadoEl = $('panel-estado');
     estadoEl.classList.toggle('cerrado', !abierto);
-    estadoEl.innerHTML = `<i></i> ${abierto ? 'MERCADO ABIERTO' : 'JORNADA CERRADA'}`;
+    estadoEl.innerHTML = `<i></i> ${sinEventos ? 'SIN JORNADA' : abierto ? 'MERCADO ABIERTO' : 'JORNADA CERRADA'}`;
 
     $('hero-metricas').innerHTML = [
       metrica('Prob. media', pct(probMedia), 'de acierto por pick'),
@@ -350,7 +360,9 @@
       <div>Inversión <b>${num(res.stakeU, 2)} u · ${euros(res.stake)}</b><br>Banca <b>${euros(estado.banca, 0)}</b> · 1 u = 1 %</div>
       <div style="text-align:right">${prox
         ? `Próximo cierre <b>${fechaHora(prox.inicio)}</b><br>${esc(prox.local)} – ${esc(prox.visitante)}`
-        : 'Sin eventos próximos<br>Revisa la fecha de los datos'}</div>`;
+        : sinEventos
+          ? 'Hoy no hay partidos programados<br>Vuelve en la próxima jornada'
+          : 'Sin eventos próximos<br>Revisa la fecha de los datos'}</div>`;
 
     let nota = `Perfil <b>${PERFILES[estado.perfil]?.nombre || estado.perfil}</b> · ${conValor} picks con valor · ${justos + sinValor} a precio justo o bajo.`;
     if (picks.length < 10) nota = `<span style="color:var(--naranja)">${esc(estado.aviso)}</span>`;
@@ -450,7 +462,9 @@
     if (!visibles.length) {
       $('vacio').innerHTML = estado.picks.length
         ? `<h2>Sin resultados</h2><p>No hay picks que coincidan con el filtro. Prueba otro deporte, borra la búsqueda o cambia de perfil.</p>`
-        : `<h2>Hoy no hay 10 picks</h2><p>${esc(estado.aviso || 'Ningún candidato pasa el filtro. Cambia de perfil o actualiza las cuotas.')}</p>`;
+        : estado.datos?.meta?.sin_eventos
+          ? `<h2>Hoy no hay jornada</h2><p>${esc(estado.aviso || 'Hoy no hay partidos programados en las ligas cubiertas.')}</p>`
+          : `<h2>Hoy no hay 10 picks</h2><p>${esc(estado.aviso || 'Ningún candidato pasa el filtro. Cambia de perfil o actualiza las cuotas.')}</p>`;
     }
     $('rejilla-picks').innerHTML = visibles.map(tarjetaPick).join('');
   }
@@ -536,7 +550,9 @@
       </div>
       ${picks.length
         ? `<div class="cupon-lista">${picks.map(itemCupon).join('')}</div>`
-        : `<div class="cupon-vacio">No has seleccionado nada.<br><button class="enlace-boton" type="button" data-reset-cupon>Cargar las 10 del día</button></div>`}
+        : estado.datos?.meta?.sin_eventos
+          ? `<div class="cupon-vacio">Hoy no hay partidos.<br>No hay nada que calcular.</div>`
+          : `<div class="cupon-vacio">No has seleccionado nada.<br><button class="enlace-boton" type="button" data-reset-cupon>Cargar las 10 del día</button></div>`}
       <div class="cupon-resumen" id="cupon-resumen"></div>
       ${correlacion ? `<div class="cupon-alerta">${esc(correlacion)}</div>` : ''}
       ${alertaCerrados ? `<div class="cupon-alerta">${esc(alertaCerrados)}</div>` : ''}

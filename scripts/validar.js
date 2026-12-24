@@ -31,9 +31,11 @@ try {
 if (!datos || typeof datos !== 'object') errores.push('El JSON raíz no es un objeto.');
 const meta = datos.meta || {};
 const eventos = Array.isArray(datos.eventos) ? datos.eventos : [];
+const sinEventos = eventos.length === 0 && meta.sin_eventos === true;
 if (!esFecha(meta.fecha)) errores.push('meta.fecha debe ser YYYY-MM-DD y válida.');
 if (meta.origen && !['real', 'demo'].includes(meta.origen)) avisos.push('meta.origen debería ser "real" o "demo".');
-if (!eventos.length) errores.push('No hay eventos.');
+if (!eventos.length && !sinEventos) errores.push('No hay eventos.');
+if (meta.sin_eventos === true && eventos.length) errores.push('meta.sin_eventos es true pero hay eventos.');
 if (meta.eventos != null && meta.eventos !== eventos.length) avisos.push(`meta.eventos (${meta.eventos}) no coincide con ${eventos.length}.`);
 
 const idsEvento = new Set();
@@ -103,8 +105,10 @@ eventos.forEach((ev, i) => {
 
 if (meta.casas != null && meta.casas !== casas.size) avisos.push(`meta.casas (${meta.casas}) no coincide con ${casas.size}.`);
 if (meta.mercados != null && meta.mercados !== totalMercados) avisos.push(`meta.mercados (${meta.mercados}) no coincide con ${totalMercados}.`);
-if (mercadosCompletos < 5) avisos.push(`Solo ${mercadosCompletos} mercados tienen 3 o más casas.`);
-if (casas.size < 3) avisos.push(`Solo hay ${casas.size} casas distintas.`);
+if (!sinEventos) {
+  if (mercadosCompletos < 5) avisos.push(`Solo ${mercadosCompletos} mercados tienen 3 o más casas.`);
+  if (casas.size < 3) avisos.push(`Solo hay ${casas.size} casas distintas.`);
+}
 
 // Historial
 const historial = path.join(RAIZ, 'data', 'historial.json');
@@ -136,7 +140,9 @@ if (fs.existsSync(historial)) {
 }
 
 console.log(`\nDIEZ · validación · ${path.relative(RAIZ, archivo)}`);
-console.log(`Eventos: ${eventos.length} · mercados: ${totalMercados} · casas: ${casas.size} · mercados con 3+ casas: ${mercadosCompletos}`);
+console.log(sinEventos
+  ? `Jornada sin partidos (${meta.fecha}) · válida`
+  : `Eventos: ${eventos.length} · mercados: ${totalMercados} · casas: ${casas.size} · mercados con 3+ casas: ${mercadosCompletos}`);
 if (avisos.length) {
   console.log(`\nAvisos (${avisos.length}):`);
   for (const a of avisos) console.log(`  · ${a}`);

@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "version": 1,
+    "titulo": "Las 10 del día",
+    "fecha": "2026-12-24",
+    "actualizado": "2026-12-24T17:25:53.107Z",
+    "actualizado_texto": "24/12/26, 18:25",
+    "origen": "real",
+    "fuentes": [
+      "ESPN (calendario, clasificaciones y estadísticas)",
+      "BetExplorer (comparativa de cuotas de casas)"
+    ],
+    "casas": 0,
+    "eventos": 0,
+    "mercados": 0,
+    "moneda": "EUR",
+    "banca_sugerida": 1000,
+    "sin_eventos": true,
+    "aviso": "Hoy no hay partidos programados en las ligas cubiertas. No hay apuestas que analizar; vuelve en la próxima jornada."
+  },
+  "ajustes": {
+    "perfil": "equilibrado",
+    "peso_modelo": 0.2,
+    "desvio_max": 0.05,
+    "min_casas": 3,
+    "fraccion_kelly": 0.25,
+    "max_unidades": 1.5,
+    "max_por_evento": 1,
+    "max_por_deporte": 10,
+    "perfiles": {
+      "conservador": {
+        "min_probabilidad": 0.53,
+        "min_edge": -0.015,
+        "max_cuota": 2.2,
+        "peso_modelo": 0.15,
+        "desvio_max": 0.04,
+        "stake_base": 0.4
+      },
+      "equilibrado": {
+        "min_probabilidad": 0.5,
+        "min_edge": 0,
+        "max_cuota": 3.5,
+        "peso_modelo": 0.2,
+        "desvio_max": 0.05
+      },
+      "valor": {
+        "min_probabilidad": 0.46,
+        "min_edge": 0.02,
+        "max_cuota": 4.5,
+        "peso_modelo": 0.3,
+        "desvio_max": 0.08
+      }
+    }
+  },
+  "eventos": []
+}

@@ -762,14 +762,38 @@ function construirBaloncesto(liga, espn, be, odds, tabla) {
 
 /* ---------- Flujo principal ---------- */
 
+function guardarDatos(datos, fecha) {
+  const salida = path.join(RAIZ, 'data', 'apuestas-actual.json');
+  const archivo = path.join(RAIZ, 'data', `apuestas-${fecha}.json`);
+  if (opciones.dry) {
+    console.log('\n(dry) no se ha escrito nada');
+    return;
+  }
+  fs.mkdirSync(path.dirname(salida), { recursive: true });
+  const temporal = `${salida}.tmp`;
+  const json = JSON.stringify(datos, null, 2) + '\n';
+  fs.writeFileSync(temporal, json, 'utf8');
+  fs.renameSync(temporal, salida);
+  fs.writeFileSync(archivo, json, 'utf8');
+  const kb = (Buffer.byteLength(json) / 1024).toFixed(0);
+  console.log(`\n✓ ${path.relative(RAIZ, salida)} (${kb} KB)`);
+  console.log(`✓ ${path.relative(RAIZ, archivo)}`);
+}
+
 async function main() {
   const fecha = opciones.fecha || fechaMadridHoy();
   const apiKey = process.env.ODDS_API_KEY || '';
+  const fuentes = [
+    'ESPN (calendario, clasificaciones y estadísticas)',
+    apiKey ? 'The Odds API (cuotas multi-casa)' : 'BetExplorer (comparativa de cuotas de casas)'
+  ];
   console.log(`\nDIEZ · generador de datos · ${fecha}`);
   console.log(`Fuente de cuotas: ${apiKey ? 'The Odds API' : 'BetExplorer (sin API key)'}`);
   const beCache = new Map();
   const tablaCache = new Map();
   const eventos = [];
+  let programados = 0;
+  let erroresCalendario = 0;
 
   for (const liga of LIGAS) {
     console.log(`\n→ ${liga.nombre} (${liga.espn})`);
@@ -777,9 +801,11 @@ async function main() {
     try {
       espnEventos = await eventosESPN(liga, fecha);
     } catch (e) {
+      erroresCalendario++;
       console.warn(`  · sin calendario ESPN: ${e.message}`);
       continue;
     }
+    programados += espnEventos.length;
     if (!espnEventos.length) {
       console.log('  · sin partidos programados');
       continue;
@@ -879,7 +905,36 @@ async function main() {
     if (eventos.length >= opciones.limiteEventos) break;
   }
 
+  const ahora = new Intl.DateTimeFormat('es-ES', {
+    timeZone: 'Europe/Madrid', dateStyle: 'short', timeStyle: 'short'
+  }).format(new Date());
+
   if (!eventos.length) {
+    if (programados === 0 && erroresCalendario === 0) {
+      const datosVacio = {
+        meta: {
+          version: 1,
+          titulo: 'Las 10 del día',
+          fecha,
+          actualizado: new Date().toISOString(),
+          actualizado_texto: ahora,
+          origen: 'real',
+          fuentes,
+          casas: 0,
+          eventos: 0,
+          mercados: 0,
+          moneda: 'EUR',
+          banca_sugerida: 1000,
+          sin_eventos: true,
+          aviso: 'Hoy no hay partidos programados en las ligas cubiertas. No hay apuestas que analizar; vuelve en la próxima jornada.'
+        },
+        ajustes: AJUSTES,
+        eventos: []
+      };
+      guardarDatos(datosVacio, fecha);
+      console.log('\nSin partidos programados hoy: jornada vacía publicada.');
+      return;
+    }
     throw new Error('No se ha generado ningún evento. Revisa la fecha o la conexión.');
   }
 
@@ -900,10 +955,6 @@ async function main() {
     throw new Error(`Calidad insuficiente: ${eventos.length} eventos y ${casas.size} casas (mínimo ${minEventos} y ${minCasas}). No se sobrescribe el JSON anterior.`);
   }
 
-  const ahora = new Intl.DateTimeFormat('es-ES', {
-    timeZone: 'Europe/Madrid', dateStyle: 'short', timeStyle: 'short'
-  }).format(new Date());
-
   const datos = {
     meta: {
       version: 1,
@@ -912,10 +963,7 @@ async function main() {
       actualizado: new Date().toISOString(),
       actualizado_texto: ahora,
       origen: 'real',
-      fuentes: [
-        'ESPN (calendario, clasificaciones y estadísticas)',
-        apiKey ? 'The Odds API (cuotas multi-casa)' : 'BetExplorer (comparativa de cuotas de casas)'
-      ],
+      fuentes,
       casas: casas.size,
       eventos: eventos.length,
       mercados: totalMercados,
@@ -927,21 +975,7 @@ async function main() {
     eventos
   };
 
-  const salida = path.join(RAIZ, 'data', 'apuestas-actual.json');
-  const archivo = path.join(RAIZ, 'data', `apuestas-${fecha}.json`);
-  if (!opciones.dry) {
-    fs.mkdirSync(path.dirname(salida), { recursive: true });
-    const temporal = `${salida}.tmp`;
-    const json = JSON.stringify(datos, null, 2) + '\n';
-    fs.writeFileSync(temporal, json, 'utf8');
-    fs.renameSync(temporal, salida);
-    fs.writeFileSync(archivo, json, 'utf8');
-    const kb = (Buffer.byteLength(json) / 1024).toFixed(0);
-    console.log(`\n✓ ${path.relative(RAIZ, salida)} (${kb} KB)`);
-    console.log(`✓ ${path.relative(RAIZ, archivo)}`);
-  } else {
-    console.log('\n(dry) no se ha escrito nada');
-  }
+  guardarDatos(datos, fecha);
 
   const res = Engine.seleccionar(eventos, AJUSTES, AJUSTES.perfil, 10);
   const conValor = res.evaluados.filter(c => c.edge >= 0.02 && c.nCasas >= 3).length;

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-24",
   "nota": "Historial real de jornadas cerradas. Solo se añaden resultados finales.",
   "dias": [
     {
@@ -773,6 +773,122 @@
           "resultado": "fallo",
           "retorno_u": 0,
           "marcador": "117-127"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-23",
+      "perfil": "equilibrado",
+      "picks": 7,
+      "acertadas": 4,
+      "stake_u": 3.23,
+      "retorno_u": 3.52,
+      "beneficio_u": 0.29,
+      "detalle": [
+        {
+          "eventoId": "401910183",
+          "local": "Phoenix Suns",
+          "visitante": "Indiana Pacers",
+          "competicion": "NBA",
+          "inicio": "2026-12-24T02:00Z",
+          "mercado": "Ganador",
+          "seleccion": "Phoenix Suns",
+          "cuota": 1.75,
+          "casa": "Betfair",
+          "stake_u": 0.72,
+          "resultado": "fallo",
+          "retorno_u": 0,
+          "marcador": "82-111"
+        },
+        {
+          "eventoId": "401910181",
+          "local": "Milwaukee Bucks",
+          "visitante": "Minnesota Timberwolves",
+          "competicion": "NBA",
+          "inicio": "2026-12-24T01:00Z",
+          "mercado": "Handicap",
+          "seleccion": "Milwaukee Bucks +10.5",
+          "cuota": 1.97,
+          "casa": "Pinnacle",
+          "stake_u": 0.76,
+          "resultado": "acierto",
+          "retorno_u": 1.5,
+          "marcador": "96-104"
+        },
+        {
+          "eventoId": "401910173",
+          "local": "Orlando Magic",
+          "visitante": "Charlotte Hornets",
+          "competicion": "NBA",
+          "inicio": "2026-12-24T00:00Z",
+          "mercado": "Total de puntos",
+          "seleccion": "Más de 207.5",
+          "cuota": 1.95,
+          "casa": "1xBet",
+          "stake_u": 0.73,
+          "resultado": "acierto",
+          "retorno_u": 1.42,
+          "marcador": "114-129"
+        },
+        {
+          "eventoId": "401910180",
+          "local": "Memphis Grizzlies",
+          "visitante": "Toronto Raptors",
+          "competicion": "NBA",
+          "inicio": "2026-12-24T01:00Z",
+          "mercado": "Handicap",
+          "seleccion": "Toronto Raptors +6.5",
+          "cuota": 1.98,
+          "casa": "1xBet",
+          "stake_u": 0.64,
+          "resultado": "fallo",
+          "retorno_u": 0,
+          "marcador": "141-104"
+        },
+        {
+          "eventoId": "401910186",
+          "local": "LA Clippers",
+          "visitante": "Golden State Warriors",
+          "competicion": "NBA",
+          "inicio": "2026-12-24T03:30Z",
+          "mercado": "Handicap",
+          "seleccion": "LA Clippers +4.5",
+          "cuota": 1.93,
+          "casa": "1xBet",
+          "stake_u": 0.21,
+          "resultado": "acierto",
+          "retorno_u": 0.41,
+          "marcador": "114-109"
+        },
+        {
+          "eventoId": "401910179",
+          "local": "Philadelphia 76ers",
+          "visitante": "Houston Rockets",
+          "competicion": "NBA",
+          "inicio": "2026-12-24T00:30Z",
+          "mercado": "Handicap",
+          "seleccion": "Philadelphia 76ers +6.5",
+          "cuota": 1.94,
+          "casa": "Pinnacle",
+          "stake_u": 0.07,
+          "resultado": "fallo",
+          "retorno_u": 0,
+          "marcador": "97-124"
+        },
+        {
+          "eventoId": "401910184",
+          "local": "Los Angeles Lakers",
+          "visitante": "Denver Nuggets",
+          "competicion": "NBA",
+          "inicio": "2026-12-24T03:00Z",
+          "mercado": "Handicap",
+          "seleccion": "Denver Nuggets +4.5",
+          "cuota": 1.98,
+          "casa": "Pinnacle",
+          "stake_u": 0.1,
+          "resultado": "acierto",
+          "retorno_u": 0.2,
+          "marcador": "110-132"
         }
       ]
     }
