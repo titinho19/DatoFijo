@@ -2,21 +2,20 @@
   "meta": {
     "version": 1,
     "titulo": "Las 10 del día",
-    "fecha": "2026-12-24",
-    "actualizado": "2026-12-24T18:27:13.872Z",
-    "actualizado_texto": "24/12/26, 19:27",
+    "fecha": "2026-12-25",
+    "actualizado": "2026-12-25T16:25:49.097Z",
+    "actualizado_texto": "25/12/26, 17:25",
     "origen": "real",
     "fuentes": [
       "ESPN (calendario, clasificaciones y estadísticas)",
       "The Odds API (cuotas multi-casa)"
     ],
-    "casas": 0,
-    "eventos": 0,
-    "mercados": 0,
+    "casas": 13,
+    "eventos": 5,
+    "mercados": 17,
     "moneda": "EUR",
     "banca_sugerida": 1000,
-    "sin_eventos": true,
-    "aviso": "Hoy no hay partidos programados en las ligas cubiertas. No hay apuestas que analizar; vuelve en la próxima jornada."
+    "aviso": "Cuotas comparadas el 25/12/26, 17:25 (Europe/Madrid). Son cuotas de mercado y pueden cambiar. No hay ninguna apuesta garantizada. 18+."
   },
   "ajustes": {
     "perfil": "equilibrado",
@@ -52,5 +51,1550 @@
       }
     }
   },
-  "eventos": []
+  "eventos": [
+    {
+      "id": "401909097",
+      "deporte": "baloncesto",
+      "competicion": "NBA",
+      "pais": "EE. UU.",
+      "local": "New York Knicks",
+      "visitante": "San Antonio Spurs",
+      "inicio": "2026-12-25T17:00Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "normal",
+        "margen": -1.66,
+        "total": 218.3,
+        "margen_bruto": 1.81,
+        "total_bruto": 229,
+        "linea_total": 212.5,
+        "linea_handicap": 4.5,
+        "sd_margen": 13.5,
+        "sd_total": 24,
+        "muestra": "82 y 82 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos a favor",
+          "local": "116.5",
+          "visitante": "119.8",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Puntos en contra",
+          "local": "110.1",
+          "visitante": "111.5",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Diferencia media",
+          "local": "6.3",
+          "visitante": "8.3",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Récord",
+          "local": "53-29",
+          "visitante": "62-20",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Racha",
+          "local": "-1",
+          "visitante": "-1",
+          "mejor": "empate"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "ml",
+          "familia": "resultado",
+          "nombre": "Ganador",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "local",
+              "seleccion": "New York Knicks",
+              "prob_modelo": 0.45106817285148404
+            },
+            {
+              "codigo": "visitante",
+              "seleccion": "San Antonio Spurs",
+              "prob_modelo": 0.548931827148516
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "local": 2.65,
+                "visitante": 1.52
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "local": 2.5,
+                "visitante": 1.53
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "local": 2.53,
+                "visitante": 1.53
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "local": 2.68,
+                "visitante": 1.58
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "local": 2.5,
+                "visitante": 1.54
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "local": 2.6,
+                "visitante": 1.49
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "local": 2.62,
+                "visitante": 1.56
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "local": 2.55,
+                "visitante": 1.51
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "local": 2.65,
+                "visitante": 1.53
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "local": 2.65,
+                "visitante": 1.53
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "local": 2.5,
+                "visitante": 1.53
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "local": 2.6,
+                "visitante": 1.52
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "local": 2.55,
+                "visitante": 1.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "ah-4.5",
+          "familia": "handicap",
+          "nombre": "Handicap",
+          "linea": 4.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "handicap_local",
+              "seleccion": "New York Knicks +4.5",
+              "prob_modelo": 0.5833106595619383
+            },
+            {
+              "codigo": "handicap_visitante",
+              "seleccion": "San Antonio Spurs -4.5",
+              "prob_modelo": 0.4166893404380617
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "handicap_local": 1.98,
+                "handicap_visitante": 1.89
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "handicap_local": 1.92,
+                "handicap_visitante": 1.83
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "handicap_local": 1.96,
+                "handicap_visitante": 1.94
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "handicap_local": 1.89,
+                "handicap_visitante": 1.91
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "handicap_local": 1.89,
+                "handicap_visitante": 1.91
+              }
+            }
+          ]
+        },
+        {
+          "id": "ou-212.5",
+          "familia": "goles",
+          "nombre": "Total de puntos",
+          "linea": 212.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "over",
+              "seleccion": "Más de 212.5",
+              "prob_modelo": 0.5954807188112685
+            },
+            {
+              "codigo": "under",
+              "seleccion": "Menos de 212.5",
+              "prob_modelo": 0.4045192811887314
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "over": 1.94,
+                "under": 1.93
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "over": 1.95,
+                "under": 1.8
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "over": 1.89,
+                "under": 1.88
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "over": 1.91,
+                "under": 1.88
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "over": 1.95,
+                "under": 1.8
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo proyecta un margen de -1.7 para New York Knicks y un total de 218.3 puntos (ajustado a la línea del mercado).",
+          "Línea del mercado: total 212.5 y handicap +4.5. Se comparan 13 casas para el ganador y 5 para el total.",
+          "Registros: New York Knicks 53-29; San Antonio Spurs 62-20.",
+          "Probabilidad del modelo para New York Knicks: 45,1 %; para San Antonio Spurs: 54,9 %."
+        ],
+        "riesgos": [
+          "El modelo usa averages de temporada; no descuenta bajas de última hora ni gestión de minutos.",
+          "Las cuotas de totales y hándicaps se mueven rápido con noticias de alineaciones.",
+          "En NBA, el descanso y los viajes pesan: revisa quién juega antes de apostar."
+        ]
+      }
+    },
+    {
+      "id": "401909098",
+      "deporte": "baloncesto",
+      "competicion": "NBA",
+      "pais": "EE. UU.",
+      "local": "Boston Celtics",
+      "visitante": "Miami Heat",
+      "inicio": "2026-12-25T19:30Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "normal",
+        "margen": 6.04,
+        "total": 228,
+        "margen_bruto": 5.48,
+        "total_bruto": 230.7,
+        "linea_total": 226.5,
+        "linea_handicap": -6.5,
+        "sd_margen": 13.5,
+        "sd_total": 24,
+        "muestra": "82 y 82 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos a favor",
+          "local": "114.9",
+          "visitante": "120.9",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Puntos en contra",
+          "local": "107.2",
+          "visitante": "118.5",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Diferencia media",
+          "local": "7.7",
+          "visitante": "2.3",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Récord",
+          "local": "56-26",
+          "visitante": "43-39",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Racha",
+          "local": "2",
+          "visitante": "2",
+          "mejor": "empate"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "ml",
+          "familia": "resultado",
+          "nombre": "Ganador",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "local",
+              "seleccion": "Boston Celtics",
+              "prob_modelo": 0.6727095090142505
+            },
+            {
+              "codigo": "visitante",
+              "seleccion": "Miami Heat",
+              "prob_modelo": 0.32729049098574947
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "local": 1.44,
+                "visitante": 2.94
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "local": 1.4,
+                "visitante": 2.9
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "local": 1.42,
+                "visitante": 2.88
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "local": 1.47,
+                "visitante": 3.05
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "local": 1.43,
+                "visitante": 2.85
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "local": 1.41,
+                "visitante": 2.89
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "local": 1.46,
+                "visitante": 2.97
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "local": 1.4,
+                "visitante": 2.7
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "local": 1.45,
+                "visitante": 2.9
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "local": 1.45,
+                "visitante": 2.9
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "local": 1.4,
+                "visitante": 2.9
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "local": 1.45,
+                "visitante": 2.9
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "local": 1.43,
+                "visitante": 2.85
+              }
+            }
+          ]
+        },
+        {
+          "id": "ah--6.5",
+          "familia": "handicap",
+          "nombre": "Handicap",
+          "linea": -6.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "handicap_local",
+              "seleccion": "Boston Celtics -6.5",
+              "prob_modelo": 0.4864089839641772
+            },
+            {
+              "codigo": "handicap_visitante",
+              "seleccion": "Miami Heat +6.5",
+              "prob_modelo": 0.5135910160358228
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "handicap_local": 1.96,
+                "handicap_visitante": 1.91
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "handicap_local": 1.91,
+                "handicap_visitante": 1.91
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "handicap_local": 1.9,
+                "handicap_visitante": 1.85
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "handicap_local": 1.96,
+                "handicap_visitante": 1.94
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "handicap_local": 1.94,
+                "handicap_visitante": 1.85
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "handicap_local": 1.94,
+                "handicap_visitante": 1.85
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "handicap_local": 1.91,
+                "handicap_visitante": 1.91
+              }
+            }
+          ]
+        },
+        {
+          "id": "ou-226.5",
+          "familia": "goles",
+          "nombre": "Total de puntos",
+          "linea": 226.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "over",
+              "seleccion": "Más de 226.5",
+              "prob_modelo": 0.5249177386955128
+            },
+            {
+              "codigo": "under",
+              "seleccion": "Menos de 226.5",
+              "prob_modelo": 0.4750822613044871
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "over": 1.91,
+                "under": 1.96
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "over": 1.91,
+                "under": 1.91
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 1.83,
+                "under": 1.91
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "over": 1.86,
+                "under": 1.91
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "over": 1.91,
+                "under": 1.91
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo proyecta un margen de +6.0 para Boston Celtics y un total de 228.0 puntos (ajustado a la línea del mercado).",
+          "Línea del mercado: total 226.5 y handicap -6.5. Se comparan 13 casas para el ganador y 5 para el total.",
+          "Registros: Boston Celtics 56-26; Miami Heat 43-39.",
+          "Probabilidad del modelo para Boston Celtics: 67,3 %; para Miami Heat: 32,7 %."
+        ],
+        "riesgos": [
+          "El modelo usa averages de temporada; no descuenta bajas de última hora ni gestión de minutos.",
+          "Las cuotas de totales y hándicaps se mueven rápido con noticias de alineaciones.",
+          "En NBA, el descanso y los viajes pesan: revisa quién juega antes de apostar."
+        ]
+      }
+    },
+    {
+      "id": "401909099",
+      "deporte": "baloncesto",
+      "competicion": "NBA",
+      "pais": "EE. UU.",
+      "local": "Los Angeles Lakers",
+      "visitante": "Philadelphia 76ers",
+      "inicio": "2026-12-25T22:00Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "normal",
+        "margen": 2.52,
+        "total": 224.3,
+        "margen_bruto": 3.78,
+        "total_bruto": 231.4,
+        "linea_total": 220.5,
+        "linea_handicap": -1.5,
+        "sd_margen": 13.5,
+        "sd_total": 24,
+        "muestra": "82 y 82 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos a favor",
+          "local": "116.3",
+          "visitante": "115.9",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Puntos en contra",
+          "local": "114.6",
+          "visitante": "116.1",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Diferencia media",
+          "local": "1.8",
+          "visitante": "-0.2",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Récord",
+          "local": "53-29",
+          "visitante": "45-37",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Racha",
+          "local": "3",
+          "visitante": "2",
+          "mejor": "empate"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "ml",
+          "familia": "resultado",
+          "nombre": "Ganador",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "local",
+              "seleccion": "Los Angeles Lakers",
+              "prob_modelo": 0.5740389892157423
+            },
+            {
+              "codigo": "visitante",
+              "seleccion": "Philadelphia 76ers",
+              "prob_modelo": 0.42596101078425774
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "local": 1.85,
+                "visitante": 2.02
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "local": 1.91,
+                "visitante": 1.91
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "local": 1.9,
+                "visitante": 1.91
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "local": 1.91,
+                "visitante": 2.08
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "local": 1.89,
+                "visitante": 1.92
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "local": 1.82,
+                "visitante": 1.98
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "local": 1.88,
+                "visitante": 2.04
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "local": 1.9,
+                "visitante": 1.9
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "local": 1.87,
+                "visitante": 2.02
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "local": 1.87,
+                "visitante": 2.02
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "local": 1.91,
+                "visitante": 1.91
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "local": 1.92,
+                "visitante": 1.94
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "local": 1.88,
+                "visitante": 1.92
+              }
+            }
+          ]
+        },
+        {
+          "id": "ah--1.5",
+          "familia": "handicap",
+          "nombre": "Handicap",
+          "linea": -1.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "handicap_local",
+              "seleccion": "Los Angeles Lakers -1.5",
+              "prob_modelo": 0.5301137197290672
+            },
+            {
+              "codigo": "handicap_visitante",
+              "seleccion": "Philadelphia 76ers +1.5",
+              "prob_modelo": 0.4698862802709328
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "handicap_local": 1.96,
+                "handicap_visitante": 1.91
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "handicap_local": 1.9,
+                "handicap_visitante": 1.85
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "handicap_local": 1.95,
+                "handicap_visitante": 1.85
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "handicap_local": 1.95,
+                "handicap_visitante": 1.85
+              }
+            }
+          ]
+        },
+        {
+          "id": "ou-220.5",
+          "familia": "goles",
+          "nombre": "Total de puntos",
+          "linea": 220.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "over",
+              "seleccion": "Más de 220.5",
+              "prob_modelo": 0.5629029382541011
+            },
+            {
+              "codigo": "under",
+              "seleccion": "Menos de 220.5",
+              "prob_modelo": 0.4370970617458989
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "888sport",
+              "odds": {
+                "over": 1.91,
+                "under": 1.91
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "over": 1.91,
+                "under": 1.88
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "over": 1.91,
+                "under": 1.91
+              }
+            }
+          ]
+        },
+        {
+          "id": "ou-219.5",
+          "familia": "goles",
+          "nombre": "Total de puntos",
+          "linea": 219.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "over",
+              "seleccion": "Más de 219.5",
+              "prob_modelo": 0.5792596846244752
+            },
+            {
+              "codigo": "under",
+              "seleccion": "Menos de 219.5",
+              "prob_modelo": 0.4207403153755248
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "over": 1.91,
+                "under": 1.96
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 1.85,
+                "under": 1.89
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "over": 1.86,
+                "under": 1.91
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo proyecta un margen de +2.5 para Los Angeles Lakers y un total de 224.3 puntos (ajustado a la línea del mercado).",
+          "Línea del mercado: total 220.5 y handicap -1.5. Se comparan 13 casas para el ganador y 3 para el total.",
+          "Registros: Los Angeles Lakers 53-29; Philadelphia 76ers 45-37.",
+          "Probabilidad del modelo para Los Angeles Lakers: 57,4 %; para Philadelphia 76ers: 42,6 %."
+        ],
+        "riesgos": [
+          "El modelo usa averages de temporada; no descuenta bajas de última hora ni gestión de minutos.",
+          "Las cuotas de totales y hándicaps se mueven rápido con noticias de alineaciones.",
+          "En NBA, el descanso y los viajes pesan: revisa quién juega antes de apostar."
+        ]
+      }
+    },
+    {
+      "id": "401909100",
+      "deporte": "baloncesto",
+      "competicion": "NBA",
+      "pais": "EE. UU.",
+      "local": "Minnesota Timberwolves",
+      "visitante": "Oklahoma City Thunder",
+      "inicio": "2026-12-26T01:00Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "normal",
+        "margen": 1.98,
+        "total": 225.7,
+        "margen_bruto": -1.1,
+        "total_bruto": 229.8,
+        "linea_total": 223.5,
+        "linea_handicap": -4.5,
+        "sd_margen": 13.5,
+        "sd_total": 24,
+        "muestra": "82 y 82 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos a favor",
+          "local": "118.0",
+          "visitante": "119.0",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Puntos en contra",
+          "local": "114.6",
+          "visitante": "107.9",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Diferencia media",
+          "local": "3.4",
+          "visitante": "11.1",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Récord",
+          "local": "49-33",
+          "visitante": "64-18",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Racha",
+          "local": "2",
+          "visitante": "-2",
+          "mejor": "empate"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "ml",
+          "familia": "resultado",
+          "nombre": "Ganador",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "local",
+              "seleccion": "Minnesota Timberwolves",
+              "prob_modelo": 0.5583024551030242
+            },
+            {
+              "codigo": "visitante",
+              "seleccion": "Oklahoma City Thunder",
+              "prob_modelo": 0.44169754489697577
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "local": 1.55,
+                "visitante": 2.56
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "local": 1.53,
+                "visitante": 2.5
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "local": 1.54,
+                "visitante": 2.48
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "local": 1.59,
+                "visitante": 2.66
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "local": 1.55,
+                "visitante": 2.42
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "local": 1.52,
+                "visitante": 2.52
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "local": 1.57,
+                "visitante": 2.56
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "local": 1.52,
+                "visitante": 2.35
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "local": 1.56,
+                "visitante": 2.55
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "local": 1.56,
+                "visitante": 2.55
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "local": 1.53,
+                "visitante": 2.5
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "local": 1.58,
+                "visitante": 2.5
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "local": 1.54,
+                "visitante": 2.45
+              }
+            }
+          ]
+        },
+        {
+          "id": "ah--4.5",
+          "familia": "handicap",
+          "nombre": "Handicap",
+          "linea": -4.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "handicap_local",
+              "seleccion": "Minnesota Timberwolves -4.5",
+              "prob_modelo": 0.42596101078425774
+            },
+            {
+              "codigo": "handicap_visitante",
+              "seleccion": "Oklahoma City Thunder +4.5",
+              "prob_modelo": 0.5740389892157423
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "handicap_local": 1.95,
+                "handicap_visitante": 1.92
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "handicap_local": 1.91,
+                "handicap_visitante": 1.91
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "handicap_local": 1.89,
+                "handicap_visitante": 1.86
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "handicap_local": 1.94,
+                "handicap_visitante": 1.96
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "handicap_local": 1.89,
+                "handicap_visitante": 1.91
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "handicap_local": 1.89,
+                "handicap_visitante": 1.91
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "handicap_local": 1.91,
+                "handicap_visitante": 1.91
+              }
+            }
+          ]
+        },
+        {
+          "id": "ou-223.5",
+          "familia": "goles",
+          "nombre": "Total de puntos",
+          "linea": 223.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "over",
+              "seleccion": "Más de 223.5",
+              "prob_modelo": 0.5365186208669622
+            },
+            {
+              "codigo": "under",
+              "seleccion": "Menos de 223.5",
+              "prob_modelo": 0.4634813791330378
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "888sport",
+              "odds": {
+                "over": 1.91,
+                "under": 1.91
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 1.86,
+                "under": 1.85
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "over": 1.94,
+                "under": 1.84
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "over": 1.93,
+                "under": 1.95
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "over": 1.92,
+                "under": 1.88
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "over": 1.91,
+                "under": 1.91
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo proyecta un margen de +2.0 para Minnesota Timberwolves y un total de 225.7 puntos (ajustado a la línea del mercado).",
+          "Línea del mercado: total 223.5 y handicap -4.5. Se comparan 13 casas para el ganador y 6 para el total.",
+          "Registros: Minnesota Timberwolves 49-33; Oklahoma City Thunder 64-18.",
+          "Probabilidad del modelo para Minnesota Timberwolves: 55,8 %; para Oklahoma City Thunder: 44,2 %."
+        ],
+        "riesgos": [
+          "El modelo usa averages de temporada; no descuenta bajas de última hora ni gestión de minutos.",
+          "Las cuotas de totales y hándicaps se mueven rápido con noticias de alineaciones.",
+          "En NBA, el descanso y los viajes pesan: revisa quién juega antes de apostar."
+        ]
+      }
+    },
+    {
+      "id": "401909101",
+      "deporte": "baloncesto",
+      "competicion": "NBA",
+      "pais": "EE. UU.",
+      "local": "Golden State Warriors",
+      "visitante": "Denver Nuggets",
+      "inicio": "2026-12-26T03:30Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "normal",
+        "margen": -2.5,
+        "total": 235.1,
+        "margen_bruto": -0.06,
+        "total_bruto": 234.4,
+        "linea_total": 235.5,
+        "linea_handicap": 4.5,
+        "sd_margen": 13.5,
+        "sd_total": 24,
+        "muestra": "82 y 82 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos a favor",
+          "local": "114.6",
+          "visitante": "122.1",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Puntos en contra",
+          "local": "115.2",
+          "visitante": "116.9",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Diferencia media",
+          "local": "-0.6",
+          "visitante": "5.2",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Récord",
+          "local": "37-45",
+          "visitante": "54-28",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Racha",
+          "local": "-3",
+          "visitante": "12",
+          "mejor": "empate"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "ml",
+          "familia": "resultado",
+          "nombre": "Ganador",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "local",
+              "seleccion": "Golden State Warriors",
+              "prob_modelo": 0.42654190748296955
+            },
+            {
+              "codigo": "visitante",
+              "seleccion": "Denver Nuggets",
+              "prob_modelo": 0.5734580925170305
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "local": 2.83,
+                "visitante": 1.46
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "local": 2.6,
+                "visitante": 1.5
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "local": 2.58,
+                "visitante": 1.51
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "local": 2.68,
+                "visitante": 1.57
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "local": 2.5,
+                "visitante": 1.51
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "local": 2.57,
+                "visitante": 1.5
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "local": 2.61,
+                "visitante": 1.54
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "local": 2.45,
+                "visitante": 1.49
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "local": 2.75,
+                "visitante": 1.5
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "local": 2.75,
+                "visitante": 1.5
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "local": 2.6,
+                "visitante": 1.5
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "local": 2.6,
+                "visitante": 1.54
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "local": 2.55,
+                "visitante": 1.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "ah-4.5",
+          "familia": "handicap",
+          "nombre": "Handicap",
+          "linea": 4.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "handicap_local",
+              "seleccion": "Golden State Warriors +4.5",
+              "prob_modelo": 0.5588870929165533
+            },
+            {
+              "codigo": "handicap_visitante",
+              "seleccion": "Denver Nuggets -4.5",
+              "prob_modelo": 0.44111290708344675
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "handicap_local": 1.97,
+                "handicap_visitante": 1.89
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "handicap_local": 1.91,
+                "handicap_visitante": 1.91
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "handicap_local": 1.92,
+                "handicap_visitante": 1.84
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "handicap_local": 1.91,
+                "handicap_visitante": 1.91
+              }
+            }
+          ]
+        },
+        {
+          "id": "ou-235.5",
+          "familia": "goles",
+          "nombre": "Total de puntos",
+          "linea": 235.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "over",
+              "seleccion": "Más de 235.5",
+              "prob_modelo": 0.4933512346099781
+            },
+            {
+              "codigo": "under",
+              "seleccion": "Menos de 235.5",
+              "prob_modelo": 0.5066487653900219
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "over": 1.95,
+                "under": 1.92
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "over": 1.8,
+                "under": 1.95
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "over": 1.9,
+                "under": 1.87
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "over": 1.8,
+                "under": 1.95
+              }
+            }
+          ]
+        },
+        {
+          "id": "ou-236.5",
+          "familia": "goles",
+          "nombre": "Total de puntos",
+          "linea": 236.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "over",
+              "seleccion": "Más de 236.5",
+              "prob_modelo": 0.4767414889594779
+            },
+            {
+              "codigo": "under",
+              "seleccion": "Menos de 236.5",
+              "prob_modelo": 0.5232585110405221
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 1.89,
+                "under": 1.82
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "over": 1.97,
+                "under": 1.9
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "over": 1.88,
+                "under": 1.92
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo proyecta un margen de -2.5 para Golden State Warriors y un total de 235.1 puntos (ajustado a la línea del mercado).",
+          "Línea del mercado: total 235.5 y handicap +4.5. Se comparan 13 casas para el ganador y 4 para el total.",
+          "Registros: Golden State Warriors 37-45; Denver Nuggets 54-28.",
+          "Probabilidad del modelo para Golden State Warriors: 42,6 %; para Denver Nuggets: 57,4 %."
+        ],
+        "riesgos": [
+          "El modelo usa averages de temporada; no descuenta bajas de última hora ni gestión de minutos.",
+          "Las cuotas de totales y hándicaps se mueven rápido con noticias de alineaciones.",
+          "En NBA, el descanso y los viajes pesan: revisa quién juega antes de apostar."
+        ]
+      }
+    }
+  ]
 }
