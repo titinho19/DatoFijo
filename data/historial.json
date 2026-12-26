@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-26",
   "nota": "Historial real de jornadas cerradas. Solo se añaden resultados finales.",
   "dias": [
     {
@@ -889,6 +889,62 @@
           "resultado": "acierto",
           "retorno_u": 0.2,
           "marcador": "110-132"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-25",
+      "perfil": "equilibrado",
+      "picks": 3,
+      "acertadas": 2,
+      "stake_u": 0.78,
+      "retorno_u": 1.3,
+      "beneficio_u": 0.52,
+      "detalle": [
+        {
+          "eventoId": "401909100",
+          "local": "Minnesota Timberwolves",
+          "visitante": "Oklahoma City Thunder",
+          "competicion": "NBA",
+          "inicio": "2026-12-26T01:00Z",
+          "mercado": "Handicap",
+          "seleccion": "Oklahoma City Thunder +4.5",
+          "cuota": 1.96,
+          "casa": "Pinnacle",
+          "stake_u": 0.24,
+          "resultado": "acierto",
+          "retorno_u": 0.47,
+          "marcador": "107-114"
+        },
+        {
+          "eventoId": "401909097",
+          "local": "New York Knicks",
+          "visitante": "San Antonio Spurs",
+          "competicion": "NBA",
+          "inicio": "2026-12-25T17:00Z",
+          "mercado": "Handicap",
+          "seleccion": "New York Knicks +4.5",
+          "cuota": 1.98,
+          "casa": "1xBet",
+          "stake_u": 0.42,
+          "resultado": "acierto",
+          "retorno_u": 0.83,
+          "marcador": "91-93"
+        },
+        {
+          "eventoId": "401909099",
+          "local": "Los Angeles Lakers",
+          "visitante": "Philadelphia 76ers",
+          "competicion": "NBA",
+          "inicio": "2026-12-25T22:00Z",
+          "mercado": "Ganador",
+          "seleccion": "Los Angeles Lakers",
+          "cuota": 1.92,
+          "casa": "Winamax (DE)",
+          "stake_u": 0.12,
+          "resultado": "fallo",
+          "retorno_u": 0,
+          "marcador": "104-126"
         }
       ]
     }
