@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26",
+  "actualizado": "2026-12-27",
   "nota": "Historial real de jornadas cerradas. Solo se añaden resultados finales.",
   "dias": [
     {
@@ -945,6 +945,77 @@
           "resultado": "fallo",
           "retorno_u": 0,
           "marcador": "104-126"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-26",
+      "perfil": "equilibrado",
+      "picks": 4,
+      "acertadas": 4,
+      "stake_u": 1.74,
+      "retorno_u": 3.21,
+      "beneficio_u": 1.47,
+      "detalle": [
+        {
+          "eventoId": "401878733",
+          "local": "Hull City",
+          "visitante": "Liverpool",
+          "competicion": "Premier League",
+          "inicio": "2026-12-26T17:30Z",
+          "mercado": "Total de goles",
+          "seleccion": "Menos de 3.5",
+          "cuota": 1.85,
+          "casa": "1xBet",
+          "stake_u": 1.5,
+          "resultado": "acierto",
+          "retorno_u": 2.78,
+          "marcador": "1-1"
+        },
+        {
+          "eventoId": "401878734",
+          "local": "Fulham",
+          "visitante": "Brighton & Hove Albion",
+          "competicion": "Premier League",
+          "inicio": "2026-12-26T15:00Z",
+          "mercado": "Resultado final",
+          "seleccion": "Brighton & Hove Albion",
+          "cuota": 1.89,
+          "casa": "1xBet",
+          "stake_u": 0.03,
+          "resultado": "acierto",
+          "retorno_u": 0.06,
+          "marcador": "0-4"
+        },
+        {
+          "eventoId": "401878732",
+          "local": "Newcastle United",
+          "visitante": "Manchester City",
+          "competicion": "Premier League",
+          "inicio": "2026-12-26T20:00Z",
+          "mercado": "Total de goles",
+          "seleccion": "Menos de 3.5",
+          "cuota": 1.68,
+          "casa": "1xBet",
+          "stake_u": 0.05,
+          "resultado": "acierto",
+          "retorno_u": 0.08,
+          "marcador": "1-2"
+        },
+        {
+          "eventoId": "401879197",
+          "local": "Everton",
+          "visitante": "Sunderland",
+          "competicion": "Premier League",
+          "inicio": "2026-12-26T15:00Z",
+          "mercado": "Total de goles",
+          "seleccion": "Menos de 2.5",
+          "cuota": 1.84,
+          "casa": "1xBet",
+          "stake_u": 0.16,
+          "resultado": "acierto",
+          "retorno_u": 0.29,
+          "marcador": "0-2"
         }
       ]
     }
