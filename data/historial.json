@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-29",
   "nota": "Historial real de jornadas cerradas. Solo se añaden resultados finales.",
   "dias": [
     {
@@ -1147,6 +1147,47 @@
           "resultado": "acierto",
           "retorno_u": 0.04,
           "marcador": "102-119"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-28",
+      "perfil": "equilibrado",
+      "picks": 2,
+      "acertadas": 2,
+      "stake_u": 0.49,
+      "retorno_u": 0.84,
+      "beneficio_u": 0.35,
+      "detalle": [
+        {
+          "eventoId": "401910207",
+          "local": "Toronto Raptors",
+          "visitante": "New Orleans Pelicans",
+          "competicion": "NBA",
+          "inicio": "2026-12-29T00:30Z",
+          "mercado": "Ganador",
+          "seleccion": "Toronto Raptors",
+          "cuota": 1.6,
+          "casa": "Betfair",
+          "stake_u": 0.34,
+          "resultado": "acierto",
+          "retorno_u": 0.54,
+          "marcador": "108-95"
+        },
+        {
+          "eventoId": "401910209",
+          "local": "Phoenix Suns",
+          "visitante": "Golden State Warriors",
+          "competicion": "NBA",
+          "inicio": "2026-12-29T02:00Z",
+          "mercado": "Handicap",
+          "seleccion": "Golden State Warriors +9.5",
+          "cuota": 1.97,
+          "casa": "1xBet",
+          "stake_u": 0.15,
+          "resultado": "acierto",
+          "retorno_u": 0.3,
+          "marcador": "110-107"
         }
       ]
     }
