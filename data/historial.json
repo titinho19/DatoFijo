@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30",
+  "actualizado": "2026-12-31",
   "nota": "Historial real de jornadas cerradas. Solo se añaden resultados finales.",
   "dias": [
     {
@@ -1229,6 +1229,107 @@
           "resultado": "fallo",
           "retorno_u": 0,
           "marcador": "0-3"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-30",
+      "perfil": "equilibrado",
+      "picks": 6,
+      "acertadas": 1,
+      "stake_u": 3.57,
+      "retorno_u": 2.16,
+      "beneficio_u": -1.41,
+      "detalle": [
+        {
+          "eventoId": "401879189",
+          "local": "Ipswich Town",
+          "visitante": "Chelsea",
+          "competicion": "Premier League",
+          "inicio": "2026-12-30T20:15Z",
+          "mercado": "Total de goles",
+          "seleccion": "Más de 2.5",
+          "cuota": 1.88,
+          "casa": "1xBet",
+          "stake_u": 1.15,
+          "resultado": "acierto",
+          "retorno_u": 2.16,
+          "marcador": "0-4"
+        },
+        {
+          "eventoId": "401910222",
+          "local": "Chicago Bulls",
+          "visitante": "Boston Celtics",
+          "competicion": "NBA",
+          "inicio": "2026-12-31T01:00Z",
+          "mercado": "Handicap",
+          "seleccion": "Chicago Bulls +11.5",
+          "cuota": 1.97,
+          "casa": "1xBet",
+          "stake_u": 0.59,
+          "resultado": "fallo",
+          "retorno_u": 0,
+          "marcador": "100-115"
+        },
+        {
+          "eventoId": "401879194",
+          "local": "Aston Villa",
+          "visitante": "Liverpool",
+          "competicion": "Premier League",
+          "inicio": "2026-12-30T20:15Z",
+          "mercado": "Total de goles",
+          "seleccion": "Menos de 3.5",
+          "cuota": 1.93,
+          "casa": "Pinnacle",
+          "stake_u": 0.77,
+          "resultado": "fallo",
+          "retorno_u": 0,
+          "marcador": "2-5"
+        },
+        {
+          "eventoId": "401910220",
+          "local": "Detroit Pistons",
+          "visitante": "New Orleans Pelicans",
+          "competicion": "NBA",
+          "inicio": "2026-12-31T00:00Z",
+          "mercado": "Total de puntos",
+          "seleccion": "Más de 220.5",
+          "cuota": 2,
+          "casa": "Pinnacle",
+          "stake_u": 0.4,
+          "resultado": "fallo",
+          "retorno_u": 0,
+          "marcador": "115-97"
+        },
+        {
+          "eventoId": "401879193",
+          "local": "Crystal Palace",
+          "visitante": "AFC Bournemouth",
+          "competicion": "Premier League",
+          "inicio": "2026-12-30T19:30Z",
+          "mercado": "Total de goles",
+          "seleccion": "Más de 2.5",
+          "cuota": 1.81,
+          "casa": "1xBet",
+          "stake_u": 0.44,
+          "resultado": "fallo",
+          "retorno_u": 0,
+          "marcador": "0-2"
+        },
+        {
+          "eventoId": "401879191",
+          "local": "Fulham",
+          "visitante": "Arsenal",
+          "competicion": "Premier League",
+          "inicio": "2026-12-30T19:30Z",
+          "mercado": "Total de goles",
+          "seleccion": "Menos de 2.5",
+          "cuota": 2,
+          "casa": "Unibet (SE)",
+          "stake_u": 0.22,
+          "resultado": "fallo",
+          "retorno_u": 0,
+          "marcador": "1-2"
         }
       ]
     }
