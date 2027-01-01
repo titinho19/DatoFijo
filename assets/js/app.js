@@ -123,10 +123,10 @@
     if (!iso) return '';
     const dia = diaMadrid(iso);
     const hora = horaMadrid(iso);
-    if (dia === hoyMadrid()) return `Hoy · ${hora}`;
-    if (dia === mananaMadrid()) return `Mañana · ${hora}`;
+    if (dia === hoyMadrid()) return `Hoy · ${hora} (Madrid)`;
+    if (dia === mananaMadrid()) return `Mañana · ${hora} (Madrid)`;
     const d = new Date(iso);
-    return `${cap(new Intl.DateTimeFormat('es-ES', { weekday: 'short', day: 'numeric', timeZone: TZ }).format(d)).replace('.', '')} · ${hora}`;
+    return `${cap(new Intl.DateTimeFormat('es-ES', { weekday: 'short', day: 'numeric', timeZone: TZ }).format(d)).replace('.', '')} · ${hora} (Madrid)`;
   }
   function tiempoHasta(iso) {
     const ms = new Date(iso).getTime() - Date.now();
@@ -450,6 +450,7 @@
         <span class="confianza"><span class="confianza-barras" aria-hidden="true">${barras}</span><span>Confianza <b>${p.confianza}</b></span></span>
         <span class="pick-acciones">
           <span class="stake-chip">${num(p.stakeU, 2)} u · ${euros(stake, 2)}</span>
+          <button class="compartir" type="button" data-compartir="${esc(p.id)}" aria-label="Compartir o copiar este pick">↗</button>
           <button class="add ${seleccionado ? 'quitar' : ''}" type="button" data-add="${esc(p.id)}" aria-label="${seleccionado ? 'Quitar del cupón' : 'Añadir al cupón'}">${seleccionado ? '×' : '+'}</button>
         </span>
       </div>
@@ -467,6 +468,8 @@
           : `<h2>Hoy no hay 10 picks</h2><p>${esc(estado.aviso || 'Ningún candidato pasa el filtro. Cambia de perfil o actualiza las cuotas.')}</p>`;
     }
     $('rejilla-picks').innerHTML = visibles.map(tarjetaPick).join('');
+    const live = $('resultados-live');
+    if (live) live.textContent = estado.busqueda ? `${visibles.length} picks coinciden con «${estado.busqueda}»` : `${visibles.length} picks visibles`;
   }
 
   function renderRadar() {
@@ -716,6 +719,7 @@
 
       <div class="drawer-acciones">
         <button class="boton ${enCupon ? 'boton-fantasma' : 'boton-primario'}" type="button" data-add="${esc(p.id)}">${enCupon ? 'Quitar del cupón' : 'Añadir al cupón'}</button>
+        <button class="boton boton-fantasma" type="button" data-compartir="${esc(p.id)}">Compartir pick</button>
       </div>`;
     $('drawer-contenido').innerHTML = html;
   }
@@ -732,7 +736,22 @@
     return `DIEZ · ${fechaLarga(meta.fecha)} · Perfil ${PERFILES[estado.perfil]?.nombre || estado.perfil}\n\n${lineas.join('\n')}\n\nInversión: ${num(res.stakeU, 2)} u (${euros(res.stake, 2)}) · ROI esperado: ${signedPct(res.roi)} · P(7+): ${pct(res.prob7)}\n\nEstimaciones, no garantías. 18+.`;
   }
 
-  async function copiarTexto(texto) {
+  function textoPick(p) {
+    return `DIEZ · ${p.local} - ${p.visitante}\n${fechaHora(p.inicio)} · ${p.competicion}\n${p.mercado}: ${p.seleccion} · Cuota ${num(p.cuota)} (${p.casa})\nProb. estimada ${pct(p.pFinal)} · Edge ${signedPct(p.edge)} · Confianza ${p.confianza}\n\nEstimación, no garantía. 18+. Juega con responsabilidad.`;
+  }
+
+  async function compartirPick(id) {
+    const p = buscarPick(id);
+    if (!p) return;
+    const texto = textoPick(p);
+    if (navigator.share) {
+      try { await navigator.share({ title: 'DIEZ · Pick del día', text: texto, url: location.href }); return; }
+      catch (e) { if (e && e.name === 'AbortError') return; }
+    }
+    await copiarTexto(texto, 'Pick copiado');
+  }
+
+  async function copiarTexto(texto, mensaje = 'Cupón copiado') {
     try {
       await navigator.clipboard.writeText(texto);
     } catch {
@@ -745,7 +764,7 @@
       document.execCommand('copy');
       ta.remove();
     }
-    toast('Cupón copiado');
+    toast(mensaje);
   }
 
   function descargarCSV() {
@@ -796,6 +815,8 @@
       alternarCupon(quitar.dataset.quitar, false);
       return;
     }
+    const compartir = e.target.closest('[data-compartir]');
+    if (compartir) { e.preventDefault(); e.stopPropagation(); compartirPick(compartir.dataset.compartir); return; }
     const pick = e.target.closest('[data-pick]');
     if (pick) {
       abrirDrawer(pick.dataset.pick);
@@ -877,7 +898,17 @@
   });
 
   document.addEventListener('keydown', e => {
-    if (e.key === 'Escape' && estado.drawerId) cerrarDrawer();
+    if (!estado.drawerId) return;
+    if (e.key === 'Escape') { cerrarDrawer(); return; }
+    if (e.key !== 'Tab') return;
+    const panel = $('drawer').querySelector('.drawer-panel');
+    const enfocables = [...panel.querySelectorAll('a[href], button:not([disabled]), input, select, textarea, [tabindex]:not([tabindex="-1"])')]
+      .filter(el => el.offsetParent !== null);
+    if (!enfocables.length) return;
+    const primero = enfocables[0];
+    const ultimo = enfocables[enfocables.length - 1];
+    if (e.shiftKey && document.activeElement === primero) { e.preventDefault(); ultimo.focus(); }
+    else if (!e.shiftKey && document.activeElement === ultimo) { e.preventDefault(); primero.focus(); }
   });
 
   /* ---------- Arranque ---------- */
