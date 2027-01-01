@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31",
+  "actualizado": "2027-01-01",
   "nota": "Historial real de jornadas cerradas. Solo se añaden resultados finales.",
   "dias": [
     {
@@ -1330,6 +1330,77 @@
           "resultado": "fallo",
           "retorno_u": 0,
           "marcador": "1-2"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-31",
+      "perfil": "equilibrado",
+      "picks": 4,
+      "acertadas": 1,
+      "stake_u": 2.92,
+      "retorno_u": 1.28,
+      "beneficio_u": -1.64,
+      "detalle": [
+        {
+          "eventoId": "401910226",
+          "local": "Charlotte Hornets",
+          "visitante": "San Antonio Spurs",
+          "competicion": "NBA",
+          "inicio": "2026-12-31T18:00Z",
+          "mercado": "Handicap",
+          "seleccion": "Charlotte Hornets +9.5",
+          "cuota": 1.92,
+          "casa": "1xBet",
+          "stake_u": 1.19,
+          "resultado": "fallo",
+          "retorno_u": 0,
+          "marcador": "93-115"
+        },
+        {
+          "eventoId": "401910233",
+          "local": "Oklahoma City Thunder",
+          "visitante": "Miami Heat",
+          "competicion": "NBA",
+          "inicio": "2027-01-01T01:00Z",
+          "mercado": "Ganador",
+          "seleccion": "Oklahoma City Thunder",
+          "cuota": 1.8,
+          "casa": "Betfair",
+          "stake_u": 0.71,
+          "resultado": "acierto",
+          "retorno_u": 1.28,
+          "marcador": "114-109"
+        },
+        {
+          "eventoId": "401910234",
+          "local": "Phoenix Suns",
+          "visitante": "New York Knicks",
+          "competicion": "NBA",
+          "inicio": "2027-01-01T02:00Z",
+          "mercado": "Ganador",
+          "seleccion": "New York Knicks",
+          "cuota": 1.85,
+          "casa": "Betfair",
+          "stake_u": 0.49,
+          "resultado": "fallo",
+          "retorno_u": 0,
+          "marcador": "121-102"
+        },
+        {
+          "eventoId": "401910228",
+          "local": "Cleveland Cavaliers",
+          "visitante": "LA Clippers",
+          "competicion": "NBA",
+          "inicio": "2026-12-31T20:00Z",
+          "mercado": "Handicap",
+          "seleccion": "LA Clippers +11.5",
+          "cuota": 1.99,
+          "casa": "Pinnacle",
+          "stake_u": 0.53,
+          "resultado": "fallo",
+          "retorno_u": 0,
+          "marcador": "135-123"
         }
       ]
     }
