@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /panel.html
+Disallow: /panel
+
+Sitemap: https://titinho-datofijo.vercel.app/sitemap.xml

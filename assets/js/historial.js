@@ -132,6 +132,95 @@
       </details>`;
     }).join('');
 
+
+    /* ----- Beneficio acumulado, racha, desglose y calibración (datos reales) ----- */
+    const ordenados = [...diasConBeneficio].sort((a, b) => String(a.fecha).localeCompare(String(b.fecha)));
+    let acum = 0;
+    const serie = ordenados.map(d => { acum += d._beneficio; return { fecha: d.fecha, valor: acum }; });
+    const W = 720, H = 190, PAD = 34;
+    const vals = [0, ...serie.map(x => x.valor)];
+    const minV = Math.min(...vals), maxV = Math.max(...vals);
+    const rango = Math.max(0.5, maxV - minV);
+    const px = i => PAD + (serie.length <= 1 ? (W - PAD * 2) / 2 : i * (W - PAD * 2) / (serie.length - 1));
+    const py = v => 14 + (maxV - v) / rango * (H - 52);
+    const puntos = serie.map((x, i) => `${px(i).toFixed(1)},${py(x.valor).toFixed(1)}`).join(' ');
+    const ultimo = serie[serie.length - 1];
+    const grafAcum = serie.length ? `
+      <div class="historial-acumulado ${ultimo.valor < 0 ? 'neg' : ''}" role="img"
+           aria-label="Beneficio acumulado: ${ultimo.valor >= 0 ? '+' : ''}${num(ultimo.valor, 2)} unidades tras ${serie.length} días cerrados">
+        <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">
+          <line class="eje-cero" x1="${PAD}" x2="${W - PAD}" y1="${py(0).toFixed(1)}" y2="${py(0).toFixed(1)}"></line>
+          <text x="${PAD}" y="${(py(0) - 5).toFixed(1)}">0 u</text>
+          <polyline class="linea-acum ${ultimo.valor < 0 ? 'neg' : ''}" points="${puntos}"></polyline>
+          ${serie.map((x, i) => `<circle cx="${px(i).toFixed(1)}" cy="${py(x.valor).toFixed(1)}" r="3"><title>${esc(fechaLarga(x.fecha))}: ${x.valor >= 0 ? '+' : ''}${num(x.valor, 2)} u</title></circle>`).join('')}
+          <text x="${PAD}" y="${H - 8}">${esc(fechaLarga(serie[0].fecha))}</text>
+          <text x="${W - PAD}" y="${H - 8}" text-anchor="end">${esc(fechaLarga(ultimo.fecha))} · ${ultimo.valor >= 0 ? '+' : ''}${num(ultimo.valor, 2)} u</text>
+        </svg>
+      </div>
+      <p style="font-size:10px;color:var(--tenue-2);margin:0 0 18px">Beneficio acumulado en unidades, día a día. La línea no promete nada: enseña el camino real, con sus bajadas.</p>` : '';
+
+    const detalleTodos = ordenados.flatMap(d => (Array.isArray(d.detalle) ? d.detalle : []).map(x => ({ ...x, _fecha: d.fecha })))
+      .filter(x => x.resultado === 'acierto' || x.resultado === 'fallo');
+    let racha = 0, rachaTipo = '';
+    for (let i = detalleTodos.length - 1; i >= 0; i--) {
+      const t = detalleTodos[i].resultado;
+      if (!rachaTipo) { rachaTipo = t; racha = 1; }
+      else if (t === rachaTipo) racha++;
+      else break;
+    }
+    const rachaTexto = detalleTodos.length
+      ? `${racha} ${rachaTipo === 'acierto' ? (racha === 1 ? 'acierto seguido' : 'aciertos seguidos') : (racha === 1 ? 'fallo seguido' : 'fallos seguidos')}`
+      : '—';
+
+    function desglose(clave) {
+      const mapa = new Map();
+      for (const x of detalleTodos) {
+        const k = x[clave] || '—';
+        const g = mapa.get(k) || { n: 0, ok: 0, stake: 0, retorno: 0 };
+        g.n++; if (x.resultado === 'acierto') g.ok++;
+        g.stake += Number(x.stake_u) || 0; g.retorno += Number(x.retorno_u) || 0;
+        mapa.set(k, g);
+      }
+      return [...mapa.entries()].sort((a, b) => b[1].n - a[1].n).map(([k, g]) => {
+        const b = g.retorno - g.stake;
+        const ro = g.stake > 0 ? b / g.stake : 0;
+        return `<tr><td>${esc(k)}</td><td>${g.n}</td><td>${pct(g.ok / g.n, 0)}</td>
+          <td class="${b >= 0 ? 'pos' : 'neg'}">${b >= 0 ? '+' : ''}${num(b, 2)} u</td>
+          <td class="${ro >= 0 ? 'pos' : 'neg'}">${ro >= 0 ? '+' : ''}${pct(ro)}</td></tr>`;
+      }).join('');
+    }
+
+    /* Calibración: probabilidad implícita de la cuota (1/cuota) vs acierto real.
+       El detalle guardado no incluye la probabilidad del modelo, así que se usa
+       la implícita y se dice tal cual; con pocos picks es solo orientativa. */
+    const tramos = [[0.4, 0.5], [0.5, 0.6], [0.6, 0.7], [0.7, 1.01]];
+    const filasCal = tramos.map(([lo, hi]) => {
+      const g = detalleTodos.filter(x => { const pr = 1 / (Number(x.cuota) || 0); return pr >= lo && pr < hi; });
+      if (!g.length) return '';
+      const impl = g.reduce((a, x) => a + 1 / (Number(x.cuota) || 1), 0) / g.length;
+      const real = g.filter(x => x.resultado === 'acierto').length / g.length;
+      return `<tr><td>${pct(lo, 0)}–${pct(Math.min(hi, 1), 0)}</td><td>${g.length}</td><td>${pct(impl)}</td><td>${pct(real)}</td>
+        <td class="${real >= impl ? 'pos' : 'neg'}">${real >= impl ? '+' : ''}${pct(real - impl)}</td></tr>`;
+    }).join('');
+
+    const extraHtml = detalleTodos.length ? `
+      <div class="historial-extra">
+        <div>
+          <h3>Por mercado</h3>
+          <div style="overflow-x:auto"><table class="historial-tabla">
+            <thead><tr><th>Mercado</th><th>Picks</th><th>Hit</th><th>Beneficio</th><th>ROI</th></tr></thead>
+            <tbody>${desglose('mercado')}</tbody></table></div>
+          <p style="font-size:11px;color:var(--tenue-2);margin-top:10px">Racha actual: <b>${esc(rachaTexto)}</b> (sobre el detalle pick a pick guardado).</p>
+        </div>
+        <div>
+          <h3>Calibración</h3>
+          <div style="overflow-x:auto"><table class="historial-tabla">
+            <thead><tr><th>Prob. implícita</th><th>Picks</th><th>Implícita media</th><th>Acierto real</th><th>Diferencia</th></tr></thead>
+            <tbody>${filasCal}</tbody></table></div>
+          <p style="font-size:11px;color:var(--tenue-2);margin-top:10px">Probabilidad implícita de la cuota (1/cuota) frente a acierto real. Con ${detalleTodos.length} picks es orientativo: la muestra aún es pequeña.</p>
+        </div>
+      </div>` : '';
+
     $('historial-contenido').innerHTML = `
       <div class="historial-resumen">
         <div class="historial-metrica"><span>Días cerrados</span><b>${dias.length}</b><small>${num(mediaPicks, 1)} picks/día de media</small></div>
@@ -139,6 +228,7 @@
         <div class="historial-metrica"><span>Beneficio</span><b class="${beneficio >= 0 ? 'pos' : 'neg'}">${beneficio >= 0 ? '+' : ''}${num(beneficio, 2)} u</b><small>${euros(beneficio * 100, 0)} con banca de 10.000 €</small></div>
         <div class="historial-metrica"><span>ROI</span><b class="${roi >= 0 ? 'pos' : 'neg'}">${roi >= 0 ? '+' : ''}${pct(roi)}</b><small>Stake total ${num(stake, 2)} u</small></div>
       </div>
+      ${grafAcum}
       <div class="historial-barras" role="img" aria-label="Beneficio por día">${barras}</div>
       <p style="font-size:10px;color:var(--tenue-2);margin:0 0 18px">Verde: día positivo. Naranja: día negativo. Cada barra es un día; el eje no está a escala entre días.</p>
       <div style="overflow-x:auto">
@@ -148,6 +238,7 @@
         </table>
       </div>
       <p style="font-size:11px;color:var(--tenue-2);margin-top:12px">Mejor día: ${mejor >= 0 ? '+' : ''}${num(mejor, 2)} u · Peor día: ${peor >= 0 ? '+' : ''}${num(peor, 2)} u. Beneficio calculado con el stake en unidades, no con euros de una banca concreta.</p>
+      ${extraHtml}
       <div class="historial-detalles">
         <h2>Resultado pick a pick</h2>
         <p class="historial-detalles-nota">Cada apuesta con su marcador final, cuota, stake y retorno. Las jornadas más recientes aparecen abiertas.</p>

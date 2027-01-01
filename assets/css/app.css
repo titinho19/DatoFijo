@@ -816,3 +816,17 @@ img { max-width: 100%; display: block; }
   .ticker-track { animation: none; }
   .ticker { overflow-x: auto; }
 }
+
+/* Compartir pick */
+.compartir {
+  width: 27px; height: 27px;
+  display: grid; place-items: center;
+  border: 1px solid var(--linea-fuerte);
+  background: transparent;
+  color: var(--tenue);
+  font-size: 13px; line-height: 1;
+  cursor: pointer;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.compartir:hover { background: var(--lima); color: var(--fondo); border-color: var(--lima); }
+.drawer-acciones { display: flex; gap: 8px; flex-wrap: wrap; }

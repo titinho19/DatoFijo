@@ -253,3 +253,17 @@
   .historial-resumen { grid-template-columns: 1fr; }
   .campo-fila, .campo-fila-3 { grid-template-columns: 1fr; }
 }
+
+/* Historial: acumulado, desglose y calibración */
+.historial-acumulado { margin: 24px 0 8px; padding: 14px; border: 1px solid var(--linea); background: #0b100b; }
+.historial-acumulado svg { display: block; width: 100%; height: auto; }
+.historial-acumulado .eje-cero { stroke: var(--linea-fuerte); stroke-dasharray: 4 4; }
+.historial-acumulado .linea-acum { fill: none; stroke: var(--lima); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.historial-acumulado .linea-acum.neg { stroke: var(--naranja); }
+.historial-acumulado circle { fill: var(--fondo); stroke: var(--lima); stroke-width: 2; }
+.historial-acumulado.neg circle { stroke: var(--naranja); }
+.historial-acumulado text { fill: var(--tenue-2); font: 500 9px var(--mono); }
+.historial-extra { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 26px; }
+.historial-extra h3 { margin: 0 0 8px; }
+.historial-extra .historial-tabla { margin-top: 6px; }
+@media (max-width: 760px) { .historial-extra { grid-template-columns: 1fr; } }
