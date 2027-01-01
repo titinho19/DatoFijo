@@ -338,11 +338,17 @@
     $('hero-fecha').textContent = fechaLarga(meta.fecha);
     $('panel-fecha').textContent = ddmm(meta.fecha);
     $('hero-picks').textContent = String(picks.length);
-    $('hero-casas').textContent = String(casas);
     if (LEDE_BASE) {
       $('hero-lede').innerHTML = sinEventos
         ? 'Hoy no hay partidos programados en las ligas que cubrimos. No inventamos una jornada: volvemos cuando haya partidos.'
         : LEDE_BASE;
+    }
+    // El contador va dentro del lede: hay que rellenarlo DESPUÉS de
+    // restaurar LEDE_BASE, o la restauración lo deja en «—».
+    const casasEl = $('hero-casas');
+    if (casasEl) {
+      if (casas > 0) casasEl.textContent = String(casas);
+      else casasEl.outerHTML = 'las principales';
     }
     $('hero-punto').classList.toggle('cerrado', !abierto);
     const estadoEl = $('panel-estado');
