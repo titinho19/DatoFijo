@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01",
+  "actualizado": "2027-01-02",
   "nota": "Historial real de jornadas cerradas. Solo se añaden resultados finales.",
   "dias": [
     {
@@ -1401,6 +1401,77 @@
           "resultado": "fallo",
           "retorno_u": 0,
           "marcador": "135-123"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-01",
+      "perfil": "equilibrado",
+      "picks": 4,
+      "acertadas": 1,
+      "stake_u": 1.55,
+      "retorno_u": 0.44,
+      "beneficio_u": -1.11,
+      "detalle": [
+        {
+          "eventoId": "401879182",
+          "local": "Leeds United",
+          "visitante": "Everton",
+          "competicion": "Premier League",
+          "inicio": "2027-01-01T20:00Z",
+          "mercado": "Resultado final",
+          "seleccion": "Leeds United",
+          "cuota": 1.9,
+          "casa": "1xBet",
+          "stake_u": 0.23,
+          "resultado": "acierto",
+          "retorno_u": 0.44,
+          "marcador": "3-1"
+        },
+        {
+          "eventoId": "401880676",
+          "local": "Accrington Stanley",
+          "visitante": "Shrewsbury Town",
+          "competicion": "League Two",
+          "inicio": "2027-01-01T15:00Z",
+          "mercado": "Total de goles",
+          "seleccion": "Más de 2.5",
+          "cuota": 2.03,
+          "casa": "Pinnacle",
+          "stake_u": 0.49,
+          "resultado": "fallo",
+          "retorno_u": 0,
+          "marcador": "1-0"
+        },
+        {
+          "eventoId": "401910235",
+          "local": "Washington Wizards",
+          "visitante": "San Antonio Spurs",
+          "competicion": "NBA",
+          "inicio": "2027-01-01T22:00Z",
+          "mercado": "Handicap",
+          "seleccion": "Washington Wizards +12.5",
+          "cuota": 1.98,
+          "casa": "1xBet",
+          "stake_u": 0.34,
+          "resultado": "fallo",
+          "retorno_u": 0,
+          "marcador": "101-120"
+        },
+        {
+          "eventoId": "401892107",
+          "local": "Wellington Phoenix",
+          "visitante": "Newcastle Jets",
+          "competicion": "A-League",
+          "inicio": "2027-01-02T04:00Z",
+          "mercado": "Resultado final",
+          "seleccion": "Wellington Phoenix",
+          "cuota": 2.02,
+          "casa": "Betfair",
+          "stake_u": 0.49,
+          "resultado": "fallo",
+          "retorno_u": 0,
+          "marcador": "2-3"
         }
       ]
     }

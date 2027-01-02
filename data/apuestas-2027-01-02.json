@@ -1,0 +1,5535 @@
+{
+  "meta": {
+    "version": 1,
+    "titulo": "Las 10 del día",
+    "fecha": "2027-01-02",
+    "actualizado": "2027-01-02T10:18:02.535Z",
+    "actualizado_texto": "2/1/27, 11:18",
+    "origen": "real",
+    "fuentes": [
+      "ESPN (calendario, clasificaciones y estadísticas)",
+      "The Odds API (cuotas multi-casa)"
+    ],
+    "casas": 13,
+    "eventos": 24,
+    "mercados": 40,
+    "moneda": "EUR",
+    "banca_sugerida": 1000,
+    "aviso": "Cuotas comparadas el 2/1/27, 11:18 (Europe/Madrid). Son cuotas de mercado y pueden cambiar. No hay ninguna apuesta garantizada. 18+."
+  },
+  "ajustes": {
+    "perfil": "equilibrado",
+    "peso_modelo": 0.2,
+    "desvio_max": 0.05,
+    "min_casas": 3,
+    "fraccion_kelly": 0.25,
+    "max_unidades": 1.5,
+    "max_por_evento": 1,
+    "max_por_deporte": 10,
+    "perfiles": {
+      "conservador": {
+        "min_probabilidad": 0.53,
+        "min_edge": -0.015,
+        "max_cuota": 2.2,
+        "peso_modelo": 0.15,
+        "desvio_max": 0.04,
+        "stake_base": 0.4
+      },
+      "equilibrado": {
+        "min_probabilidad": 0.5,
+        "min_edge": 0,
+        "max_cuota": 3.5,
+        "peso_modelo": 0.2,
+        "desvio_max": 0.05
+      },
+      "valor": {
+        "min_probabilidad": 0.46,
+        "min_edge": 0.02,
+        "max_cuota": 4.5,
+        "peso_modelo": 0.3,
+        "desvio_max": 0.08
+      }
+    }
+  },
+  "eventos": [
+    {
+      "id": "401878728",
+      "deporte": "futbol",
+      "competicion": "Premier League",
+      "pais": "Inglaterra",
+      "local": "Brighton & Hove Albion",
+      "visitante": "Manchester United",
+      "inicio": "2027-01-02T12:30Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "poisson",
+        "lambda_local": 2.505,
+        "lambda_visitante": 0.826,
+        "rho": -0.08,
+        "liga_media": 1.414,
+        "muestra": "18 y 18 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos por partido",
+          "local": "1.89",
+          "visitante": "0.94",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles a favor / partido",
+          "local": "2.06",
+          "visitante": "1.39",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles en contra / partido",
+          "local": "0.67",
+          "visitante": "1.94",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Diferencia de goles",
+          "local": "25",
+          "visitante": "-10",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Posición",
+          "local": "3º",
+          "visitante": "15º",
+          "mejor": "local"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Brighton & Hove Albion",
+              "prob_modelo": 0.7335294494757395
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": 0.16990090212853529
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Manchester United",
+              "prob_modelo": 0.09656964839572592
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 1.8,
+                "2": 4.36,
+                "X": 4.36
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "1": 1.75,
+                "2": 4,
+                "X": 3.9
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "1": 1.79,
+                "2": 3.93,
+                "X": 4.05
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 1.86,
+                "2": 4.1,
+                "X": 4.4
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 1.82,
+                "2": 3.9,
+                "X": 3.9
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 1.77,
+                "2": 4.3,
+                "X": 4.3
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 1.83,
+                "2": 4.12,
+                "X": 4.16
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "1": 1.79,
+                "2": 3.9,
+                "X": 4.1
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 1.85,
+                "2": 4,
+                "X": 4.3
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 1.85,
+                "2": 4,
+                "X": 4.3
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 1.75,
+                "2": 4,
+                "X": 3.9
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 1.76,
+                "2": 3.75,
+                "X": 4.1
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 1.74,
+                "2": 3.65,
+                "X": 4
+              }
+            }
+          ]
+        },
+        {
+          "id": "ou-3.5",
+          "familia": "goles",
+          "nombre": "Total de goles",
+          "linea": 3.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "over",
+              "seleccion": "Más de 3.5",
+              "prob_modelo": 0.4264641559590694
+            },
+            {
+              "codigo": "under",
+              "seleccion": "Menos de 3.5",
+              "prob_modelo": 0.5735358440409309
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "over": 2.34,
+                "under": 1.7
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 2.16,
+                "under": 1.6
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "over": 2.27,
+                "under": 1.65
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "over": 2.25,
+                "under": 1.63
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "over": 2.28,
+                "under": 1.65
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo Poisson estima 2.50 goles para Brighton & Hove Albion y 0.83 para Manchester United.",
+          "En la clasificación, Brighton & Hove Albion promedia 1.89 puntos por partido y Manchester United 0.94.",
+          "El mercado compara 13 casas: 73,4 % para Brighton & Hove Albion, 17,0 % para el empate y 9,7 % para Manchester United.",
+          "Mejores cuotas del 1X2: 1.86 (Betfair), 4.40 (Betfair) y 4.36 (1xBet)."
+        ],
+        "riesgos": [
+          "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
+          "Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.",
+          "En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado."
+        ]
+      }
+    },
+    {
+      "id": "401879185",
+      "deporte": "futbol",
+      "competicion": "Premier League",
+      "pais": "Inglaterra",
+      "local": "Arsenal",
+      "visitante": "Ipswich Town",
+      "inicio": "2027-01-02T15:00Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "poisson",
+        "lambda_local": 2.39,
+        "lambda_visitante": 0.782,
+        "rho": -0.08,
+        "liga_media": 1.414,
+        "muestra": "18 y 18 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos por partido",
+          "local": "2.28",
+          "visitante": "0.72",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles a favor / partido",
+          "local": "1.72",
+          "visitante": "1.00",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles en contra / partido",
+          "local": "0.89",
+          "visitante": "2.17",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Diferencia de goles",
+          "local": "15",
+          "visitante": "-21",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Posición",
+          "local": "1º",
+          "visitante": "20º",
+          "mejor": "local"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Arsenal",
+              "prob_modelo": 0.72445257543248
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": 0.1779768718881511
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Ipswich Town",
+              "prob_modelo": 0.09757055267936841
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 1.18,
+                "2": 20,
+                "X": 8.35
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "1": 1.15,
+                "2": 17,
+                "X": 7
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "1": 1.16,
+                "2": 16.75,
+                "X": 7.25
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 1.17,
+                "2": 25,
+                "X": 9.2
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 1.16,
+                "2": 17,
+                "X": 7
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 1.17,
+                "2": 19.75,
+                "X": 8.1
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 1.16,
+                "2": 19.93,
+                "X": 8.16
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "1": 1.16,
+                "2": 16,
+                "X": 7.4
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 1.17,
+                "2": 21,
+                "X": 8
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 1.18,
+                "2": 21,
+                "X": 8
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 1.17,
+                "2": 17,
+                "X": 7
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 1.16,
+                "2": 18,
+                "X": 8
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 1.15,
+                "2": 17,
+                "X": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "ou-3.5",
+          "familia": "goles",
+          "nombre": "Total de goles",
+          "linea": 3.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "over",
+              "seleccion": "Más de 3.5",
+              "prob_modelo": 0.39121656022133083
+            },
+            {
+              "codigo": "under",
+              "seleccion": "Menos de 3.5",
+              "prob_modelo": 0.6087834397786689
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "over": 2.45,
+                "under": 1.65
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 2.26,
+                "under": 1.55
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "over": 2.38,
+                "under": 1.6
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "over": 2.2,
+                "under": 1.65
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "over": 2.23,
+                "under": 1.67
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo Poisson estima 2.39 goles para Arsenal y 0.78 para Ipswich Town.",
+          "En la clasificación, Arsenal promedia 2.28 puntos por partido y Ipswich Town 0.72.",
+          "El mercado compara 13 casas: 72,5 % para Arsenal, 17,8 % para el empate y 9,8 % para Ipswich Town.",
+          "Mejores cuotas del 1X2: 1.18 (1xBet), 9.20 (Betfair) y 25.00 (Betfair)."
+        ],
+        "riesgos": [
+          "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
+          "Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.",
+          "En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado."
+        ]
+      }
+    },
+    {
+      "id": "401879184",
+      "deporte": "futbol",
+      "competicion": "Premier League",
+      "pais": "Inglaterra",
+      "local": "Brentford",
+      "visitante": "Crystal Palace",
+      "inicio": "2027-01-02T15:00Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "poisson",
+        "lambda_local": 2.536,
+        "lambda_visitante": 0.966,
+        "rho": -0.08,
+        "liga_media": 1.414,
+        "muestra": "18 y 18 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos por partido",
+          "local": "1.61",
+          "visitante": "0.72",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles a favor / partido",
+          "local": "1.78",
+          "visitante": "1.28",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles en contra / partido",
+          "local": "1.00",
+          "visitante": "2.28",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Diferencia de goles",
+          "local": "14",
+          "visitante": "-18",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Posición",
+          "local": "6º",
+          "visitante": "19º",
+          "mejor": "local"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Brentford",
+              "prob_modelo": 0.707901980716632
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": 0.1753971364800791
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Crystal Palace",
+              "prob_modelo": 0.11670088280328872
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 1.61,
+                "2": 5.85,
+                "X": 4.45
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "1": 1.53,
+                "2": 5,
+                "X": 4
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "1": 1.54,
+                "2": 5.75,
+                "X": 4.2
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 1.59,
+                "2": 6.4,
+                "X": 4.5
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 1.56,
+                "2": 5.6,
+                "X": 4.1
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 1.57,
+                "2": 5.7,
+                "X": 4.33
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 1.56,
+                "2": 6.04,
+                "X": 4.42
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "1": 1.52,
+                "2": 5.3,
+                "X": 4.1
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 1.56,
+                "2": 6,
+                "X": 4.6
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 1.56,
+                "2": 6,
+                "X": 4.6
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 1.57,
+                "2": 5.5,
+                "X": 4
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 1.56,
+                "2": 5.2,
+                "X": 4.4
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 1.54,
+                "2": 5.1,
+                "X": 4.2
+              }
+            }
+          ]
+        },
+        {
+          "id": "ou-2.5",
+          "familia": "goles",
+          "nombre": "Total de goles",
+          "linea": 2.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "over",
+              "seleccion": "Más de 2.5",
+              "prob_modelo": 0.6795001793798511
+            },
+            {
+              "codigo": "under",
+              "seleccion": "Menos de 2.5",
+              "prob_modelo": 0.3204998206201487
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "over": 1.7,
+                "under": 2.33
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 1.6,
+                "under": 2.15
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "over": 1.56,
+                "under": 2.38
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "over": 1.57,
+                "under": 2.4
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo Poisson estima 2.54 goles para Brentford y 0.97 para Crystal Palace.",
+          "En la clasificación, Brentford promedia 1.61 puntos por partido y Crystal Palace 0.72.",
+          "El mercado compara 13 casas: 70,8 % para Brentford, 17,5 % para el empate y 11,7 % para Crystal Palace.",
+          "Mejores cuotas del 1X2: 1.61 (1xBet), 4.60 (Unibet (NL)) y 6.40 (Betfair)."
+        ],
+        "riesgos": [
+          "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
+          "Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.",
+          "En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado."
+        ]
+      }
+    },
+    {
+      "id": "401879181",
+      "deporte": "futbol",
+      "competicion": "Premier League",
+      "pais": "Inglaterra",
+      "local": "Liverpool",
+      "visitante": "Coventry City",
+      "inicio": "2027-01-02T15:00Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "poisson",
+        "lambda_local": 2.326,
+        "lambda_visitante": 0.888,
+        "rho": -0.08,
+        "liga_media": 1.414,
+        "muestra": "18 y 18 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos por partido",
+          "local": "1.83",
+          "visitante": "0.89",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles a favor / partido",
+          "local": "1.61",
+          "visitante": "1.06",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles en contra / partido",
+          "local": "1.06",
+          "visitante": "2.22",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Diferencia de goles",
+          "local": "10",
+          "visitante": "-21",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Posición",
+          "local": "5º",
+          "visitante": "17º",
+          "mejor": "local"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Liverpool",
+              "prob_modelo": 0.6888370603911341
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": 0.19059989230859112
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Coventry City",
+              "prob_modelo": 0.12056304730027477
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 1.25,
+                "2": 12.4,
+                "X": 7.41
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "1": 1.22,
+                "2": 10,
+                "X": 6.5
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "1": 1.22,
+                "2": 10.5,
+                "X": 7
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 1.25,
+                "2": 13.5,
+                "X": 7.6
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 1.23,
+                "2": 11,
+                "X": 6.6
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 1.23,
+                "2": 12.25,
+                "X": 7.3
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 1.24,
+                "2": 11.56,
+                "X": 7
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "1": 1.22,
+                "2": 11,
+                "X": 6.8
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 1.22,
+                "2": 14,
+                "X": 7.5
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 1.22,
+                "2": 14,
+                "X": 7.5
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 1.22,
+                "2": 11,
+                "X": 6.5
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 1.22,
+                "2": 10.5,
+                "X": 7.25
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 1.2,
+                "2": 10,
+                "X": 6.75
+              }
+            }
+          ]
+        },
+        {
+          "id": "ou-3.5",
+          "familia": "goles",
+          "nombre": "Total de goles",
+          "linea": 3.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "over",
+              "seleccion": "Más de 3.5",
+              "prob_modelo": 0.4005759659772202
+            },
+            {
+              "codigo": "under",
+              "seleccion": "Menos de 3.5",
+              "prob_modelo": 0.5994240340227797
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "over": 1.92,
+                "under": 2.02
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 1.75,
+                "under": 1.92
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "over": 1.86,
+                "under": 1.96
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "over": 1.85,
+                "under": 2.05
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "over": 1.76,
+                "under": 2.04
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "over": 1.78,
+                "under": 2.06
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo Poisson estima 2.33 goles para Liverpool y 0.89 para Coventry City.",
+          "En la clasificación, Liverpool promedia 1.83 puntos por partido y Coventry City 0.89.",
+          "El mercado compara 13 casas: 68,9 % para Liverpool, 19,1 % para el empate y 12,0 % para Coventry City.",
+          "Mejores cuotas del 1X2: 1.25 (1xBet), 7.60 (Betfair) y 14.00 (Unibet (NL))."
+        ],
+        "riesgos": [
+          "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
+          "Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.",
+          "En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado."
+        ]
+      }
+    },
+    {
+      "id": "401879179",
+      "deporte": "futbol",
+      "competicion": "Premier League",
+      "pais": "Inglaterra",
+      "local": "Nottingham Forest",
+      "visitante": "Fulham",
+      "inicio": "2027-01-02T15:00Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "poisson",
+        "lambda_local": 1.417,
+        "lambda_visitante": 0.954,
+        "rho": -0.08,
+        "liga_media": 1.414,
+        "muestra": "18 y 18 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos por partido",
+          "local": "1.06",
+          "visitante": "0.72",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles a favor / partido",
+          "local": "1.06",
+          "visitante": "0.89",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles en contra / partido",
+          "local": "1.39",
+          "visitante": "1.61",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Diferencia de goles",
+          "local": "-6",
+          "visitante": "-13",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Posición",
+          "local": "13º",
+          "visitante": "18º",
+          "mejor": "local"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Nottingham Forest",
+              "prob_modelo": 0.4670727289383812
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": 0.2894731799245448
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Fulham",
+              "prob_modelo": 0.24345409113707425
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 1.94,
+                "2": 4.31,
+                "X": 3.73
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "1": 1.85,
+                "2": 4.2,
+                "X": 3.4
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "1": 1.87,
+                "2": 4.25,
+                "X": 3.45
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 1.95,
+                "2": 4.7,
+                "X": 3.55
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 1.9,
+                "2": 4.3,
+                "X": 3.35
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 1.89,
+                "2": 4.2,
+                "X": 3.64
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 1.91,
+                "2": 4.58,
+                "X": 3.54
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "1": 1.82,
+                "2": 4.1,
+                "X": 3.4
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 1.85,
+                "2": 4.6,
+                "X": 3.7
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 1.87,
+                "2": 4.6,
+                "X": 3.7
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 1.85,
+                "2": 4.2,
+                "X": 3.4
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 1.86,
+                "2": 4.2,
+                "X": 3.6
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 1.84,
+                "2": 4,
+                "X": 3.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "ou-2.5",
+          "familia": "goles",
+          "nombre": "Total de goles",
+          "linea": 2.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "over",
+              "seleccion": "Más de 2.5",
+              "prob_modelo": 0.4226963349425804
+            },
+            {
+              "codigo": "under",
+              "seleccion": "Menos de 2.5",
+              "prob_modelo": 0.5773036650574197
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "over": 2.07,
+                "under": 1.88
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 2,
+                "under": 1.7
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "over": 2.01,
+                "under": 1.82
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "over": 2.14,
+                "under": 1.79
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "over": 1.97,
+                "under": 1.81
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "over": 2,
+                "under": 1.83
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo Poisson estima 1.42 goles para Nottingham Forest y 0.95 para Fulham.",
+          "En la clasificación, Nottingham Forest promedia 1.06 puntos por partido y Fulham 0.72.",
+          "El mercado compara 13 casas: 46,7 % para Nottingham Forest, 28,9 % para el empate y 24,4 % para Fulham.",
+          "Mejores cuotas del 1X2: 1.95 (Betfair), 3.73 (1xBet) y 4.70 (Betfair)."
+        ],
+        "riesgos": [
+          "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
+          "Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.",
+          "En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado."
+        ]
+      }
+    },
+    {
+      "id": "401879178",
+      "deporte": "futbol",
+      "competicion": "Premier League",
+      "pais": "Inglaterra",
+      "local": "Sunderland",
+      "visitante": "Hull City",
+      "inicio": "2027-01-02T15:00Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "poisson",
+        "lambda_local": 1.076,
+        "lambda_visitante": 1.24,
+        "rho": -0.08,
+        "liga_media": 1.414,
+        "muestra": "18 y 18 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos por partido",
+          "local": "0.94",
+          "visitante": "1.39",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Goles a favor / partido",
+          "local": "0.89",
+          "visitante": "1.28",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Goles en contra / partido",
+          "local": "1.50",
+          "visitante": "1.22",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Diferencia de goles",
+          "local": "-11",
+          "visitante": "1",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Posición",
+          "local": "16º",
+          "visitante": "11º",
+          "mejor": "visitante"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Sunderland",
+              "prob_modelo": 0.3084737251375881
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": 0.3023716415668501
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Hull City",
+              "prob_modelo": 0.3891546332955615
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 2.08,
+                "2": 4.37,
+                "X": 3.29
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "1": 2,
+                "2": 4,
+                "X": 3
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "1": 2,
+                "2": 4.05,
+                "X": 3.2
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 2.12,
+                "2": 4.4,
+                "X": 3.25
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 2.04,
+                "2": 4.1,
+                "X": 3.05
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 2.02,
+                "2": 4.25,
+                "X": 3.2
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 2.1,
+                "2": 4.22,
+                "X": 3.24
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "1": 1.97,
+                "2": 4,
+                "X": 3
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 1.97,
+                "2": 4.4,
+                "X": 3.4
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 1.97,
+                "2": 4.4,
+                "X": 3.4
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 2,
+                "2": 4,
+                "X": 3.1
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 2,
+                "2": 4.1,
+                "X": 3.25
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 1.98,
+                "2": 4,
+                "X": 3.2
+              }
+            }
+          ]
+        },
+        {
+          "id": "ou-2.5",
+          "familia": "goles",
+          "nombre": "Total de goles",
+          "linea": 2.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "over",
+              "seleccion": "Más de 2.5",
+              "prob_modelo": 0.4081995725212844
+            },
+            {
+              "codigo": "under",
+              "seleccion": "Menos de 2.5",
+              "prob_modelo": 0.5918004274787153
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "over": 2.59,
+                "under": 1.59
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 2.41,
+                "under": 1.48
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "over": 2.51,
+                "under": 1.54
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "over": 2.43,
+                "under": 1.54
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "over": 2.48,
+                "under": 1.56
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo Poisson estima 1.08 goles para Sunderland y 1.24 para Hull City.",
+          "En la clasificación, Sunderland promedia 0.94 puntos por partido y Hull City 1.39.",
+          "El mercado compara 13 casas: 30,8 % para Sunderland, 30,2 % para el empate y 38,9 % para Hull City.",
+          "Mejores cuotas del 1X2: 2.12 (Betfair), 3.40 (Unibet (NL)) y 4.40 (Betfair)."
+        ],
+        "riesgos": [
+          "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
+          "Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.",
+          "En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado."
+        ]
+      }
+    },
+    {
+      "id": "401878729",
+      "deporte": "futbol",
+      "competicion": "Premier League",
+      "pais": "Inglaterra",
+      "local": "AFC Bournemouth",
+      "visitante": "Aston Villa",
+      "inicio": "2027-01-02T17:30Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "poisson",
+        "lambda_local": 1.595,
+        "lambda_visitante": 1.423,
+        "rho": -0.08,
+        "liga_media": 1.414,
+        "muestra": "18 y 18 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos por partido",
+          "local": "1.44",
+          "visitante": "1.56",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Goles a favor / partido",
+          "local": "1.33",
+          "visitante": "1.83",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Goles en contra / partido",
+          "local": "1.28",
+          "visitante": "1.56",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Diferencia de goles",
+          "local": "1",
+          "visitante": "5",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Posición",
+          "local": "10º",
+          "visitante": "8º",
+          "mejor": "visitante"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "AFC Bournemouth",
+              "prob_modelo": 0.4081954419156372
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": 0.25896986060688604
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Aston Villa",
+              "prob_modelo": 0.33283469747747624
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 2.19,
+                "2": 3.48,
+                "X": 3.67
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "1": 2.1,
+                "2": 3.25,
+                "X": 3.4
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "1": 2.1,
+                "2": 3.27,
+                "X": 3.6
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 2.2,
+                "2": 3.4,
+                "X": 3.85
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 2.14,
+                "2": 3.3,
+                "X": 3.5
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 2.16,
+                "2": 3.42,
+                "X": 3.62
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 2.18,
+                "2": 3.44,
+                "X": 3.64
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "1": 2.05,
+                "2": 3.1,
+                "X": 3.5
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 2.15,
+                "2": 3.35,
+                "X": 3.75
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 2.15,
+                "2": 3.35,
+                "X": 3.75
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 2.1,
+                "2": 3.3,
+                "X": 3.4
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 2.05,
+                "2": 3.1,
+                "X": 3.7
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 2.05,
+                "2": 3.05,
+                "X": 3.6
+              }
+            }
+          ]
+        },
+        {
+          "id": "ou-2.5",
+          "familia": "goles",
+          "nombre": "Total de goles",
+          "linea": 2.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "over",
+              "seleccion": "Más de 2.5",
+              "prob_modelo": 0.5808299934179315
+            },
+            {
+              "codigo": "under",
+              "seleccion": "Menos de 2.5",
+              "prob_modelo": 0.4191700065820686
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "over": 1.7,
+                "under": 2.34
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 1.58,
+                "under": 2.18
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "over": 1.65,
+                "under": 2.27
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "over": 1.63,
+                "under": 2.25
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "over": 1.65,
+                "under": 2.28
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo Poisson estima 1.60 goles para AFC Bournemouth y 1.42 para Aston Villa.",
+          "En la clasificación, AFC Bournemouth promedia 1.44 puntos por partido y Aston Villa 1.56.",
+          "El mercado compara 13 casas: 40,8 % para AFC Bournemouth, 25,9 % para el empate y 33,3 % para Aston Villa.",
+          "Mejores cuotas del 1X2: 2.20 (Betfair), 3.85 (Betfair) y 3.48 (1xBet)."
+        ],
+        "riesgos": [
+          "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
+          "Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.",
+          "En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado."
+        ]
+      }
+    },
+    {
+      "id": "401882750",
+      "deporte": "futbol",
+      "competicion": "LaLiga",
+      "pais": "España",
+      "local": "Rayo Vallecano",
+      "visitante": "Atlético Madrid",
+      "inicio": "2027-01-02T13:00Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "poisson",
+        "lambda_local": 1.281,
+        "lambda_visitante": 2.015,
+        "rho": -0.08,
+        "liga_media": 1.523,
+        "muestra": "17 y 18 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos por partido",
+          "local": "1.24",
+          "visitante": "2.11",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Goles a favor / partido",
+          "local": "1.24",
+          "visitante": "2.17",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Goles en contra / partido",
+          "local": "1.88",
+          "visitante": "1.22",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Diferencia de goles",
+          "local": "-11",
+          "visitante": "17",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Posición",
+          "local": "11º",
+          "visitante": "3º",
+          "mejor": "visitante"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Rayo Vallecano",
+              "prob_modelo": 0.23307440004512361
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": 0.23045412587443806
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Atlético Madrid",
+              "prob_modelo": 0.5364714740804383
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 5.18,
+                "2": 1.71,
+                "X": 4.22
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "1": 5,
+                "2": 1.62,
+                "X": 4.1
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 5.5,
+                "2": 1.7,
+                "X": 4.2
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 5,
+                "2": 1.66,
+                "X": 3.9
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 5.1,
+                "2": 1.68,
+                "X": 4.15
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 5.21,
+                "2": 1.68,
+                "X": 4.13
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 5.25,
+                "2": 1.66,
+                "X": 4.25
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 5.25,
+                "2": 1.68,
+                "X": 4.25
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 4.75,
+                "2": 1.65,
+                "X": 3.9
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 4.8,
+                "2": 1.64,
+                "X": 4.1
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 4.7,
+                "2": 1.62,
+                "X": 4
+              }
+            }
+          ]
+        },
+        {
+          "id": "ou-2.5",
+          "familia": "goles",
+          "nombre": "Total de goles",
+          "linea": 2.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "over",
+              "seleccion": "Más de 2.5",
+              "prob_modelo": 0.6397663371510751
+            },
+            {
+              "codigo": "under",
+              "seleccion": "Menos de 2.5",
+              "prob_modelo": 0.3602336628489247
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "over": 1.79,
+                "under": 2.19
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 1.67,
+                "under": 2.04
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "over": 1.74,
+                "under": 2.12
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "over": 1.64,
+                "under": 2.2
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "over": 1.65,
+                "under": 2.23
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo Poisson estima 1.28 goles para Rayo Vallecano y 2.02 para Atlético Madrid.",
+          "En la clasificación, Rayo Vallecano promedia 1.24 puntos por partido y Atlético Madrid 2.11.",
+          "El mercado compara 11 casas: 23,3 % para Rayo Vallecano, 23,0 % para el empate y 53,7 % para Atlético Madrid.",
+          "Mejores cuotas del 1X2: 5.50 (Betfair), 4.25 (Unibet (NL)) y 1.71 (1xBet)."
+        ],
+        "riesgos": [
+          "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
+          "Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.",
+          "En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado."
+        ]
+      }
+    },
+    {
+      "id": "401882753",
+      "deporte": "futbol",
+      "competicion": "LaLiga",
+      "pais": "España",
+      "local": "Levante",
+      "visitante": "Valencia",
+      "inicio": "2027-01-02T15:15Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "poisson",
+        "lambda_local": 1.478,
+        "lambda_visitante": 1.124,
+        "rho": -0.08,
+        "liga_media": 1.523,
+        "muestra": "17 y 17 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos por partido",
+          "local": "0.76",
+          "visitante": "1.00",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Goles a favor / partido",
+          "local": "1.29",
+          "visitante": "0.88",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles en contra / partido",
+          "local": "1.82",
+          "visitante": "1.47",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Diferencia de goles",
+          "local": "-9",
+          "visitante": "-10",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Posición",
+          "local": "18º",
+          "visitante": "15º",
+          "mejor": "visitante"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Levante",
+              "prob_modelo": 0.4431666635961781
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": 0.27860198378848505
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Valencia",
+              "prob_modelo": 0.2782313526153372
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 2.75,
+                "2": 2.8,
+                "X": 3.38
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "1": 2.75,
+                "2": 2.6,
+                "X": 3.22
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 2.92,
+                "2": 2.78,
+                "X": 3.3
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 2.75,
+                "2": 2.65,
+                "X": 3.1
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 2.68,
+                "2": 2.73,
+                "X": 3.3
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 2.86,
+                "2": 2.72,
+                "X": 3.24
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "1": 2.65,
+                "2": 2.55,
+                "X": 3.1
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 2.7,
+                "2": 2.75,
+                "X": 3.4
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 2.7,
+                "2": 2.8,
+                "X": 3.4
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 2.62,
+                "2": 2.62,
+                "X": 3.1
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 2.7,
+                "2": 2.6,
+                "X": 3.3
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 2.65,
+                "2": 2.55,
+                "X": 3.2
+              }
+            }
+          ]
+        },
+        {
+          "id": "ou-2.5",
+          "familia": "goles",
+          "nombre": "Total de goles",
+          "linea": 2.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "over",
+              "seleccion": "Más de 2.5",
+              "prob_modelo": 0.4820721328903973
+            },
+            {
+              "codigo": "under",
+              "seleccion": "Menos de 2.5",
+              "prob_modelo": 0.5179278671096031
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "over": 2.1,
+                "under": 1.86
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 2.03,
+                "under": 1.68
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "over": 2.03,
+                "under": 1.8
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "over": 1.94,
+                "under": 1.82
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "over": 1.96,
+                "under": 1.83
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo Poisson estima 1.48 goles para Levante y 1.12 para Valencia.",
+          "En la clasificación, Levante promedia 0.76 puntos por partido y Valencia 1.00.",
+          "El mercado compara 12 casas: 44,3 % para Levante, 27,9 % para el empate y 27,8 % para Valencia.",
+          "Mejores cuotas del 1X2: 2.92 (Betfair), 3.40 (Unibet (NL)) y 2.80 (1xBet)."
+        ],
+        "riesgos": [
+          "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
+          "Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.",
+          "En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado."
+        ]
+      }
+    },
+    {
+      "id": "401882748",
+      "deporte": "futbol",
+      "competicion": "LaLiga",
+      "pais": "España",
+      "local": "Real Sociedad",
+      "visitante": "Osasuna",
+      "inicio": "2027-01-02T17:30Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "poisson",
+        "lambda_local": 1.959,
+        "lambda_visitante": 1.307,
+        "rho": -0.08,
+        "liga_media": 1.523,
+        "muestra": "18 y 17 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos por partido",
+          "local": "1.39",
+          "visitante": "1.12",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles a favor / partido",
+          "local": "1.56",
+          "visitante": "1.00",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles en contra / partido",
+          "local": "2.06",
+          "visitante": "1.88",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Diferencia de goles",
+          "local": "-9",
+          "visitante": "-15",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Posición",
+          "local": "8º",
+          "visitante": "14º",
+          "mejor": "local"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Real Sociedad",
+              "prob_modelo": 0.5183659736395855
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": 0.23498691418373707
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Osasuna",
+              "prob_modelo": 0.24664711217667762
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 1.69,
+                "2": 5.18,
+                "X": 4.31
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "1": 1.64,
+                "2": 4.75,
+                "X": 4.15
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 1.71,
+                "2": 5.4,
+                "X": 4.3
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 1.66,
+                "2": 4.8,
+                "X": 4
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 1.65,
+                "2": 5.05,
+                "X": 4.2
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 1.67,
+                "2": 5.09,
+                "X": 4.25
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "1": 1.59,
+                "2": 4.6,
+                "X": 4.1
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 1.63,
+                "2": 5.4,
+                "X": 4.35
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 1.65,
+                "2": 5.4,
+                "X": 4.35
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 1.62,
+                "2": 4.75,
+                "X": 4
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 1.62,
+                "2": 4.5,
+                "X": 4.3
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 1.6,
+                "2": 4.4,
+                "X": 4.2
+              }
+            }
+          ]
+        },
+        {
+          "id": "ou-2.5",
+          "familia": "goles",
+          "nombre": "Total de goles",
+          "linea": 2.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "over",
+              "seleccion": "Más de 2.5",
+              "prob_modelo": 0.6336970976111089
+            },
+            {
+              "codigo": "under",
+              "seleccion": "Menos de 2.5",
+              "prob_modelo": 0.3663029023888914
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "over": 1.7,
+                "under": 2.34
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 1.56,
+                "under": 2.23
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "over": 1.65,
+                "under": 2.27
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "over": 1.62,
+                "under": 2.25
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "over": 1.63,
+                "under": 2.28
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo Poisson estima 1.96 goles para Real Sociedad y 1.31 para Osasuna.",
+          "En la clasificación, Real Sociedad promedia 1.39 puntos por partido y Osasuna 1.12.",
+          "El mercado compara 12 casas: 51,8 % para Real Sociedad, 23,5 % para el empate y 24,7 % para Osasuna.",
+          "Mejores cuotas del 1X2: 1.71 (Betfair), 4.35 (Unibet (NL)) y 5.40 (Betfair)."
+        ],
+        "riesgos": [
+          "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
+          "Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.",
+          "En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado."
+        ]
+      }
+    },
+    {
+      "id": "401882754",
+      "deporte": "futbol",
+      "competicion": "LaLiga",
+      "pais": "España",
+      "local": "Espanyol",
+      "visitante": "Barcelona",
+      "inicio": "2027-01-02T20:00Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "poisson",
+        "lambda_local": 1.076,
+        "lambda_visitante": 2.165,
+        "rho": -0.08,
+        "liga_media": 1.523,
+        "muestra": "17 y 18 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos por partido",
+          "local": "1.24",
+          "visitante": "2.83",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Goles a favor / partido",
+          "local": "1.12",
+          "visitante": "3.94",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Goles en contra / partido",
+          "local": "1.00",
+          "visitante": "1.00",
+          "mejor": "empate"
+        },
+        {
+          "etiqueta": "Diferencia de goles",
+          "local": "2",
+          "visitante": "53",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Posición",
+          "local": "10º",
+          "visitante": "1º",
+          "mejor": "visitante"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Espanyol",
+              "prob_modelo": 0.1716386026383747
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": 0.21387260451292517
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Barcelona",
+              "prob_modelo": 0.6144887928487001
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 14.2,
+                "2": 1.21,
+                "X": 8.2
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "1": 10.5,
+                "2": 1.2,
+                "X": 7.5
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 16,
+                "2": 1.21,
+                "X": 8.6
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 10,
+                "2": 1.22,
+                "X": 7
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 14,
+                "2": 1.2,
+                "X": 8.1
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 13.36,
+                "2": 1.19,
+                "X": 8.24
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "1": 13,
+                "2": 1.2,
+                "X": 6.6
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 16,
+                "2": 1.17,
+                "X": 8.5
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 16,
+                "2": 1.19,
+                "X": 8.5
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 12,
+                "2": 1.15,
+                "X": 7
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 11.5,
+                "2": 1.18,
+                "X": 8
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 11,
+                "2": 1.17,
+                "X": 7.5
+              }
+            }
+          ]
+        },
+        {
+          "id": "ou-3.5",
+          "familia": "goles",
+          "nombre": "Total de goles",
+          "linea": 3.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "over",
+              "seleccion": "Más de 3.5",
+              "prob_modelo": 0.4065849314427241
+            },
+            {
+              "codigo": "under",
+              "seleccion": "Menos de 3.5",
+              "prob_modelo": 0.5934150685572758
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "over": 1.74,
+                "under": 2.27
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 1.63,
+                "under": 2.1
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "over": 1.69,
+                "under": 2.21
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "over": 1.66,
+                "under": 2.16
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "over": 1.68,
+                "under": 2.2
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo Poisson estima 1.08 goles para Espanyol y 2.16 para Barcelona.",
+          "En la clasificación, Espanyol promedia 1.24 puntos por partido y Barcelona 2.83.",
+          "El mercado compara 12 casas: 17,2 % para Espanyol, 21,4 % para el empate y 61,4 % para Barcelona.",
+          "Mejores cuotas del 1X2: 16.00 (Betfair), 8.60 (Betfair) y 1.22 (Codere (IT))."
+        ],
+        "riesgos": [
+          "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
+          "Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.",
+          "En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado."
+        ]
+      }
+    },
+    {
+      "id": "401875057",
+      "deporte": "futbol",
+      "competicion": "Serie A",
+      "pais": "Italia",
+      "local": "Cagliari",
+      "visitante": "Genoa",
+      "inicio": "2027-01-02T11:30Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "poisson",
+        "lambda_local": 1.151,
+        "lambda_visitante": 0.96,
+        "rho": -0.08,
+        "liga_media": 1.556,
+        "muestra": "16 y 16 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos por partido",
+          "local": "1.06",
+          "visitante": "1.06",
+          "mejor": "empate"
+        },
+        {
+          "etiqueta": "Goles a favor / partido",
+          "local": "0.69",
+          "visitante": "0.94",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Goles en contra / partido",
+          "local": "1.38",
+          "visitante": "1.69",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Diferencia de goles",
+          "local": "-11",
+          "visitante": "-12",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Posición",
+          "local": "13º",
+          "visitante": "14º",
+          "mejor": "local"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Cagliari",
+              "prob_modelo": 0.3897323191645537
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": 0.31819420864951947
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Genoa",
+              "prob_modelo": 0.29207347218592766
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 2.77,
+                "2": 3.06,
+                "X": 3.05
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "1": 2.62,
+                "2": 2.88,
+                "X": 2.8
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "1": 2.65,
+                "2": 2.88,
+                "X": 2.98
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 2.84,
+                "2": 3.1,
+                "X": 3.05
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 2.7,
+                "2": 2.9,
+                "X": 2.9
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 2.69,
+                "2": 2.97,
+                "X": 2.96
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 2.76,
+                "2": 3.06,
+                "X": 2.98
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "1": 2.65,
+                "2": 2.8,
+                "X": 2.9
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 2.65,
+                "2": 2.85,
+                "X": 3.05
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 2.7,
+                "2": 2.9,
+                "X": 3.15
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 2.62,
+                "2": 2.88,
+                "X": 2.8
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 2.65,
+                "2": 2.85,
+                "X": 3.05
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 2.6,
+                "2": 2.8,
+                "X": 3
+              }
+            }
+          ]
+        },
+        {
+          "id": "ou-2.5",
+          "familia": "goles",
+          "nombre": "Total de goles",
+          "linea": 2.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "over",
+              "seleccion": "Más de 2.5",
+              "prob_modelo": 0.35333799303124114
+            },
+            {
+              "codigo": "under",
+              "seleccion": "Menos de 2.5",
+              "prob_modelo": 0.6466620069687596
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "over": 2.56,
+                "under": 1.6
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 2.34,
+                "under": 1.51
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "over": 2.47,
+                "under": 1.55
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "over": 2.38,
+                "under": 1.55
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "over": 2.43,
+                "under": 1.56
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo Poisson estima 1.15 goles para Cagliari y 0.96 para Genoa.",
+          "En la clasificación, Cagliari promedia 1.06 puntos por partido y Genoa 1.06.",
+          "El mercado compara 13 casas: 39,0 % para Cagliari, 31,8 % para el empate y 29,2 % para Genoa.",
+          "Mejores cuotas del 1X2: 2.84 (Betfair), 3.15 (Unibet (SE)) y 3.10 (Betfair)."
+        ],
+        "riesgos": [
+          "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
+          "Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.",
+          "En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado."
+        ]
+      }
+    },
+    {
+      "id": "401875014",
+      "deporte": "futbol",
+      "competicion": "Serie A",
+      "pais": "Italia",
+      "local": "Fiorentina",
+      "visitante": "Lazio",
+      "inicio": "2027-01-02T14:00Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "poisson",
+        "lambda_local": 1.14,
+        "lambda_visitante": 2.417,
+        "rho": -0.08,
+        "liga_media": 1.556,
+        "muestra": "16 y 16 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos por partido",
+          "local": "0.75",
+          "visitante": "2.63",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Goles a favor / partido",
+          "local": "1.31",
+          "visitante": "2.50",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Goles en contra / partido",
+          "local": "2.13",
+          "visitante": "0.94",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Diferencia de goles",
+          "local": "-13",
+          "visitante": "25",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Posición",
+          "local": "17º",
+          "visitante": "1º",
+          "mejor": "visitante"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Fiorentina",
+              "prob_modelo": 0.1574085836573627
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": 0.19361311893552488
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Lazio",
+              "prob_modelo": 0.6489782974071122
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 3.54,
+                "2": 2.06,
+                "X": 4.04
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "1": 3.3,
+                "2": 1.95,
+                "X": 3.6
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "1": 3.42,
+                "2": 1.96,
+                "X": 3.88
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 3.65,
+                "2": 2.08,
+                "X": 4
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 3.4,
+                "2": 2.02,
+                "X": 3.7
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 3.44,
+                "2": 2,
+                "X": 3.92
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 3.62,
+                "2": 2.04,
+                "X": 3.89
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "1": 3.3,
+                "2": 1.94,
+                "X": 3.7
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 3.45,
+                "2": 2,
+                "X": 3.85
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 3.55,
+                "2": 2.04,
+                "X": 4
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 3.3,
+                "2": 1.95,
+                "X": 3.6
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 3.25,
+                "2": 1.94,
+                "X": 3.9
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 3.2,
+                "2": 1.92,
+                "X": 3.85
+              }
+            }
+          ]
+        },
+        {
+          "id": "ou-3.5",
+          "familia": "goles",
+          "nombre": "Total de goles",
+          "linea": 3.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "over",
+              "seleccion": "Más de 3.5",
+              "prob_modelo": 0.4755915140065388
+            },
+            {
+              "codigo": "under",
+              "seleccion": "Menos de 3.5",
+              "prob_modelo": 0.5244084859934609
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "over": 2.41,
+                "under": 1.67
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 2.17,
+                "under": 1.59
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "over": 2.33,
+                "under": 1.61
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo Poisson estima 1.14 goles para Fiorentina y 2.42 para Lazio.",
+          "En la clasificación, Fiorentina promedia 0.75 puntos por partido y Lazio 2.63.",
+          "El mercado compara 13 casas: 15,7 % para Fiorentina, 19,4 % para el empate y 64,9 % para Lazio.",
+          "Mejores cuotas del 1X2: 3.65 (Betfair), 4.04 (1xBet) y 2.08 (Betfair)."
+        ],
+        "riesgos": [
+          "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
+          "Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.",
+          "En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado."
+        ]
+      }
+    },
+    {
+      "id": "401875042",
+      "deporte": "futbol",
+      "competicion": "Serie A",
+      "pais": "Italia",
+      "local": "Torino",
+      "visitante": "Venezia",
+      "inicio": "2027-01-02T14:00Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "poisson",
+        "lambda_local": 1.71,
+        "lambda_visitante": 0.895,
+        "rho": -0.08,
+        "liga_media": 1.556,
+        "muestra": "16 y 16 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos por partido",
+          "local": "1.19",
+          "visitante": "0.69",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles a favor / partido",
+          "local": "1.38",
+          "visitante": "0.69",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles en contra / partido",
+          "local": "1.56",
+          "visitante": "1.75",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Diferencia de goles",
+          "local": "-3",
+          "visitante": "-17",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Posición",
+          "local": "11º",
+          "visitante": "19º",
+          "mejor": "local"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Torino",
+              "prob_modelo": 0.5572442969069478
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": 0.2564887816108578
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Venezia",
+              "prob_modelo": 0.18626692148219504
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 2.37,
+                "2": 3.36,
+                "X": 3.38
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "1": 2.25,
+                "2": 3.1,
+                "X": 3.1
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "1": 2.3,
+                "2": 3.15,
+                "X": 3.27
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 2.42,
+                "2": 3.4,
+                "X": 3.35
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 2.34,
+                "2": 3.15,
+                "X": 3.15
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 2.3,
+                "2": 3.26,
+                "X": 3.28
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 2.39,
+                "2": 3.23,
+                "X": 3.37
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "1": 2.2,
+                "2": 3.1,
+                "X": 3.2
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 2.28,
+                "2": 3.2,
+                "X": 3.35
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 2.33,
+                "2": 3.3,
+                "X": 3.45
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 2.25,
+                "2": 3.1,
+                "X": 3.1
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 2.25,
+                "2": 3.15,
+                "X": 3.3
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 2.2,
+                "2": 3.1,
+                "X": 3.2
+              }
+            }
+          ]
+        },
+        {
+          "id": "ou-2.5",
+          "familia": "goles",
+          "nombre": "Total de goles",
+          "linea": 2.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "over",
+              "seleccion": "Más de 2.5",
+              "prob_modelo": 0.4828239234395228
+            },
+            {
+              "codigo": "under",
+              "seleccion": "Menos de 2.5",
+              "prob_modelo": 0.517176076560478
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "over": 2.08,
+                "under": 1.87
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 1.92,
+                "under": 1.76
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "over": 2.01,
+                "under": 1.81
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "over": 2.03,
+                "under": 1.88
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "over": 1.96,
+                "under": 1.79
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "over": 2,
+                "under": 1.81
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo Poisson estima 1.71 goles para Torino y 0.89 para Venezia.",
+          "En la clasificación, Torino promedia 1.19 puntos por partido y Venezia 0.69.",
+          "El mercado compara 13 casas: 55,7 % para Torino, 25,6 % para el empate y 18,6 % para Venezia.",
+          "Mejores cuotas del 1X2: 2.42 (Betfair), 3.45 (Unibet (SE)) y 3.40 (Betfair)."
+        ],
+        "riesgos": [
+          "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
+          "Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.",
+          "En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado."
+        ]
+      }
+    },
+    {
+      "id": "401875076",
+      "deporte": "futbol",
+      "competicion": "Serie A",
+      "pais": "Italia",
+      "local": "AS Roma",
+      "visitante": "Frosinone",
+      "inicio": "2027-01-02T17:00Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "poisson",
+        "lambda_local": 2.882,
+        "lambda_visitante": 1.463,
+        "rho": -0.08,
+        "liga_media": 1.556,
+        "muestra": "16 y 16 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos por partido",
+          "local": "2.06",
+          "visitante": "1.69",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles a favor / partido",
+          "local": "2.56",
+          "visitante": "2.31",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles en contra / partido",
+          "local": "1.06",
+          "visitante": "2.00",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Diferencia de goles",
+          "local": "24",
+          "visitante": "5",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Posición",
+          "local": "4º",
+          "visitante": "7º",
+          "mejor": "local"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "AS Roma",
+              "prob_modelo": 0.6632228889309086
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": 0.16958145684435807
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Frosinone",
+              "prob_modelo": 0.16719565422473354
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 1.44,
+                "2": 6.6,
+                "X": 5.84
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "1": 1.4,
+                "2": 5.75,
+                "X": 5
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "1": 1.39,
+                "2": 6,
+                "X": 5.75
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 1.44,
+                "2": 6.8,
+                "X": 6
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 1.41,
+                "2": 5.8,
+                "X": 5.6
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 1.42,
+                "2": 6.5,
+                "X": 5.75
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 1.41,
+                "2": 6.57,
+                "X": 5.86
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "1": 1.38,
+                "2": 5.4,
+                "X": 5.5
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 1.42,
+                "2": 6.25,
+                "X": 5.4
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 1.44,
+                "2": 6.5,
+                "X": 5.6
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 1.4,
+                "2": 5.8,
+                "X": 5
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 1.38,
+                "2": 5.1,
+                "X": 5.7
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 1.37,
+                "2": 5.1,
+                "X": 5.6
+              }
+            }
+          ]
+        },
+        {
+          "id": "ou-4.5",
+          "familia": "goles",
+          "nombre": "Total de goles",
+          "linea": 4.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "over",
+              "seleccion": "Más de 4.5",
+              "prob_modelo": 0.4381277504791678
+            },
+            {
+              "codigo": "under",
+              "seleccion": "Menos de 4.5",
+              "prob_modelo": 0.561872249520832
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "over": 2.12,
+                "under": 1.84
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 2.01,
+                "under": 1.69
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "over": 2.06,
+                "under": 1.78
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "over": 2.14,
+                "under": 1.67
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "over": 2.17,
+                "under": 1.68
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo Poisson estima 2.88 goles para AS Roma y 1.46 para Frosinone.",
+          "En la clasificación, AS Roma promedia 2.06 puntos por partido y Frosinone 1.69.",
+          "El mercado compara 13 casas: 66,3 % para AS Roma, 17,0 % para el empate y 16,7 % para Frosinone.",
+          "Mejores cuotas del 1X2: 1.44 (1xBet), 6.00 (Betfair) y 6.80 (Betfair)."
+        ],
+        "riesgos": [
+          "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
+          "Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.",
+          "En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado."
+        ]
+      }
+    },
+    {
+      "id": "401874986",
+      "deporte": "futbol",
+      "competicion": "Serie A",
+      "pais": "Italia",
+      "local": "Monza",
+      "visitante": "AC Milan",
+      "inicio": "2027-01-02T19:45Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "poisson",
+        "lambda_local": 1.352,
+        "lambda_visitante": 1.925,
+        "rho": -0.08,
+        "liga_media": 1.556,
+        "muestra": "16 y 16 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos por partido",
+          "local": "1.19",
+          "visitante": "2.19",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Goles a favor / partido",
+          "local": "1.63",
+          "visitante": "2.00",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Goles en contra / partido",
+          "local": "1.94",
+          "visitante": "1.00",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Diferencia de goles",
+          "local": "-5",
+          "visitante": "16",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Posición",
+          "local": "12º",
+          "visitante": "3º",
+          "mejor": "visitante"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Monza",
+              "prob_modelo": 0.2616467254420905
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": 0.23741937627112614
+            },
+            {
+              "codigo": "2",
+              "seleccion": "AC Milan",
+              "prob_modelo": 0.5009338982867834
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 4.37,
+                "2": 1.91,
+                "X": 3.8
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "1": 3.9,
+                "2": 1.85,
+                "X": 3.4
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "1": 4,
+                "2": 1.87,
+                "X": 3.63
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 4.3,
+                "2": 1.96,
+                "X": 3.8
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 4,
+                "2": 1.91,
+                "X": 3.45
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 4.3,
+                "2": 1.88,
+                "X": 3.74
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 4.15,
+                "2": 1.95,
+                "X": 3.71
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "1": 4.1,
+                "2": 1.87,
+                "X": 3.6
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 4.35,
+                "2": 1.82,
+                "X": 3.7
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 4.5,
+                "2": 1.85,
+                "X": 3.8
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 3.9,
+                "2": 1.85,
+                "X": 3.4
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 4,
+                "2": 1.86,
+                "X": 3.65
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 3.95,
+                "2": 1.82,
+                "X": 3.55
+              }
+            }
+          ]
+        },
+        {
+          "id": "ou-2.5",
+          "familia": "goles",
+          "nombre": "Total de goles",
+          "linea": 2.5,
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "over",
+              "seleccion": "Más de 2.5",
+              "prob_modelo": 0.6359313575349128
+            },
+            {
+              "codigo": "under",
+              "seleccion": "Menos de 2.5",
+              "prob_modelo": 0.36406864246508697
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "over": 1.93,
+                "under": 2.01
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "over": 1.81,
+                "under": 1.86
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "over": 1.87,
+                "under": 1.95
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "over": 1.93,
+                "under": 1.98
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "over": 1.78,
+                "under": 2
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "over": 1.8,
+                "under": 2.02
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo Poisson estima 1.35 goles para Monza y 1.92 para AC Milan.",
+          "En la clasificación, Monza promedia 1.19 puntos por partido y AC Milan 2.19.",
+          "El mercado compara 13 casas: 26,2 % para Monza, 23,7 % para el empate y 50,1 % para AC Milan.",
+          "Mejores cuotas del 1X2: 4.50 (Unibet (SE)), 3.80 (1xBet) y 1.96 (Betfair)."
+        ],
+        "riesgos": [
+          "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
+          "Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.",
+          "En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado."
+        ]
+      }
+    },
+    {
+      "id": "401876663",
+      "deporte": "futbol",
+      "competicion": "Ligue 2",
+      "pais": "Francia",
+      "local": "Clermont Foot",
+      "visitante": "Pau",
+      "inicio": "2027-01-02T18:00Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "poisson",
+        "lambda_local": 1.25,
+        "lambda_visitante": 1.433,
+        "rho": -0.08,
+        "liga_media": 1.367,
+        "muestra": "15 y 15 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos por partido",
+          "local": "0.80",
+          "visitante": "1.40",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Goles a favor / partido",
+          "local": "0.93",
+          "visitante": "1.53",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Goles en contra / partido",
+          "local": "1.53",
+          "visitante": "1.47",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Diferencia de goles",
+          "local": "-9",
+          "visitante": "1",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Posición",
+          "local": "17º",
+          "visitante": "9º",
+          "mejor": "visitante"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Clermont Foot",
+              "prob_modelo": 0.31904405211754616
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": 0.27745496207235815
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Pau",
+              "prob_modelo": 0.4035009858100958
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 2.94,
+                "2": 2.35,
+                "X": 3.28
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "1": 3,
+                "2": 2.3,
+                "X": 3.1
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "1": 2.98,
+                "2": 2.22,
+                "X": 3.18
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 3.15,
+                "2": 2.52,
+                "X": 3.4
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 2.95,
+                "2": 2.25,
+                "X": 3.15
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 2.93,
+                "2": 2.33,
+                "X": 3.28
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 3.04,
+                "2": 2.36,
+                "X": 3.29
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "1": 2.95,
+                "2": 2.2,
+                "X": 3.1
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 2.75,
+                "2": 2.45,
+                "X": 3.35
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 2.75,
+                "2": 2.45,
+                "X": 3.35
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 3,
+                "2": 2.3,
+                "X": 3.1
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 2.85,
+                "2": 2.2,
+                "X": 3.25
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 2.85,
+                "2": 2.2,
+                "X": 3.25
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo Poisson estima 1.25 goles para Clermont Foot y 1.43 para Pau.",
+          "En la clasificación, Clermont Foot promedia 0.80 puntos por partido y Pau 1.40.",
+          "El mercado compara 13 casas: 31,9 % para Clermont Foot, 27,7 % para el empate y 40,3 % para Pau.",
+          "Mejores cuotas del 1X2: 3.15 (Betfair), 3.40 (Betfair) y 2.52 (Betfair)."
+        ],
+        "riesgos": [
+          "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
+          "Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.",
+          "En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado."
+        ]
+      }
+    },
+    {
+      "id": "401876662",
+      "deporte": "futbol",
+      "competicion": "Ligue 2",
+      "pais": "Francia",
+      "local": "Dijon FCO",
+      "visitante": "Nantes",
+      "inicio": "2027-01-02T18:00Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "poisson",
+        "lambda_local": 1.6,
+        "lambda_visitante": 1.115,
+        "rho": -0.08,
+        "liga_media": 1.367,
+        "muestra": "15 y 15 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos por partido",
+          "local": "1.47",
+          "visitante": "1.13",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles a favor / partido",
+          "local": "1.47",
+          "visitante": "1.20",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles en contra / partido",
+          "local": "1.33",
+          "visitante": "1.40",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Diferencia de goles",
+          "local": "2",
+          "visitante": "-3",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Posición",
+          "local": "8º",
+          "visitante": "12º",
+          "mejor": "local"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Dijon FCO",
+              "prob_modelo": 0.4766184123343381
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": 0.26758264816901806
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Nantes",
+              "prob_modelo": 0.2557989394966435
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 2.5,
+                "2": 2.66,
+                "X": 3.34
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "1": 2.5,
+                "2": 2.62,
+                "X": 3.1
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "1": 2.47,
+                "2": 2.58,
+                "X": 3.25
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 2.72,
+                "2": 2.88,
+                "X": 3.35
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 2.5,
+                "2": 2.55,
+                "X": 3.2
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 2.5,
+                "2": 2.66,
+                "X": 3.34
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 2.65,
+                "2": 2.79,
+                "X": 3.33
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "1": 2.45,
+                "2": 2.55,
+                "X": 3.2
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 2.65,
+                "2": 2.55,
+                "X": 3.3
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 2.65,
+                "2": 2.55,
+                "X": 3.3
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 2.5,
+                "2": 2.62,
+                "X": 3.1
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 2.5,
+                "2": 2.5,
+                "X": 3.3
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 2.45,
+                "2": 2.5,
+                "X": 3.25
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo Poisson estima 1.60 goles para Dijon FCO y 1.11 para Nantes.",
+          "En la clasificación, Dijon FCO promedia 1.47 puntos por partido y Nantes 1.13.",
+          "El mercado compara 13 casas: 47,7 % para Dijon FCO, 26,8 % para el empate y 25,6 % para Nantes.",
+          "Mejores cuotas del 1X2: 2.72 (Betfair), 3.35 (Betfair) y 2.88 (Betfair)."
+        ],
+        "riesgos": [
+          "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
+          "Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.",
+          "En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado."
+        ]
+      }
+    },
+    {
+      "id": "401876661",
+      "deporte": "futbol",
+      "competicion": "Ligue 2",
+      "pais": "Francia",
+      "local": "Dunkerque",
+      "visitante": "Boulogne",
+      "inicio": "2027-01-02T18:00Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "poisson",
+        "lambda_local": 1.497,
+        "lambda_visitante": 1.222,
+        "rho": -0.08,
+        "liga_media": 1.367,
+        "muestra": "15 y 15 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos por partido",
+          "local": "1.60",
+          "visitante": "1.27",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles a favor / partido",
+          "local": "1.80",
+          "visitante": "1.20",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles en contra / partido",
+          "local": "1.53",
+          "visitante": "1.00",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Diferencia de goles",
+          "local": "4",
+          "visitante": "3",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Posición",
+          "local": "5º",
+          "visitante": "11º",
+          "mejor": "local"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Dunkerque",
+              "prob_modelo": 0.4261629692647917
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": 0.2736297315609525
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Boulogne",
+              "prob_modelo": 0.30020729917425587
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 2.56,
+                "2": 2.58,
+                "X": 3.46
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "1": 2.62,
+                "2": 2.45,
+                "X": 3.25
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "1": 2.67,
+                "2": 2.43,
+                "X": 3.18
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 2.9,
+                "2": 2.66,
+                "X": 3.4
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 2.65,
+                "2": 2.47,
+                "X": 3.15
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 2.66,
+                "2": 2.49,
+                "X": 3.36
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 2.79,
+                "2": 2.55,
+                "X": 3.49
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "1": 2.55,
+                "2": 2.5,
+                "X": 3.2
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 2.5,
+                "2": 2.7,
+                "X": 3.3
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 2.5,
+                "2": 2.7,
+                "X": 3.3
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 2.62,
+                "2": 2.45,
+                "X": 3.25
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 2.6,
+                "2": 2.4,
+                "X": 3.25
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 2.55,
+                "2": 2.4,
+                "X": 3.2
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo Poisson estima 1.50 goles para Dunkerque y 1.22 para Boulogne.",
+          "En la clasificación, Dunkerque promedia 1.60 puntos por partido y Boulogne 1.27.",
+          "El mercado compara 13 casas: 42,6 % para Dunkerque, 27,4 % para el empate y 30,0 % para Boulogne.",
+          "Mejores cuotas del 1X2: 2.90 (Betfair), 3.49 (Pinnacle) y 2.70 (Unibet (NL))."
+        ],
+        "riesgos": [
+          "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
+          "Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.",
+          "En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado."
+        ]
+      }
+    },
+    {
+      "id": "401876660",
+      "deporte": "futbol",
+      "competicion": "Ligue 2",
+      "pais": "Francia",
+      "local": "Grenoble",
+      "visitante": "Sochaux",
+      "inicio": "2027-01-02T18:00Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "poisson",
+        "lambda_local": 1.099,
+        "lambda_visitante": 0.964,
+        "rho": -0.08,
+        "liga_media": 1.367,
+        "muestra": "15 y 15 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos por partido",
+          "local": "0.73",
+          "visitante": "0.87",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Goles a favor / partido",
+          "local": "0.93",
+          "visitante": "0.67",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles en contra / partido",
+          "local": "1.73",
+          "visitante": "1.20",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Diferencia de goles",
+          "local": "-12",
+          "visitante": "-8",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Posición",
+          "local": "18º",
+          "visitante": "15º",
+          "mejor": "visitante"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Grenoble",
+              "prob_modelo": 0.37318407261889286
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": 0.3233809881905092
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Sochaux",
+              "prob_modelo": 0.3034349391905984
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 2.46,
+                "2": 2.94,
+                "X": 3.1
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "1": 2.45,
+                "2": 2.9,
+                "X": 2.9
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "1": 2.35,
+                "2": 2.95,
+                "X": 2.98
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 2.68,
+                "2": 3.1,
+                "X": 3.1
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 2.38,
+                "2": 2.95,
+                "X": 2.95
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 2.44,
+                "2": 2.92,
+                "X": 3.1
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 2.57,
+                "2": 3.06,
+                "X": 3.12
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "1": 2.25,
+                "2": 3,
+                "X": 3
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 2.33,
+                "2": 3.1,
+                "X": 3.15
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 2.33,
+                "2": 3.1,
+                "X": 3.15
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 2.45,
+                "2": 2.9,
+                "X": 2.9
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 2.3,
+                "2": 2.8,
+                "X": 2.9
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 2.25,
+                "2": 2.75,
+                "X": 2.85
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo Poisson estima 1.10 goles para Grenoble y 0.96 para Sochaux.",
+          "En la clasificación, Grenoble promedia 0.73 puntos por partido y Sochaux 0.87.",
+          "El mercado compara 13 casas: 37,3 % para Grenoble, 32,3 % para el empate y 30,3 % para Sochaux.",
+          "Mejores cuotas del 1X2: 2.68 (Betfair), 3.15 (Unibet (NL)) y 3.10 (Betfair)."
+        ],
+        "riesgos": [
+          "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
+          "Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.",
+          "En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado."
+        ]
+      }
+    },
+    {
+      "id": "401876658",
+      "deporte": "futbol",
+      "competicion": "Ligue 2",
+      "pais": "Francia",
+      "local": "Montpellier",
+      "visitante": "Guingamp",
+      "inicio": "2027-01-02T18:00Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "poisson",
+        "lambda_local": 1.545,
+        "lambda_visitante": 0.819,
+        "rho": -0.08,
+        "liga_media": 1.367,
+        "muestra": "15 y 15 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos por partido",
+          "local": "1.73",
+          "visitante": "1.13",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles a favor / partido",
+          "local": "1.27",
+          "visitante": "1.27",
+          "mejor": "empate"
+        },
+        {
+          "etiqueta": "Goles en contra / partido",
+          "local": "0.73",
+          "visitante": "1.53",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Diferencia de goles",
+          "local": "8",
+          "visitante": "-4",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Posición",
+          "local": "4º",
+          "visitante": "13º",
+          "mejor": "local"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Montpellier",
+              "prob_modelo": 0.535371472597621
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": 0.27545811372415013
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Guingamp",
+              "prob_modelo": 0.18917041367822882
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 1.93,
+                "2": 3.62,
+                "X": 3.64
+              }
+            },
+            {
+              "casa": "888sport",
+              "odds": {
+                "1": 1.95,
+                "2": 3.6,
+                "X": 3.4
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "1": 1.91,
+                "2": 3.55,
+                "X": 3.4
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 2.04,
+                "2": 4,
+                "X": 3.7
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 1.93,
+                "2": 3.5,
+                "X": 3.35
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 1.91,
+                "2": 3.62,
+                "X": 3.64
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 2,
+                "2": 3.78,
+                "X": 3.66
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "1": 1.92,
+                "2": 3.5,
+                "X": 3.3
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 1.93,
+                "2": 3.65,
+                "X": 3.55
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 1.93,
+                "2": 3.65,
+                "X": 3.55
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 1.95,
+                "2": 3.6,
+                "X": 3.4
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 1.92,
+                "2": 3.4,
+                "X": 3.45
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 1.9,
+                "2": 3.35,
+                "X": 3.4
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo Poisson estima 1.55 goles para Montpellier y 0.82 para Guingamp.",
+          "En la clasificación, Montpellier promedia 1.73 puntos por partido y Guingamp 1.13.",
+          "El mercado compara 13 casas: 53,6 % para Montpellier, 27,5 % para el empate y 18,9 % para Guingamp.",
+          "Mejores cuotas del 1X2: 2.04 (Betfair), 3.70 (Betfair) y 4.00 (Betfair)."
+        ],
+        "riesgos": [
+          "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
+          "Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.",
+          "En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado."
+        ]
+      }
+    },
+    {
+      "id": "401883077",
+      "deporte": "futbol",
+      "competicion": "LaLiga 2",
+      "pais": "España",
+      "local": "Eibar",
+      "visitante": "Real Sociedad II",
+      "inicio": "2027-01-02T13:00Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "poisson",
+        "lambda_local": 1.913,
+        "lambda_visitante": 0.944,
+        "rho": -0.08,
+        "liga_media": 1.337,
+        "muestra": "19 y 19 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos por partido",
+          "local": "1.68",
+          "visitante": "0.89",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles a favor / partido",
+          "local": "1.47",
+          "visitante": "1.21",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles en contra / partido",
+          "local": "1.00",
+          "visitante": "1.79",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Diferencia de goles",
+          "local": "9",
+          "visitante": "-11",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Posición",
+          "local": "4º",
+          "visitante": "19º",
+          "mejor": "local"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Eibar",
+              "prob_modelo": 0.5921955565267855
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": 0.23513891517503685
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Real Sociedad II",
+              "prob_modelo": 0.1726655282981779
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 1.7,
+                "2": 4.85,
+                "X": 4.03
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "1": 1.57,
+                "2": 4.4,
+                "X": 3.88
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 1.75,
+                "2": 5,
+                "X": 4.2
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 1.67,
+                "2": 4.4,
+                "X": 3.65
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 1.65,
+                "2": 4.7,
+                "X": 3.9
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 1.74,
+                "2": 4.66,
+                "X": 4.13
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "1": 1.6,
+                "2": 4.3,
+                "X": 3.6
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 1.63,
+                "2": 5,
+                "X": 3.95
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 1.67,
+                "2": 4.4,
+                "X": 3.75
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 1.66,
+                "2": 4.2,
+                "X": 3.75
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 1.62,
+                "2": 4,
+                "X": 3.6
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo Poisson estima 1.91 goles para Eibar y 0.94 para Real Sociedad II.",
+          "En la clasificación, Eibar promedia 1.68 puntos por partido y Real Sociedad II 0.89.",
+          "El mercado compara 11 casas: 59,2 % para Eibar, 23,5 % para el empate y 17,3 % para Real Sociedad II.",
+          "Mejores cuotas del 1X2: 1.75 (Betfair), 4.20 (Betfair) y 5.00 (Betfair)."
+        ],
+        "riesgos": [
+          "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
+          "Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.",
+          "En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado."
+        ]
+      }
+    },
+    {
+      "id": "401883075",
+      "deporte": "futbol",
+      "competicion": "LaLiga 2",
+      "pais": "España",
+      "local": "Girona",
+      "visitante": "CD Sabadell",
+      "inicio": "2027-01-02T15:15Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "poisson",
+        "lambda_local": 1.32,
+        "lambda_visitante": 0.814,
+        "rho": -0.08,
+        "liga_media": 1.337,
+        "muestra": "19 y 19 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos por partido",
+          "local": "1.63",
+          "visitante": "1.32",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles a favor / partido",
+          "local": "1.63",
+          "visitante": "0.89",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles en contra / partido",
+          "local": "1.05",
+          "visitante": "0.89",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Diferencia de goles",
+          "local": "11",
+          "visitante": "0",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Posición",
+          "local": "7º",
+          "visitante": "13º",
+          "mejor": "local"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Girona",
+              "prob_modelo": 0.47523439740397805
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": 0.30441737989696754
+            },
+            {
+              "codigo": "2",
+              "seleccion": "CD Sabadell",
+              "prob_modelo": 0.2203482226990541
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 2,
+                "2": 3.83,
+                "X": 3.55
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "1": 1.88,
+                "2": 3.55,
+                "X": 3.27
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 2.12,
+                "2": 3.95,
+                "X": 3.5
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 1.94,
+                "2": 3.72,
+                "X": 3.44
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 2.05,
+                "2": 3.86,
+                "X": 3.52
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "1": 1.85,
+                "2": 3.5,
+                "X": 3.2
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 1.93,
+                "2": 4.1,
+                "X": 3.25
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 1.93,
+                "2": 4.1,
+                "X": 3.25
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 2,
+                "2": 3.5,
+                "X": 3.25
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 1.92,
+                "2": 3.55,
+                "X": 3.45
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 1.86,
+                "2": 3.4,
+                "X": 3.3
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo Poisson estima 1.32 goles para Girona y 0.81 para CD Sabadell.",
+          "En la clasificación, Girona promedia 1.63 puntos por partido y CD Sabadell 1.32.",
+          "El mercado compara 11 casas: 47,5 % para Girona, 30,4 % para el empate y 22,0 % para CD Sabadell.",
+          "Mejores cuotas del 1X2: 2.12 (Betfair), 3.55 (1xBet) y 4.10 (Unibet (NL))."
+        ],
+        "riesgos": [
+          "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
+          "Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.",
+          "En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado."
+        ]
+      }
+    },
+    {
+      "id": "401882284",
+      "deporte": "futbol",
+      "competicion": "LaLiga 2",
+      "pais": "España",
+      "local": "Real Valladolid",
+      "visitante": "Burgos",
+      "inicio": "2027-01-02T17:30Z",
+      "estado": "abierto",
+      "modelo": {
+        "tipo": "poisson",
+        "lambda_local": 1.664,
+        "lambda_visitante": 1.336,
+        "rho": -0.08,
+        "liga_media": 1.337,
+        "muestra": "19 y 19 partidos"
+      },
+      "stats": [
+        {
+          "etiqueta": "Puntos por partido",
+          "local": "1.47",
+          "visitante": "1.74",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Goles a favor / partido",
+          "local": "1.63",
+          "visitante": "1.47",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Goles en contra / partido",
+          "local": "1.42",
+          "visitante": "1.32",
+          "mejor": "visitante"
+        },
+        {
+          "etiqueta": "Diferencia de goles",
+          "local": "4",
+          "visitante": "3",
+          "mejor": "local"
+        },
+        {
+          "etiqueta": "Posición",
+          "local": "9º",
+          "visitante": "3º",
+          "mejor": "visitante"
+        }
+      ],
+      "mercados": [
+        {
+          "id": "1x2",
+          "familia": "resultado",
+          "nombre": "Resultado final",
+          "factor": 1,
+          "opciones": [
+            {
+              "codigo": "1",
+              "seleccion": "Real Valladolid",
+              "prob_modelo": 0.4432301592912397
+            },
+            {
+              "codigo": "X",
+              "seleccion": "Empate",
+              "prob_modelo": 0.257198565630048
+            },
+            {
+              "codigo": "2",
+              "seleccion": "Burgos",
+              "prob_modelo": 0.2995712750787124
+            }
+          ],
+          "cuotas": [
+            {
+              "casa": "1xBet",
+              "odds": {
+                "1": 1.83,
+                "2": 4.43,
+                "X": 3.69
+              }
+            },
+            {
+              "casa": "Betclic (FR)",
+              "odds": {
+                "1": 1.66,
+                "2": 4.4,
+                "X": 3.43
+              }
+            },
+            {
+              "casa": "Betfair",
+              "odds": {
+                "1": 1.87,
+                "2": 4.7,
+                "X": 3.7
+              }
+            },
+            {
+              "casa": "Codere (IT)",
+              "odds": {
+                "1": 1.75,
+                "2": 4.2,
+                "X": 3.45
+              }
+            },
+            {
+              "casa": "Marathon Bet",
+              "odds": {
+                "1": 1.78,
+                "2": 4.3,
+                "X": 3.58
+              }
+            },
+            {
+              "casa": "Pinnacle",
+              "odds": {
+                "1": 1.83,
+                "2": 4.58,
+                "X": 3.73
+              }
+            },
+            {
+              "casa": "Unibet (FR)",
+              "odds": {
+                "1": 1.66,
+                "2": 4.1,
+                "X": 3.4
+              }
+            },
+            {
+              "casa": "Unibet (NL)",
+              "odds": {
+                "1": 1.83,
+                "2": 4.2,
+                "X": 3.55
+              }
+            },
+            {
+              "casa": "Unibet (SE)",
+              "odds": {
+                "1": 1.83,
+                "2": 4.2,
+                "X": 3.55
+              }
+            },
+            {
+              "casa": "William Hill",
+              "odds": {
+                "1": 1.75,
+                "2": 4.2,
+                "X": 3.4
+              }
+            },
+            {
+              "casa": "Winamax (DE)",
+              "odds": {
+                "1": 1.74,
+                "2": 4.1,
+                "X": 3.55
+              }
+            },
+            {
+              "casa": "Winamax (FR)",
+              "odds": {
+                "1": 1.7,
+                "2": 3.9,
+                "X": 3.4
+              }
+            }
+          ]
+        }
+      ],
+      "analisis": {
+        "tesis": [
+          "El modelo Poisson estima 1.66 goles para Real Valladolid y 1.34 para Burgos.",
+          "En la clasificación, Real Valladolid promedia 1.47 puntos por partido y Burgos 1.74.",
+          "El mercado compara 12 casas: 44,3 % para Real Valladolid, 25,7 % para el empate y 29,9 % para Burgos.",
+          "Mejores cuotas del 1X2: 1.87 (Betfair), 3.73 (Pinnacle) y 4.70 (Betfair)."
+        ],
+        "riesgos": [
+          "El modelo usa clasificación y goles, no alineaciones, lesiones ni descanso.",
+          "Las cuotas son una foto del momento; si se mueven mucho, la ventaja puede desaparecer.",
+          "En equipos con pocos partidos o cambios de entrenador, el modelo pesa menos que el mercado."
+        ]
+      }
+    }
+  ]
+}
